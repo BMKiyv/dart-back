@@ -1,0 +1,1800 @@
+[
+    {
+        "uuid": "",
+        "title": "",
+        "order_position": 0,
+        "subgroup": [
+            {
+                "uuid": "3bac8087-0dc8-450a-b8bb-cd2dcf3b5116",
+                "title": "personal_data",
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "c6a38e47-ccb9-4b40-a9c7-743c93706ff4",
+                        "title": {
+                            "en": "Title categorization",
+                            "uk": "Назва"
+                        },
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "235ce2d2-9b39-4e9a-b346-e7064140cbf4",
+                        "title": "categorization_property_is_owned",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "dc4c4bcd-3ab6-4b1b-a865-5c9a660b8ae2",
+                        "title": "categorization_name_of_state_owned_management",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "full-row",
+                        "validation": [
+                            "nullable",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "cf90e330-f45e-40b0-8904-855a17797452",
+                        "title": "categorization_location",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "53d91749-d519-477e-84c9-9866502f9f93",
+                        "title": "categorization_phone",
+                        "mask": "phone",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "6518ff41-554b-4478-9b2f-8407187c589c",
+                        "title": "categorization_fax",
+                        "mask": "fax",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c3248534-347a-4262-8b6a-ff8827558302",
+                        "title": "categorization_head_full_name",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 6,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "716e8706-2fc7-40a1-98d5-90b5737ff812",
+                        "title": "categorization_star_category",
+                        "mask": "",
+                        "type": "rating",
+                        "order_position": 7,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "int",
+                            "min:1",
+                            "max:5"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "79612ceb-45f5-42fe-ad70-ebe97f7a252c",
+                "title": "general_information",
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "ef661161-5be9-43d9-a01c-1c87446d926b",
+                        "title": "categorization_commissioning_year",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "04e492be-f312-41c8-a893-01a69473116d",
+                        "title": "categorization_reconstruction_year",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3a439a7f-1aee-497c-8c2d-4a72e128dbbd",
+                        "title": "categorization_number_of_buildings",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "2e003e93-2900-4b1f-b93c-6373d25fadd4",
+                        "title": "categorization_number_of_floors",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "34c8d44e-b2d9-4167-8abd-9dea7a8f093f",
+                        "title": "categorization_number_of_accommodation_facilities",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "cb64b217-04d2-4850-9052-b7477de3a1f5",
+                        "title": "categorization_seasonality_of_operation",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "dc503447-b15d-4c73-a640-4a92e1c7bbc6",
+                        "title": "categorization_total_number_of_service_personnel",
+                        "mask": "peoples",
+                        "type": "number",
+                        "order_position": 6,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "5cf38565-5d7a-4d5a-8b18-1330c02ff1e0",
+                        "title": "categorization_availability_catering",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 7,
+                        "classnames": "full-row",
+                        "validation": [
+                            "nullable",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "c65dbcab-0b48-4b2f-b936-8df98e5192d5",
+                "title": "distance",
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "915b67af-a699-4195-bb0e-59f7fe3c844f",
+                        "title": "categorization_city_center_distance",
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c6df64f7-ee69-494c-8222-b803e50f00c2",
+                        "title": "categorization_railway_station_distance",
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "732b02ee-3c42-4b10-a245-9c312365c54d",
+                        "title": "categorization_airport_distance",
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c9b9a140-f4db-4784-bead-b4023eec4bbf",
+                        "title": "categorization_coast_distance",
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "nullable",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "b8c203f9-7af4-4157-afaa-0c583b6d3164",
+        "title": "rooms_high_category",
+        "order_position": 1,
+        "subgroup": [
+            {
+                "order_position": 0,
+                "uuid": "",
+                "title": "rooms_president",
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "uuid": "",
+                "title": "rooms_appartments",
+                "criterias": [
+                    {
+                        "uuid": "5c97ea48-b6dc-482e-bfef-806d75a9b265",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0e59371f-44d6-4802-97c2-4c447bfd058e",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "944a9ef5-90bb-4c10-8350-528248568dac",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c8cde563-93bf-4870-a083-ee9df9046f3a",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "067400c8-11c4-42c2-8d48-51c4d9d2abc4",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "aad767b7-6c11-4b8d-b0a3-38b598939ece",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "uuid": "443535",
+                "title": "rooms_lux",
+                "criterias": [
+                    {
+                        "uuid": "102f5aca-ee93-4e00-8933-ce7d60bf31dd",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "1fd14a80-debe-4fbe-b3db-e7c86d7fdd1b",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a44230cf-42c9-4044-b9f1-df1f2aefe6c7",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "20b2ba4e-a498-41cb-b4fb-97ae5889444e",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0648b3ea-7d0d-4736-8b44-a5a6fdcebc50",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "6108a57b-8be5-4e68-a066-2372de5c6321",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 3,
+                "uuid": "9583095830",
+                "title": "rooms_duplex",
+                "criterias": [
+                    {
+                        "uuid": "c4e10414-61bb-4d68-9aae-64b492e15eef",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8d0564ab-1be8-4fae-8454-64acb1524ddd",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "87d07676-5bbe-4cbf-b80e-da2af5f81c87",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a8720860-5814-4074-80c9-2d38247ae542",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9817922f-64fc-47fe-9f1e-7827a5583890",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9aacbafe-a582-4df1-ad08-5345a12504c3",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 4,
+                "uuid": "",
+                "title": "rooms_semi_duplex",
+                "criterias": [
+                    {
+                        "uuid": "1b898302-226e-4f94-92f1-f846d0c89edf",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "5439b13c-5086-4447-908e-25fbddac65b5",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7cea40fb-a9de-485d-a01e-a30e1c98edd5",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "4d5acee9-fead-45df-9a75-839392731134",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f6e16347-7d86-4f9d-902d-a906f60a2310",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "44dd8a44-f06a-4bc8-a9ac-a05b4bbe44f9",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 5,
+                "uuid": "",
+                "title": "sum",
+                "criterias": [
+                    {
+                        "uuid": "ea461983-69c8-47e6-8fec-c5d17a5dfd8e",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e010db2e-7e47-48b5-8287-f77a9eb5974a",
+                        "title": "number_living_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9130b420-bd36-4234-acdb-98707a2159a3",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "bed4941e-277a-4704-9735-b0994bcb5cbb",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0410623d-521b-4c6a-ae54-962930e214a3",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "618625f5-3234-4021-8a8b-50a2e848dc70",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "",
+        "title": "one_rooms_appartments",
+        "order_position": 2,
+        "subgroup": [
+            {
+                "order_position": 0,
+                "uuid": "53c2e36a-8e90-46e0-a34b-926c6aa117c2",
+                "title": "first_categoty",
+                "criterias": [
+                    {
+                        "uuid": "b33e7023-7a08-4748-a577-402e8153c86d",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "uuid": "",
+                "title": "second_category",
+                "criterias": [
+                    {
+                        "uuid": "01a16d34-1985-4af0-9748-c83e2e03e725",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "uuid": "",
+                "title": "third_category",
+                "criterias": [
+                    {
+                        "uuid": "9546e267-310a-4574-a9bd-efb77a4fa695",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 3,
+                "uuid": "",
+                "title": "fourth_category",
+                "criterias": [
+                    {
+                        "uuid": "b71122e6-22ba-4ffd-a4e6-4e81daae0849",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 4,
+                "uuid": "",
+                "title": "fifth_category",
+                "criterias": [
+                    {
+                        "uuid": "dc8a7aa5-f54f-4a82-bb2f-02dadd33213e",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 6,
+                "uuid": "",
+                "title": "sum",
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_one",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_one_bed",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_two_with_two_beds",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_rooms_multi",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "",
+        "title": "multi_rooms_appartments",
+        "order_position": 3,
+        "subgroup": [
+            {
+                "order_position": 0,
+                "uuid": "",
+                "title": "number_rooms",
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "two_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "three_or_more_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "uuid": "",
+                "title": "number_places",
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "two_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "three_or_more_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "uuid": "867000876",
+                "title": "sum",
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "two_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "three_or_more_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "",
+        "title": "total_sum",
+        "order_position": 4,
+        "subgroup": [
+            {
+                "order_position": 0,
+                "uuid": "2f38fe38-512e-49a2-9241-81ce97da11d9",
+                "title": "",
+                "criterias": [
+                    {
+                        "uuid": "cde24534-24e4-453a-a6a8-b88a2cde3e32",
+                        "title": "number_rooms",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "",
+                        "title": "number_places",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "int",
+                            "nullable"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "45433356337567573554",
+        "title": "acceptance_construction_act",
+        "order_position": 5,
+        "subgroup": [
+            {
+                "uuid": "0b0ce5fb-7972-4027-bcf6-84b769b010aa",
+                "title": "categorization_acceptance_construction_act",
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "",
+                        "mask": "",
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["required", "boolean"],
+                        "options": [],
+                        "value": false
+                    }
+                ]
+            },
+            {
+                "uuid": "0b0ce0-4027-bcf6-84b769b010aa",
+                "title": "categorization_technical_condition_passport",
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "",
+                        "mask": "",
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["required", "boolean"],
+                        "options": [],
+                        "value": false
+                    }
+                ]
+            },
+            {
+                "uuid": "0b0ce5fb00-4027-bcf669b010aa",
+                "title": "categorization_elevators_acceptance_act",
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "",
+                        "mask": "",
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["required", "boolean"],
+                        "options": [],
+                        "value": false
+                    }
+                ]
+            },
+            {
+                "uuid": "0b0ce5fb00-4bcf6-84b769b010aa",
+                "title": "categorization_emergency_action_plan",
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "",
+                        "title": "button_yes",
+                        "mask": "",
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["required", "boolean"],
+                        "options": [],
+                        "value": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "4543335633750073554",
+        "title": "",
+        "order_position": 6,
+        "subgroup": [
+            {
+                "uuid": "0b0ce5fb-7972-4027-bcf6-84b769b010aa",
+                "title": "protocol_of_sample_check",
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "39b2f410-d1b2-449a-80d2-b014904771ef",
+                        "title": "categorization_protocol_of_sample_check",
+                        "mask": "",
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "2bca2a6a-337f-41e4-8e84-8a26015d512d",
+                "title": "assessment_report",
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "8716f4e0-5d74-4fb5-9a20-78cd3001a478",
+                        "title": "categorization_conformity assessment_report",
+                        "mask": "",
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "3b0d7b67-7053-4661-9040-631e08ad9157",
+                "title": "certificates_of_conformity",
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "3a4f4366-a56b-4169-886b-e39af9cc1475",
+                        "title": "categorization_copies_of_certificates_of_conformity",
+                        "mask": "",
+                        "type": "files",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "df27b97b-5a00-467f-94dd-eb43b84843be",
+                "title": "additional_information",
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "ed48fd75-d4a8-4d13-be7f-2a7141a2923a",
+                        "title": "categorization_additional_information",
+                        "mask": "",
+                        "type": "images",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "103add76-8b24-4aa9-a9c2-cfcfba71c8ed",
+                "title": "rules_of_hotel",
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "63fd99fe-0e95-4c87-ac37-9fca911e1fdf",
+                        "title": "categorization_rules_of_hotel",
+                        "mask": "",
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "6f8dde68-198d-47cf-bcb9-f77d1c6b3a62",
+                "title": "certified_copies_of_documents",
+                "order_position": 5,
+                "criterias": [
+                    {
+                        "uuid": "f65a7da9-cbb0-4118-b2ba-324bd3172c2d",
+                        "title": "categorization_certified_copies_of_documents",
+                        "mask": "",
+                        "type": "files",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+
+    }
+]

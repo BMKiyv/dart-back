@@ -1,0 +1,1836 @@
+[
+    {
+        "continent_id": 1,
+        "name": "Австралія",
+        "name_en": "Australia",
+        "map_id":"AUS",
+        "number_of_tourists": 24238610
+    },
+    {
+        "continent_id": 1,
+        "name": "Вануату",
+        "map_id": "VUT",
+        "name_en": "Vanuatu",
+        "number_of_tourists": 289700
+    },
+    {
+        "continent_id": 1,
+        "name": "Кірібаті",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 109693
+    },
+    {
+        "continent_id": 1,
+        "name": "Маршаллові острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 55717
+    },
+    {
+        "continent_id": 1,
+        "name": "Науру",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 10800
+      },
+      {
+        "continent_id": 1,
+        "name": "Нова Зеландія",
+        "map_id": "NZL",
+        "name_en": "New Zealand",
+        "number_of_tourists": 4722321
+      },
+      {
+        "continent_id": 1,
+        "name": "Палау",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 17661
+      },
+      {
+        "continent_id": 1,
+        "name": "Папуа Нова Гвінея",
+        "map_id": "PNG",
+        "name_en": "Papua New Guinea",
+        "number_of_tourists": 8151300
+      },
+      {
+        "continent_id": 1,
+        "name": "Самоа",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 194899
+    },
+    {
+        "continent_id": 1,
+        "name": "Соломонові острови",
+        "map_id": "SLB",
+        "name_en": "Solomon Islands",
+        "number_of_tourists": 651700
+    },
+    {
+        "continent_id": 1,
+        "name": "Тонга",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 106440
+    },
+    {
+        "continent_id": 1,
+        "name": "Тувалу",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 10782
+    },
+    {
+        "continent_id": 1,
+        "name": "Федеративні Штати Мікронезії",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 105681
+    },
+    {
+        "continent_id": 1,
+        "name": "Фіджі",
+        "map_id": "FJI",
+        "name_en": "Fiji",
+        "number_of_tourists": 903207
+    },
+    {
+        "continent_id": 1,
+        "name": "Американське Самоа",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 56400
+    },
+    {
+        "continent_id": 1,
+        "name": "Гуам",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 159358
+    },
+    {
+        "continent_id": 1,
+        "name": "Кука острова",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 15200
+    },
+    {
+        "continent_id": 1,
+        "name": "Ніуе",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1600
+    },
+    {
+        "continent_id": 1,
+        "name": "Нова Каледонія",
+        "map_id": "NCL",
+        "name_en": "New Caledonia",
+        "number_of_tourists": 277000
+    },
+    {
+        "continent_id": 1,
+        "name": "Острів Норфолк",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 2210
+    },
+    {
+        "continent_id": 1,
+        "name": "Острова Піткерн",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 49
+    },
+    {
+        "continent_id": 1,
+        "name": "Північні Маріанські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 55700
+    },
+    {
+        "continent_id": 1,
+        "name": "Токелау",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1411
+    },
+    {
+        "continent_id": 1,
+        "name": "Уолліс та Футуна",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 11800
+    },
+    {
+        "continent_id": 1,
+        "name": "Французька Полінезія",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 273800
+    },
+    {
+        "continent_id": 2,
+        "name": "Азербайджан",
+        "map_id": "AZE",
+        "name_en": "Azerbaijan",
+        "number_of_tourists": 9705600
+    },
+    {
+        "continent_id": 2,
+        "name": "Вірменія",
+        "map_id": "ARM",
+        "name_en": "Armenia",
+        "number_of_tourists": 2995100
+    },
+    {
+        "continent_id": 2,
+        "name": "Афганістан",
+        "map_id": "AFG",
+        "name_en": "Afghanistan",
+        "number_of_tourists": 29822848
+    },
+    {
+        "continent_id": 2,
+        "name": "Бангладеш",
+        "map_id": "BGD",
+        "name_en": "Bangladesh",
+        "number_of_tourists": 160221000
+    },
+    {
+        "continent_id": 2,
+        "name": "Бахрейн",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1397000
+    },
+    {
+        "continent_id": 2,
+        "name": "Бруней",
+        "map_id": "BRN",
+        "name_en": "Brunei",
+        "number_of_tourists": 436620
+    },
+    {
+        "continent_id": 2,
+        "name": "Бутан",
+        "map_id": "BTN",
+        "name_en": "Bhutan",
+        "number_of_tourists": 784000
+      },
+      {
+        "continent_id": 2,
+        "name": "Східний Тімор",
+        "map_id": "TLS",
+        "name_en": "East Timor",
+        "number_of_tourists": 1167242
+    },
+    {
+        "continent_id": 2,
+        "name": "В'єтнам",
+        "map_id": "VNM",
+        "name_en": "Vietnam",
+        "number_of_tourists": 91713300
+    },
+    {
+        "continent_id": 2,
+        "name": "Держава Палестина",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 4816503
+    },
+    {
+        "continent_id": 2,
+        "name": "Грузія",
+        "map_id": "GEO",
+        "name_en": "Georgia",
+        "number_of_tourists": 3720400
+    },
+    {
+        "continent_id": 2,
+        "name": "Ізраїль",
+        "map_id": "ISR",
+        "name_en": "Israel",
+        "number_of_tourists": 8585000
+    },
+    {
+        "continent_id": 2,
+        "name": "Індія",
+        "map_id": "IND",
+        "name_en": "India",
+        "number_of_tourists": 1268961000
+    },
+    {
+        "continent_id": 2,
+        "name": "Індонезія",
+        "map_id": "IDN",
+        "name_en": "Indonesia",
+        "number_of_tourists": 255461700
+    },
+    {
+        "continent_id": 2,
+        "name": "Йорданія",
+        "map_id": "JOR",
+        "name_en": "Jordan",
+        "number_of_tourists": 9813095
+    },
+    {
+        "continent_id": 2,
+        "name": "Ірак",
+        "map_id": "IRQ",
+        "name_en": "Iraq",
+        "number_of_tourists": 37883543
+    },
+    {
+        "continent_id": 2,
+        "name": "Іран",
+        "map_id": "IRN",
+        "name_en": "Iran",
+        "number_of_tourists": 80840713
+    },
+    {
+        "continent_id": 2,
+        "name": "Ємен",
+        "map_id": "YEM",
+        "name_en": "Yemen",
+        "number_of_tourists": 27478000
+    },
+    {
+        "continent_id": 2,
+        "name": "Казахстан",
+        "map_id": "KAZ",
+        "name_en": "Kazakhstan",
+        "number_of_tourists": 17753200
+    },
+    {
+        "continent_id": 2,
+        "name": "Камбоджа",
+        "map_id": "KHM",
+        "name_en": "Cambodia",
+        "number_of_tourists": 15827000
+    },
+    {
+        "continent_id": 2,
+        "name": "Катар",
+        "map_id": "QAT",
+        "name_en": "Qatar",
+        "number_of_tourists": 2553393
+    },
+    {
+        "continent_id": 2,
+        "name": "Кіпр",
+        "map_id": "CYP",
+        "name_en": "Cyprus",
+        "number_of_tourists": 848319
+    },
+    {
+        "continent_id": 2,
+        "name": "Киргизія",
+        "map_id": "KGZ",
+        "name_en": "Kyrgyzstan",
+        "number_of_tourists": 6019500
+    },
+    {
+        "continent_id": 2,
+        "name": "Китай",
+        "map_id": "CHN",
+        "name_en": "China",
+        "number_of_tourists": 1410549741
+    },
+    {
+        "continent_id": 2,
+        "name": "КНДР",
+        "map_id": "KOR",
+        "name_en": "South Korea",
+        "number_of_tourists": 25281000
+    },
+    {
+        "continent_id": 2,
+        "name": "Кувейт",
+        "map_id": "KWT",
+        "name_en": "Kuwait",
+        "number_of_tourists": 4330308
+    },
+    {
+        "continent_id": 2,
+        "name": "Лаос",
+        "map_id": "LAO",
+        "name_en": "Laos",
+        "number_of_tourists": 6492400
+    },
+    {
+        "continent_id": 2,
+        "name": "Ліван",
+        "map_id": "LBN",
+        "name_en": "Lebanon",
+        "number_of_tourists": 5988000
+    },
+    {
+        "continent_id": 2,
+        "name": "Малайзія",
+        "map_id": "MYS",
+        "name_en": "Malaysia",
+        "number_of_tourists": 31790277
+    },
+    {
+        "continent_id": 2,
+        "name": "Мальдивські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 402071
+    },
+    {
+        "continent_id": 2,
+        "name": "Монголія",
+        "map_id": "MNG",
+        "name_en": "Mongolia",
+        "number_of_tourists": 3081677
+    },
+    {
+        "continent_id": 2,
+        "name": "М'янма",
+        "map_id": "MMR",
+        "name_en": "Myanmar",
+        "number_of_tourists": 51419420
+    },
+    {
+        "continent_id": 2,
+        "name": "Непал",
+        "map_id": "NPL",
+        "name_en": "Nepal",
+        "number_of_tourists": 28431494
+    },
+    {
+        "continent_id": 2,
+        "name": "ОАЕ",
+        "map_id": "ARE",
+        "name_en": "United Arab Emirates",
+        "number_of_tourists": 9267000
+    },
+    {
+        "continent_id": 2,
+        "name": "Оман",
+        "map_id": "OMN",
+        "name_en": "Oman",
+        "number_of_tourists": 4523401
+    },
+    {
+        "continent_id": 2,
+        "name": "Пакистан",
+        "map_id": "PAK",
+        "name_en": "Pakistan",
+        "number_of_tourists": 196174380
+    },
+    {
+        "continent_id": 2,
+        "name": "Республіка Корея",
+        "map_id": "PRK",
+        "name_en": "North Korea",
+        "number_of_tourists": 51664244
+    },
+    {
+        "continent_id": 2,
+        "name": "Саудівська Аравія",
+        "map_id": "SAU",
+        "name_en": "Saudi Arabia",
+        "number_of_tourists": 31015999
+    },
+    {
+        "continent_id": 2,
+        "name": "Сінгапур",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 5607300
+    },
+    {
+        "continent_id": 2,
+        "name": "Сирія",
+        "map_id": "SYR",
+        "name_en": "Syria",
+        "number_of_tourists": 17185170
+    },
+    {
+        "continent_id": 2,
+        "name": "Таджикистан",
+        "map_id": "TJK",
+        "name_en": "Tajikistan",
+        "number_of_tourists": 8551000
+    },
+    {
+        "continent_id": 2,
+        "name": "Таїланд",
+        "map_id": "THA",
+        "name_en": "Thailand",
+        "number_of_tourists": 68147000
+    },
+    {
+        "continent_id": 2,
+        "name": "Туркменістан",
+        "map_id": "TKM",
+        "name_en": "Turkmenistan",
+        "number_of_tourists": 5439000
+    },
+    {
+        "continent_id": 2,
+        "name": "Туреччина",
+        "map_id": "TUR",
+        "name_en": "Turkey",
+        "number_of_tourists": 78741053
+    },
+    {
+        "continent_id": 2,
+        "name": "Узбекистан",
+        "map_id": "UZB",
+        "name_en": "Uzbekistan",
+        "number_of_tourists": 31807000
+    },
+    {
+        "continent_id": 2,
+        "name": "Філіппіни",
+        "map_id": "PHL",
+        "name_en": "Philippines",
+        "number_of_tourists": 102980480
+    },
+    {
+        "continent_id": 2,
+        "name": "Шрі Ланка",
+        "map_id": "LKA",
+        "name_en": "Sri Lanka",
+        "number_of_tourists": 21866445
+    },
+    {
+        "continent_id": 2,
+        "name": "Японія",
+        "map_id": "JPN",
+        "name_en": "Japan",
+        "number_of_tourists": 127103388
+    },
+    {
+        "continent_id": 2,
+        "name": "Китайська Республіка",
+        "map_id": "TWN",
+        "name_en": "Taiwan",
+        "number_of_tourists": 23516841
+    },
+    {
+        "continent_id": 2,
+        "name": "Британська територія в Індійському океані",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 2800
+    },
+    {
+        "continent_id": 2,
+        "name": "Гонконг",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 7346700
+    },
+    {
+        "continent_id": 2,
+        "name": "Кокосові острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 596
+    },
+    {
+        "continent_id": 2,
+        "name": "Макао",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 652500
+    },
+    {
+        "continent_id": 2,
+        "name": "Острів Різдва",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 2205
+    },
+    {
+        "continent_id": 3,
+        "name": "Антарктида",
+        "map_id": "ATA",
+        "name_en": "Antarctica",
+        "number_of_tourists": 4000
+    },
+    {
+        "continent_id": 4,
+        "name": "Алжир",
+        "map_id": "DZA",
+        "name_en": "Algeria",
+        "number_of_tourists": 39813722
+    },
+    {
+        "continent_id": 4,
+        "name": "Ангола",
+        "map_id": "AGO",
+        "name_en": "Angola",
+        "number_of_tourists": 25831000
+    },
+    {
+        "continent_id": 4,
+        "name": "Бенін",
+        "map_id": "BEN",
+        "name_en": "Benin",
+        "number_of_tourists": 11167000
+    },
+    {
+        "continent_id": 4,
+        "name": "Ботсвана",
+        "map_id": "BWA",
+        "name_en": "Botswana",
+        "number_of_tourists": 2209208
+    },
+    {
+        "continent_id": 4,
+        "name": "Буркіна-Фасо",
+        "map_id": "BFA",
+        "name_en": "Burkina Faso",
+        "number_of_tourists": 19034397
+    },
+    {
+        "continent_id": 4,
+        "name": "Бурунді",
+        "map_id": "BDI",
+        "name_en": "Burundi",
+        "number_of_tourists": 11099298
+    },
+    {
+        "continent_id": 4,
+        "name": "Габон",
+        "map_id": "GAB",
+        "name_en": "Gabon",
+        "number_of_tourists": 1811079
+    },
+    {
+        "continent_id": 4,
+        "name": "Гамбія",
+        "map_id": "GMB",
+        "name_en": "Gambia",
+        "number_of_tourists": 2025527
+    },
+    {
+        "continent_id": 4,
+        "name": "Гана",
+        "map_id": "GHA",
+        "name_en": "Ghana",
+        "number_of_tourists": 28308301
+    },
+    {
+        "continent_id": 4,
+        "name": "Гвінея",
+        "map_id": "GIN",
+        "name_en": "Guinea",
+        "number_of_tourists": 10628972
+    },
+    {
+        "continent_id": 4,
+        "name": "Гвінея-Бісау",
+        "map_id": "GNB",
+        "name_en": "Guinea Bissau",
+        "number_of_tourists": 1547754
+    },
+    {
+        "continent_id": 4,
+        "name": "Джібуті",
+        "map_id": "DJI",
+        "name_en": "Djibouti",
+        "number_of_tourists": 890179
+    },
+    {
+        "continent_id": 4,
+        "name": "ДР Конго",
+        "map_id": "COD",
+        "name_en": "Democratic Republic of the Congo",
+        "number_of_tourists": 85026000
+    },
+    {
+        "continent_id": 4,
+        "name": "Єгипет",
+        "map_id": "EGY",
+        "name_en": "Egypt",
+        "number_of_tourists": 91701723
+    },
+    {
+        "continent_id": 4,
+        "name": "Замбія",
+        "map_id": "ZMB",
+        "name_en": "Zambia",
+        "number_of_tourists": 16717000
+    },
+    {
+        "continent_id": 4,
+        "name": "Зімбабве",
+        "map_id": "ZWE",
+        "name_en": "Zimbabwe",
+        "number_of_tourists": 15967000
+    },
+    {
+        "continent_id": 4,
+        "name": "Кабо-Верде",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 538535
+    },
+    {
+        "continent_id": 4,
+        "name": "Камерун",
+        "map_id": "CMR",
+        "name_en": "Cameroon",
+        "number_of_tourists": 23924000
+    },
+    {
+        "continent_id": 4,
+        "name": "Кенія",
+        "map_id": "KEN",
+        "name_en": "Kenya",
+        "number_of_tourists": 44156577
+    },
+    {
+        "continent_id": 4,
+        "name": "Коморські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 806153
+    },
+    {
+        "continent_id": 4,
+        "name": "Кот-д'Івуар",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 23254000
+    },
+    {
+        "continent_id": 4,
+        "name": "Лесото",
+        "map_id": "LSO",
+        "name_en": "Lesotho",
+        "number_of_tourists": 2160000
+    },
+    {
+        "continent_id": 4,
+        "name": "Ліберія",
+        "map_id": "LBR",
+        "name_en": "Liberia",
+        "number_of_tourists": 4001855
+    },
+    {
+        "continent_id": 4,
+        "name": "Лівія",
+        "map_id": "LBY",
+        "name_en": "Libya",
+        "number_of_tourists": 6244174
+    },
+    {
+        "continent_id": 4,
+        "name": "Маврикій",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1263747
+    },
+    {
+        "continent_id": 4,
+        "name": "Мавританія",
+        "map_id": "MRT",
+        "name_en": "Mauritania",
+        "number_of_tourists": 3537368
+    },
+    {
+        "continent_id": 4,
+        "name": "Мадагаскар",
+        "map_id": "MDG",
+        "name_en": "Madagascar",
+        "number_of_tourists": 24430325
+    },
+    {
+        "continent_id": 4,
+        "name": "Малаві",
+        "map_id": "MWI",
+        "name_en": "Malawi",
+        "number_of_tourists": 17377468
+    },
+    {
+        "continent_id": 4,
+        "name": "Малі",
+        "map_id": "MLI",
+        "name_en": "Mali",
+        "number_of_tourists": 18135000
+    },
+    {
+        "continent_id": 4,
+        "name": "Марокко",
+        "map_id": "MAR",
+        "name_en": "Morocco",
+        "number_of_tourists": 34817000
+    },
+    {
+        "continent_id": 4,
+        "name": "Мозамбік",
+        "map_id": "MOZ",
+        "name_en": "Mozambique",
+        "number_of_tourists": 26423623
+    },
+    {
+        "continent_id": 4,
+        "name": "Намібія",
+        "map_id": "NAM",
+        "name_en": "Namibia",
+        "number_of_tourists": 2436469
+    },
+    {
+        "continent_id": 4,
+        "name": "Нігер",
+        "map_id": "NER",
+        "name_en": "Niger",
+        "number_of_tourists": 20715000
+    },
+    {
+        "continent_id": 4,
+        "name": "Нігерія",
+        "map_id": "NGA",
+        "name_en": "Nigeria",
+        "number_of_tourists": 186988000
+    },
+    {
+        "continent_id": 4,
+        "name": "Республіка Конго",
+        "map_id": "COG",
+        "name_en": "Republic of the Congo",
+        "number_of_tourists": 4741000
+    },
+    {
+        "continent_id": 4,
+        "name": "Руанда",
+        "map_id": "RWA",
+        "name_en": "Rwanda",
+        "number_of_tourists": 11533446
+    },
+    {
+        "continent_id": 4,
+        "name": "Сан-Томе та Прінсіпі",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 194000
+    },
+    {
+        "continent_id": 4,
+        "name": "Сейшельські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 93186
+    },
+    {
+        "continent_id": 4,
+        "name": "Сенегал",
+        "map_id": "SEN",
+        "name_en": "Senegal",
+        "number_of_tourists": 14799859
+    },
+    {
+        "continent_id": 4,
+        "name": "Сомалі",
+        "map_id": "SOM",
+        "name_en": "Somalia",
+        "number_of_tourists": 12316895
+    },
+    {
+        "continent_id": 4,
+        "name": "Судан",
+        "map_id": "SDN",
+        "name_en": "Sudan",
+        "number_of_tourists": 41176000
+    },
+    {
+        "continent_id": 4,
+        "name": "Сьєрра-Леоне",
+        "map_id": "SLE",
+        "name_en": "Sierra Leone",
+        "number_of_tourists": 7075641
+    },
+    {
+        "continent_id": 4,
+        "name": "Танзанія",
+        "map_id": "TZA",
+        "name_en": "United Republic of Tanzania",
+        "number_of_tourists": 50142938
+    },
+    {
+        "continent_id": 4,
+        "name": "Того",
+        "map_id": "TGO",
+        "name_en": "Togo",
+        "number_of_tourists": 7143000
+    },
+    {
+        "continent_id": 4,
+        "name": "Туніс",
+        "map_id": "TUN",
+        "name_en": "Tunisia",
+        "number_of_tourists": 11154372
+    },
+    {
+        "continent_id": 4,
+        "name": "Уганда",
+        "map_id": "UGA",
+        "name_en": "Uganda",
+        "number_of_tourists": 36860700
+    },
+    {
+        "continent_id": 4,
+        "name": "ЦАР",
+        "map_id": "CAF",
+        "name_en": "Central African Republic",
+        "number_of_tourists": 5277959
+    },
+    {
+        "continent_id": 4,
+        "name": "Чад",
+        "map_id": "TCD",
+        "name_en": "Chad",
+        "number_of_tourists": 14497000
+    },
+    {
+        "continent_id": 4,
+        "name": "Екваторіальна Гвінея",
+        "map_id": "GNQ",
+        "name_en": "Equatorial Guinea",
+        "number_of_tourists": 1222442
+    },
+    {
+        "continent_id": 4,
+        "name": "Еритрея",
+        "map_id": "ERI",
+        "name_en": "Eritrea",
+        "number_of_tourists": 5352000
+    },
+    {
+        "continent_id": 4,
+        "name": "Есватіні",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1419623
+    },
+    {
+        "continent_id": 4,
+        "name": "Ефіопія",
+        "map_id": "ETH",
+        "name_en": "Ethiopia",
+        "number_of_tourists": 101853000
+    },
+    {
+        "continent_id": 4,
+        "name": "ПАР",
+        "map_id": "ZAF",
+        "name_en": "South Africa",
+        "number_of_tourists": 55908900
+    },
+    {
+        "continent_id": 4,
+        "name": "Південний Судан",
+        "map_id": "SDS",
+        "name_en": "South Sudan",
+        "number_of_tourists": 12733000
+    },
+    {
+        "continent_id": 4,
+        "name": "Авдаленд",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 417311
+    },
+    {
+        "continent_id": 4,
+        "name": "Азавад",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1295000
+    },
+    {
+        "continent_id": 4,
+        "name": "Азанія",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 70000
+    },
+    {
+        "continent_id": 4,
+        "name": "Джубаленд",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1300000
+    },
+    {
+        "continent_id": 4,
+        "name": "Пунтленд",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 3900000
+    },
+    {
+        "continent_id": 4,
+        "name": "Сахарська Арабська Демократична Республіка",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 584000
+    },
+    {
+        "continent_id": 4,
+        "name": "Азорські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 256746
+    },
+    {
+        "continent_id": 4,
+        "name": "Бір-Тавіль",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 0
+    },
+    {
+        "continent_id": 4,
+        "name": "Канарські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 2126769
+    },
+    {
+        "continent_id": 4,
+        "name": "Мадейра",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 247161
+    },
+    {
+        "continent_id": 4,
+        "name": "Майотта",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 226900
+    },
+    {
+        "continent_id": 4,
+        "name": "Мелілья",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 65488
+    },
+    {
+        "continent_id": 4,
+        "name": "Острови Святої Олени, Вознесіння та Трістан-да-Кунья",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 5679
+    },
+    {
+        "continent_id": 4,
+        "name": "Реюньйон",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 843500
+    },
+    {
+        "continent_id": 4,
+        "name": "Сеута",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 78320
+    },
+    {
+        "continent_id": 4,
+        "name": "Французькі Південні та Антарктичні території",
+        "map_id": "ATF",
+        "name_en": "French Southern and Antarctic Lands",
+        "number_of_tourists": 200
+    },
+    {
+        "continent_id": 5,
+        "name": "Австрія",
+        "map_id": "AUT",
+        "name_en": "Austria",
+        "number_of_tourists": 8741753
+    },
+    {
+        "continent_id": 5,
+        "name": "Албанія",
+        "map_id": "ALB",
+        "name_en": "Albania",
+        "number_of_tourists": 2866026
+    },
+    {
+        "continent_id": 5,
+        "name": "Андорра",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 78014
+    },
+    {
+        "continent_id": 5,
+        "name": "Білорусь",
+        "map_id": "BLR",
+        "name_en": "Belarus",
+        "number_of_tourists": 9498400
+    },
+    {
+        "continent_id": 5,
+        "name": "Бельгія",
+        "map_id": "BEL",
+        "name_en": "Belgium",
+        "number_of_tourists": 11250585
+    },
+    {
+        "continent_id": 5,
+        "name": "Болгарія",
+        "map_id": "BGR",
+        "name_en": "Bulgaria",
+        "number_of_tourists": 7153784
+    },
+    {
+        "continent_id": 5,
+        "name": "Боснія і Герцеговина",
+        "map_id": "BIH",
+        "name_en": "Bosnia and Herzegovina",
+        "number_of_tourists": 3802000
+    },
+    {
+        "continent_id": 5,
+        "name": "Ватикан",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 842
+    },
+    {
+        "continent_id": 5,
+        "name": "Великобританія",
+        "map_id": "GBR",
+        "name_en": "United Kingdom",
+        "number_of_tourists": 341183
+    },
+    {
+        "continent_id": 5,
+        "name": "Угорщина",
+        "map_id": "HUN",
+        "name_en": "Hungary",
+        "number_of_tourists": 9830485
+    },
+    {
+        "continent_id": 5,
+        "name": "Німеччина",
+        "map_id": "DEU",
+        "name_en": "Germany",
+        "number_of_tourists": 82175684
+    },
+    {
+        "continent_id": 5,
+        "name": "Греція",
+        "map_id": "GRC",
+        "name_en": "Greece",
+        "number_of_tourists": 10793526
+    },
+    {
+        "continent_id": 5,
+        "name": "Данія",
+        "map_id": "DNK",
+        "name_en": "Denmark",
+        "number_of_tourists": 5707251
+    },
+    {
+        "continent_id": 5,
+        "name": "Ірландія",
+        "map_id": "IRL",
+        "name_en": "Ireland",
+        "number_of_tourists": 4658530
+    },
+    {
+        "continent_id": 5,
+        "name": "Ісландія",
+        "map_id": "ISL",
+        "name_en": "Iceland",
+        "number_of_tourists": 332529
+    },
+    {
+        "continent_id": 5,
+        "name": "Іспанія",
+        "map_id": "ESP",
+        "name_en": "Spain",
+        "number_of_tourists": 46438422
+    },
+    {
+        "continent_id": 5,
+        "name": "Італія",
+        "map_id": "ITA",
+        "name_en": "Italy",
+        "number_of_tourists": 60665551
+    },
+    {
+        "continent_id": 5,
+        "name": "Латвія",
+        "map_id": "LVA",
+        "name_en": "Latvia",
+        "number_of_tourists": 1968957
+    },
+    {
+        "continent_id": 5,
+        "name": "Литва",
+        "map_id": "LTU",
+        "name_en": "Lithuania",
+        "number_of_tourists": 2888558
+    },
+    {
+        "continent_id": 5,
+        "name": "Ліхтенштейн",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 37662
+    },
+    {
+        "continent_id": 5,
+        "name": "Люксембург",
+        "map_id": "LUX",
+        "name_en": "Luxembourg",
+        "number_of_tourists": 576249
+    },
+    {
+        "continent_id": 5,
+        "name": "Мальта",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 434403
+    },
+    {
+        "continent_id": 5,
+        "name": "Молдова",
+        "map_id": "MDA",
+        "name_en": "Moldova",
+        "number_of_tourists": 3553056
+    },
+    {
+        "continent_id": 5,
+        "name": "Монако",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 38400
+    },
+    {
+        "continent_id": 5,
+        "name": "Нідерланди",
+        "map_id": "NLD",
+        "name_en": "Netherlands",
+        "number_of_tourists": 16979120
+    },
+    {
+        "continent_id": 5,
+        "name": "Норвегія",
+        "map_id": "NOR",
+        "name_en": "Norway",
+        "number_of_tourists": 5213985
+    },
+    {
+        "continent_id": 5,
+        "name": "Польща",
+        "map_id": "POL",
+        "name_en": "Poland",
+        "number_of_tourists": 37967209
+    },
+    {
+        "continent_id": 5,
+        "name": "Португалія",
+        "map_id": "PRT",
+        "name_en": "Portugal",
+        "number_of_tourists": 10341330
+    },
+    {
+        "continent_id": 5,
+        "name": "Росія",
+        "map_id": "RUS",
+        "name_en": "Russia",
+        "number_of_tourists": 146544700
+    },
+    {
+        "continent_id": 5,
+        "name": "Румунія",
+        "map_id": "ROU",
+        "name_en": "Romania",
+        "number_of_tourists": 19759968
+    },
+    {
+        "continent_id": 5,
+        "name": "Сан-Маріно",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 33005
+    },
+    {
+        "continent_id": 5,
+        "name": "Північна Македонія",
+        "map_id": "MKD",
+        "name_en": "Macedonia",
+        "number_of_tourists": 2071278
+    },
+    {
+        "continent_id": 5,
+        "name": "Сербія",
+        "map_id": "SRB",
+        "name_en": "Serbia",
+        "number_of_tourists": 9846582
+    },
+    {
+        "continent_id": 5,
+        "name": "Словаччина",
+        "map_id": "SVK",
+        "name_en": "Slovakia",
+        "number_of_tourists": 5426252
+    },
+    {
+        "continent_id": 5,
+        "name": "Словенія",
+        "map_id": "SVN",
+        "name_en": "Slovenia",
+        "number_of_tourists": 2064188
+    },
+    {
+        "continent_id": 5,
+        "name": "Україна",
+        "map_id": "UKR",
+        "name_en": "Ukraine",
+        "number_of_tourists": 42650186
+    },
+    {
+        "continent_id": 5,
+        "name": "Фінляндія",
+        "map_id": "FIN",
+        "name_en": "Finland",
+        "number_of_tourists": 5487308
+    },
+    {
+        "continent_id": 5,
+        "name": "Франція",
+        "map_id": "FRA",
+        "name_en": "France",
+        "number_of_tourists": 64513242
+    },
+    {
+        "continent_id": 5,
+        "name": "Хорватія",
+        "map_id": "HRV",
+        "name_en": "Croatia",
+        "number_of_tourists": 4190669
+    },
+    {
+        "continent_id": 5,
+        "name": "Чорногорія",
+        "map_id": "MNE",
+        "name_en": "Montenegro",
+        "number_of_tourists": 622218
+    },
+    {
+        "continent_id": 5,
+        "name": "Чехія",
+        "map_id": "CZE",
+        "name_en": "Czech Republic",
+        "number_of_tourists": 10553843
+    },
+    {
+        "continent_id": 5,
+        "name": "Швейцарія",
+        "map_id": "CHE",
+        "name_en": "Switzerland",
+        "number_of_tourists": 8325194
+    },
+    {
+        "continent_id": 5,
+        "name": "Швеція",
+        "map_id": "SWE",
+        "name_en": "Sweden",
+        "number_of_tourists": 9851017
+    },
+    {
+        "continent_id": 5,
+        "name": "Естонія",
+        "map_id": "EST",
+        "name_en": "Estonia",
+        "number_of_tourists": 1315944
+    },
+    {
+        "continent_id": 5,
+        "name": "Мальтійський орден",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 10500
+    },
+    {
+        "continent_id": 5,
+        "name": "Республіка Косово",
+        "map_id": "CS-KM",
+        "name_en": "Kosovo",
+        "number_of_tourists": 1771604
+    },
+    {
+        "continent_id": 5,
+        "name": "Аландські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 30361
+    },
+    {
+        "continent_id": 5,
+        "name": "Гернсі",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 62711
+    },
+    {
+        "continent_id": 5,
+        "name": "Гібралтар",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 33140
+    },
+    {
+        "continent_id": 5,
+        "name": "Джерсі",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 102700
+    },
+    {
+        "continent_id": 5,
+        "name": "Острів Мен",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 88195
+    },
+    {
+        "continent_id": 5,
+        "name": "Фарерські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 49188
+    },
+    {
+        "continent_id": 5,
+        "name": "Шпіцберген",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1872
+    },
+    {
+        "continent_id": 6,
+        "name": "Антигуа та Барбуда",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 93581
+    },
+    {
+        "continent_id": 6,
+        "name": "Багамські острови",
+        "map_id": "BHS",
+        "name_en": "The Bahamas",
+        "number_of_tourists": 393000
+    },
+    {
+        "continent_id": 6,
+        "name": "Барбадос",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 291495
+    },
+    {
+        "continent_id": 6,
+        "name": "Беліз",
+        "map_id": "BLZ",
+        "name_en": "Belize",
+        "number_of_tourists": 377968
+    },
+    {
+        "continent_id": 6,
+        "name": "Гаїті",
+        "map_id": "HTI",
+        "name_en": "Haiti",
+        "number_of_tourists": 10911819
+    },
+    {
+        "continent_id": 6,
+        "name": "Гватемала",
+        "map_id": "GTM",
+        "name_en": "Guatemala",
+        "number_of_tourists": 16555556
+    },
+    {
+        "continent_id": 6,
+        "name": "Гондурас",
+        "map_id": "HND",
+        "name_en": "Honduras",
+        "number_of_tourists": 8721014
+    },
+    {
+        "continent_id": 6,
+        "name": "Гренада",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 110566
+    },
+    {
+        "continent_id": 6,
+        "name": "Домініка",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 69393
+    },
+    {
+        "continent_id": 6,
+        "name": "Домініканська республіка",
+        "map_id": "DOM",
+        "name_en": "Dominican Republic",
+        "number_of_tourists": 10075045
+    },
+    {
+        "continent_id": 6,
+        "name": "Канада",
+        "map_id": "CAN",
+        "name_en": "Canada",
+        "number_of_tourists": 36286425
+    },
+    {
+        "continent_id": 6,
+        "name": "Коста-Ріка",
+        "map_id": "CRI",
+        "name_en": "Costa Rica",
+        "number_of_tourists": 4890379
+    },
+    {
+        "continent_id": 6,
+        "name": "Куба",
+        "map_id": "CUB",
+        "name_en": "Cuba",
+        "number_of_tourists": 11236348
+    },
+    {
+        "continent_id": 6,
+        "name": "Мексика",
+        "map_id": "MEX",
+        "name_en": "Mexico",
+        "number_of_tourists": 122273473
+    },
+    {
+        "continent_id": 6,
+        "name": "Нікарагуа",
+        "map_id": "NIC",
+        "name_en": "Nicaragua",
+        "number_of_tourists": 6262703
+    },
+    {
+        "continent_id": 6,
+        "name": "Панама",
+        "map_id": "PAN",
+        "name_en": "Panama",
+        "number_of_tourists": 4037043
+    },
+    {
+        "continent_id": 6,
+        "name": "Сальвадор",
+        "map_id": "SLV",
+        "name_en": "Salvador",
+        "number_of_tourists": 6460271
+    },
+    {
+        "continent_id": 6,
+        "name": "Сент-Вінсент та Гренадини",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 110255
+    },
+    {
+        "continent_id": 6,
+        "name": "Сент-Кітс та Невіс",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 52329
+    },
+    {
+        "continent_id": 6,
+        "name": "Сент-Люсія",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 172818
+    },
+    {
+        "continent_id": 6,
+        "name": "США",
+        "map_id": "USA",
+        "name_en": "United States of America",
+        "number_of_tourists": 322762018
+    },
+    {
+        "continent_id": 6,
+        "name": "Трінідад і Тобаго",
+        "map_id": "TTO",
+        "name_en": "Trinidad and Tobago",
+        "number_of_tourists": 1349667
+    },
+    {
+        "continent_id": 6,
+        "name": "Ямайка",
+        "map_id": "JAM",
+        "name_en": "Jamaica",
+        "number_of_tourists": 2723000
+    },
+    {
+        "continent_id": 6,
+        "name": "Ангілья",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 16752
+    },
+    {
+        "continent_id": 6,
+        "name": "Аруба",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 113648
+    },
+    {
+        "continent_id": 6,
+        "name": "Бермудські острови",
+        "map_id": "BMU",
+        "name_en": "Bermuda",
+        "number_of_tourists": 61735
+    },
+    {
+        "continent_id": 6,
+        "name": "Бонайре",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 13389
+    },
+    {
+        "continent_id": 6,
+        "name": "Британські Віргінські острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 29151
+    },
+    {
+        "continent_id": 6,
+        "name": "Віргінські острови США",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 102951
+    },
+    {
+        "continent_id": 6,
+        "name": "Гаваї",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 1374810
+    },
+    {
+        "continent_id": 6,
+        "name": "Гваделупа",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 401554
+    },
+    {
+        "continent_id": 6,
+        "name": "Гренландія",
+        "map_id": "GRL",
+        "name_en": "Greenland",
+        "number_of_tourists": 57728
+    },
+    {
+        "continent_id": 6,
+        "name": "Кайманові острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 59054
+    },
+    {
+        "continent_id": 6,
+        "name": "Кюрасао",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 158986
+    },
+    {
+        "continent_id": 6,
+        "name": "Мартініка",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 378200
+    },
+    {
+        "continent_id": 6,
+        "name": "Монтсеррат",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 5267
+    },
+    {
+        "continent_id": 6,
+        "name": "Пуерто-Ріко",
+        "map_id": "PRI",
+        "name_en": "Puerto Rico",
+        "number_of_tourists": 3578056
+    },
+    {
+        "continent_id": 6,
+        "name": "Саба",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 2000
+    },
+    {
+        "continent_id": 6,
+        "name": "Сен-Бартелемі",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 9417
+    },
+    {
+        "continent_id": 6,
+        "name": "Сен-Мартен",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 36457
+    },
+    {
+        "continent_id": 6,
+        "name": "Сен-П'єр та Мікелон",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 5595
+    },
+    {
+        "continent_id": 6,
+        "name": "Синт-Мартен",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 39410
+    },
+    {
+        "continent_id": 6,
+        "name": "Синт-Естатіус",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 3100
+    },
+    {
+        "continent_id": 6,
+        "name": "Теркс та Кайкос",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 36689
+    },
+    {
+        "continent_id": 7,
+        "name": "Аргентина",
+        "map_id": "ARG",
+        "name_en": "Argentina",
+        "number_of_tourists": 43847000
+    },
+    {
+        "continent_id": 7,
+        "name": "Болівія",
+        "map_id": "BOL",
+        "name_en": "Bolivia",
+        "number_of_tourists": 10985059
+    },
+    {
+        "continent_id": 7,
+        "name": "Бразилія",
+        "map_id": "BRA",
+        "name_en": "Brazil",
+        "number_of_tourists": 206081432
+    },
+    {
+        "continent_id": 7,
+        "name": "Венесуела",
+        "map_id": "VEN",
+        "name_en": "Venezuela",
+        "number_of_tourists": 31028637
+    },
+    {
+        "continent_id": 7,
+        "name": "Гайана",
+        "map_id": "GUY",
+        "name_en": "Guyana",
+        "number_of_tourists": 741962
+    },
+    {
+        "continent_id": 7,
+        "name": "Колумбія",
+        "map_id": "COL",
+        "name_en": "Colombia",
+        "number_of_tourists": 48892070
+    },
+    {
+        "continent_id": 7,
+        "name": "Парагвай",
+        "map_id": "PRY",
+        "name_en": "Paraguay",
+        "number_of_tourists": 6854536
+    },
+    {
+        "continent_id": 7,
+        "name": "Перу",
+        "map_id": "PER",
+        "name_en": "Peru",
+        "number_of_tourists": 31488625
+    },
+    {
+        "continent_id": 7,
+        "name": "Сурінам",
+        "map_id": "SUR",
+        "name_en": "Suriname",
+        "number_of_tourists": 558773
+    },
+    {
+        "continent_id": 7,
+        "name": "Уругвай",
+        "map_id": "URY",
+        "name_en": "Uruguay",
+        "number_of_tourists": 3480222
+    },
+    {
+        "continent_id": 7,
+        "name": "Чилі",
+        "map_id": "CHL",
+        "name_en": "Chile",
+        "number_of_tourists": 18006407
+    },
+    {
+        "continent_id": 7,
+        "name": "Еквадор",
+        "map_id": "ECU",
+        "name_en": "Ecuador",
+        "number_of_tourists": 16599593
+    },
+    {
+        "continent_id": 7,
+        "name": "Гвіана",
+        "map_id": "GUF",
+        "name_en": "Guiana",
+        "number_of_tourists": 254500
+    },
+    {
+        "continent_id": 7,
+        "name": "Фолклендські острови",
+        "map_id": "FLK",
+        "name_en": "Falkland Islands",
+        "number_of_tourists": 2932
+    },
+    {
+        "continent_id": 7,
+        "name": "Південна Георгія та Південні Сандвічеві острови",
+        "map_id": null,
+        "name_en": null,
+        "number_of_tourists": 30
+    }
+]

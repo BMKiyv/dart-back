@@ -1,0 +1,3813 @@
+[
+    {
+        "uuid": "",
+        "title": "",
+        "level": 1,
+        "order_position": 0,
+        "subgroups": [
+            {
+                "uuid": null,
+                "title": "personal_data",
+                "level": 1,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": null,
+                        "title": "name_of_legal_entity",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "phone",
+                        "mask": "phone",
+                        "type": "text",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "fax",
+                        "mask": "fax",
+                        "type": "text",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "head_full_name",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "two-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "email",
+                        "mask": "email",
+                        "type": "text",
+                        "order_position": 4,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "code",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": null,
+                "title": "personal_location",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": null,
+                        "title": "house_type",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "house_number",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "building_type",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "building_number",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "street",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 4,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "population_item",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 5,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "district",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 6,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "state",
+                        "mask": "",
+                        "type": "text",
+                        "order_position":7,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": null,
+                        "title": "zip",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 8,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": null,
+                "title": "business_location",
+                "level": 1,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": null,
+                        "title": "location_of_the_activity",
+                        "mask": "",
+                        "type": "text",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": null,
+                "title": "activity_data",
+                "level": 1,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": null,
+                        "title": "type_of_activity",
+                        "mask": "",
+                        "type": "select",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "two-third-row",
+                        "validation": [
+                            "required"
+                        ],
+                        "options": [
+                            {
+                                "title": "Виїзний туризм"
+                            },
+                            {
+                                "title": "В’їзний туризм"
+                            },
+                            {
+                                "title": "Внутрішній туризм"
+                            }
+                        ],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "891bab26-62e1-4e59-852b-45240590ba01",
+        "title": "general_economic_indicators",
+        "order_position": 1,
+        "subgroups": [
+            {
+                "uuid": "38246984-fe61-4976-a177-1f2f6b7a9bde",
+                "title": "employees",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "52a96630-7143-4d15-a3a8-1ee9b5e24996",
+                        "title": "total_average_employees",
+                        "mask": "peoples",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "b1ca3ffd-ecd4-4f82-8e8b-72e05fdddc6c",
+                        "title": "sum_educated_employees",
+                        "mask": "peoples",
+                        "order_position": 1,
+                        "type": "number",
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "eb17929a-a9d9-4a74-8821-95609520388e",
+                        "title": "sum_women_employees",
+                        "mask": "peoples",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c9eb0107-cc3d-44f7-b206-dd2111f779f4",
+                        "title": "sum_employess_under_thirty",
+                        "mask": "peoples",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "7bf4261c-9fe3-4007-a641-18de112c2e5f",
+                "title": "income",
+                "level": 0,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "cd36a34e-37a7-40e6-b63b-b4fbb9315004",
+                        "title": "income_tourist_services",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "full-row-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3f049b72-5643-4ec2-9af3-01b2ed97ad5e",
+                        "title": "from_excursion_activities",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8fc50767-a933-4cad-8a1a-175d76bd4c1b",
+                        "title": "income_fees",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "full-row-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "996e3db8-05ea-4ecd-a060-ba734f52b7da",
+                "title": "spents",
+                "level": 0,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "6fca877a-5e4a-41bd-9d09-aac85d648ed2",
+                        "title": "operational_spents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "e723cd40-a189-4fe8-9213-1ae2afe4aa20",
+                            "579ae284-213d-43fa-bfa5-30619df1db9a",
+                            "c93639b0-7adb-4262-9564-6beeb9a5bf21",
+                            "f2107dbe-9971-4d20-8a0f-ed4bcbc1638e",
+                            "f6421188-13af-468a-8c6c-6eebaf608ba6"
+                        ],
+                        "classnames": "full-row-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e723cd40-a189-4fe8-9213-1ae2afe4aa20",
+                        "title": "material_costs",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "579ae284-213d-43fa-bfa5-30619df1db9a",
+                        "title": "salarу_costs",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c93639b0-7adb-4262-9564-6beeb9a5bf21",
+                        "title": "social_contributions",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f2107dbe-9971-4d20-8a0f-ed4bcbc1638e",
+                        "title": "depreciation_amount",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 4,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f6421188-13af-468a-8c6c-6eebaf608ba6",
+                        "title": "other_expense",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 5,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f7d5c440-35a4-4428-9c1e-d3178191369f",
+                        "title": "agents_maintenance_costs",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 6,
+                        "sum_of": [],
+                        "classnames": "full-row-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e142faee-5da2-433e-9f71-891e5a9faeb9",
+                        "title": "budget_payments",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 7,
+                        "sum_of": [],
+                        "classnames": "full-row-report",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "e0923167-0537-40c6-acb7-46392e49962e",
+        "title": "service_costs",
+        "order_position": 2,
+        "subgroups": [
+            {
+                "uuid": "34bec65c-41fd-4303-8004-38c30ece6fef",
+                "title": "service_costs_total",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "78ab1562-1126-446d-8688-87b7c265ab8b",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "55f23244-9f54-4298-b687-a5e4340d3369",
+                            "c51b49db-999f-4bfe-aeae-222aea25f59b"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "55f23244-9f54-4298-b687-a5e4340d3369",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "e4501461-aefc-42df-ba44-474470613844",
+                            "0ec58eaf-3336-4cbd-af2c-dd9284e0c0c7",
+                            "24201f06-dceb-4e1f-9810-a0681dfdb1e8",
+                            "b66317a3-0249-40a1-a363-d376cf3e1bfd",
+                            "62aa4222-ed65-4f2e-9914-d576d9fdd7e1",
+                            "dd5b33fa-37cc-4f9b-bc29-46409c668eb5",
+                            "d485ced7-4614-4c67-a2b9-f6cae190b619",
+                            "dea74618-50ab-47f7-b179-ed6940a6d100"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "c51b49db-999f-4bfe-aeae-222aea25f59b",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "9a29dc5d-798e-438e-9614-0c7f266d716c",
+                            "f305bf15-13dd-44eb-af2d-9779d1905ab2",
+                            "396366ca-33a4-4645-abb4-a39453466ac0",
+                            "a12e497e-1216-4e3b-a7b0-0c8a57a65b0a",
+                            "506b7a17-73f1-4dd5-8152-a643038ac9a7",
+                            "9e946f20-ae0c-4b00-a8b5-630c0757d37c",
+                            "154e9d41-3a2c-475c-9b64-359e6edb7dd0",
+                            "effed88f-e112-460f-92f1-091d4b1dd104"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "36e34a30-2d02-470c-a29c-6e66e055a17c",
+                "title": "accommodation_total",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "81cb0802-77ad-4990-83fb-8677cc699902",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "e4501461-aefc-42df-ba44-474470613844",
+                            "9a29dc5d-798e-438e-9614-0c7f266d716c"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e4501461-aefc-42df-ba44-474470613844",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "a1e866c2-39e9-40f5-8aca-1b280f7029a2",
+                            "a979764c-d8bb-4d52-90d9-86ab7dd7af08"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9a29dc5d-798e-438e-9614-0c7f266d716c",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "0b043bae-3e8d-4498-882a-1951aa690100",
+                            "409233f5-ecef-4132-a053-106aa553be01"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "9004aee5-e1c7-4472-8707-588f556c7e5a",
+                "title": "accommodation_hotels",
+                "level": 1,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "c59db977-27e5-4e39-bd2a-fee8a4fc0987",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "a979764c-d8bb-4d52-90d9-86ab7dd7af08",
+                            "0b043bae-3e8d-4498-882a-1951aa690100"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a979764c-d8bb-4d52-90d9-86ab7dd7af08",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0b043bae-3e8d-4498-882a-1951aa690100",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "0629575b-e209-40f4-94d2-14bd7bbe601c",
+                "title": "accommodation_privat",
+                "level": 1,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "46a354c9-ecbf-4843-9c07-76e575a71f05",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "a1e866c2-39e9-40f5-8aca-1b280f7029a2",
+                            "409233f5-ecef-4132-a053-106aa553be01"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a1e866c2-39e9-40f5-8aca-1b280f7029a2",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "409233f5-ecef-4132-a053-106aa553be01",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "764c2c2c-b648-45c2-91a0-896b97bc7a18",
+                "title": "transport",
+                "level": 1,
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "f889c1f3-ea5e-4cb1-b090-cc9251961d8f",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "0ec58eaf-3336-4cbd-af2c-dd9284e0c0c7",
+                            "f305bf15-13dd-44eb-af2d-9779d1905ab2"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0ec58eaf-3336-4cbd-af2c-dd9284e0c0c7",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "96b34897-9348-436a-a0de-ea4d0f4809ec",
+                            "a39a4f93-f149-4e10-a43a-3bd7a7edcb92",
+                            "d8330273-66c0-4eb9-802e-caa32775a062",
+                            "8fad4936-c581-465a-81db-6fef8068ac59",
+                            "a2a24d0c-584d-4434-98db-d2ee6c8e4760",
+                            "7439d155-3da0-46ae-af25-39b5abd861fc"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f305bf15-13dd-44eb-af2d-9779d1905ab2",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "62d40907-c860-49a9-beeb-7d129c33dc07",
+                            "99e09336-82f3-4c94-825d-eed984971954",
+                            "d7bddba8-55af-4e55-8707-01ee9a7beeca",
+                            "8ca3b5aa-8b38-4143-a0e9-47d2bb630e22",
+                            "0ea94ed7-4a70-4d7e-a882-3d837c006806",
+                            "a73d8246-7b91-45b7-99cd-3df312718e87"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "64b02d4a-0633-4660-8b0a-f2f1b4b634da",
+                "title": "transport_railroad",
+                "level": 1,
+                "order_position": 5,
+                "criterias": [
+                    {
+                        "uuid": "3cfec113-322b-4df5-91c4-6ed340b6de97",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "96b34897-9348-436a-a0de-ea4d0f4809ec",
+                            "62d40907-c860-49a9-beeb-7d129c33dc07"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "96b34897-9348-436a-a0de-ea4d0f4809ec",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "62d40907-c860-49a9-beeb-7d129c33dc07",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "449b923a-6d4a-4a6e-82c1-f9ea6d1334ad",
+                "title": "transport_air",
+                "level": 1,
+                "order_position": 6,
+                "criterias": [
+                    {
+                        "uuid": "37fbb361-3576-46c5-913c-cf27b1a47288",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "a39a4f93-f149-4e10-a43a-3bd7a7edcb92",
+                            "99e09336-82f3-4c94-825d-eed984971954"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a39a4f93-f149-4e10-a43a-3bd7a7edcb92",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "99e09336-82f3-4c94-825d-eed984971954",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "980090f2-d3c2-4583-854f-79715b6f041b",
+                "title": "transport_water",
+                "level": 1,
+                "order_position": 7,
+                "criterias": [
+                    {
+                        "uuid": "53722b57-f386-470f-9570-af186a76d8c4",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "d8330273-66c0-4eb9-802e-caa32775a062",
+                            "d7bddba8-55af-4e55-8707-01ee9a7beeca"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "d8330273-66c0-4eb9-802e-caa32775a062",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "d7bddba8-55af-4e55-8707-01ee9a7beeca",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "f0b1f3cf-0aa6-4f2d-a841-b5bb56e57fb8",
+                "title": "transport_city",
+                "level": 1,
+                "order_position": 8,
+                "criterias": [
+                    {
+                        "uuid": "ad514d18-dcf0-47fc-8385-8d25e7821c03",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "8fad4936-c581-465a-81db-6fef8068ac59",
+                            "8ca3b5aa-8b38-4143-a0e9-47d2bb630e22"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8fad4936-c581-465a-81db-6fef8068ac59",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8ca3b5aa-8b38-4143-a0e9-47d2bb630e22",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "70494c2b-e28e-4fb2-9ca0-965ef154109c",
+                "title": "transport_tour_buses",
+                "level": 1,
+                "order_position": 9,
+                "criterias": [
+                    {
+                        "uuid": "e678db6e-77d2-4320-8c39-2dade498cf27",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "a2a24d0c-584d-4434-98db-d2ee6c8e4760",
+                            "0ea94ed7-4a70-4d7e-a882-3d837c006806"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a2a24d0c-584d-4434-98db-d2ee6c8e4760",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0ea94ed7-4a70-4d7e-a882-3d837c006806",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "dcefe776-1ba3-440a-bf4f-86e710f42a11",
+                "title": "transport_rental",
+                "level": 1,
+                "order_position": 10,
+                "criterias": [
+                    {
+                        "uuid": "0bedb209-bd20-4fb9-b269-a24e42bf647b",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "7439d155-3da0-46ae-af25-39b5abd861fc",
+                            "a73d8246-7b91-45b7-99cd-3df312718e87"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7439d155-3da0-46ae-af25-39b5abd861fc",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a73d8246-7b91-45b7-99cd-3df312718e87",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "5e9b8434-2998-457c-a959-789db76692a8",
+                "title": "food",
+                "level": 0,
+                "order_position": 11,
+                "criterias": [
+                    {
+                        "uuid": "1623eac0-15ef-4460-a4be-06487801f07f",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "24201f06-dceb-4e1f-9810-a0681dfdb1e8",
+                            "396366ca-33a4-4645-abb4-a39453466ac0"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "24201f06-dceb-4e1f-9810-a0681dfdb1e8",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "396366ca-33a4-4645-abb4-a39453466ac0",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "eb9d5fda-ef83-4b59-a43b-b0d5557e5aaa",
+                "title": "medicine",
+                "level": 0,
+                "order_position": 12,
+                "criterias": [
+                    {
+                        "uuid": "1a5ca780-0440-4c49-a8a4-8af5ad8f14f9",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "b66317a3-0249-40a1-a363-d376cf3e1bfd",
+                            "a12e497e-1216-4e3b-a7b0-0c8a57a65b0a"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "b66317a3-0249-40a1-a363-d376cf3e1bfd",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a12e497e-1216-4e3b-a7b0-0c8a57a65b0a",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "aaf9c3de-ac9e-4fb9-b842-9984f31d30fb",
+                "title": "tour_service",
+                "level": 0,
+                "order_position": 13,
+                "criterias": [
+                    {
+                        "uuid": "4f08a9ac-80b4-40e8-9b51-2094181d42c9",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "62aa4222-ed65-4f2e-9914-d576d9fdd7e1",
+                            "506b7a17-73f1-4dd5-8152-a643038ac9a7"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "62aa4222-ed65-4f2e-9914-d576d9fdd7e1",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "506b7a17-73f1-4dd5-8152-a643038ac9a7",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "31dcd9ec-2efa-4c12-bee3-829f8a3a2295",
+                "title": "visa_service",
+                "level": 0,
+                "order_position": 14,
+                "criterias": [
+                    {
+                        "uuid": "33449afb-f706-4b4e-a9ff-6b03a1adad1b",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "dd5b33fa-37cc-4f9b-bc29-46409c668eb5",
+                            "9e946f20-ae0c-4b00-a8b5-630c0757d37c"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "dd5b33fa-37cc-4f9b-bc29-46409c668eb5",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9e946f20-ae0c-4b00-a8b5-630c0757d37c",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "f143ab83-1563-4b52-b685-ab88c4af3263",
+                "title": "culture",
+                "level": 0,
+                "order_position": 15,
+                "criterias": [
+                    {
+                        "uuid": "e0335eff-05c9-4ddc-b705-ce6be76a810c",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "d485ced7-4614-4c67-a2b9-f6cae190b619",
+                            "154e9d41-3a2c-475c-9b64-359e6edb7dd0"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "d485ced7-4614-4c67-a2b9-f6cae190b619",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "154e9d41-3a2c-475c-9b64-359e6edb7dd0",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "2e72e863-cf25-4cb1-85e4-0f92ddaa8c65",
+                "title": "other_services",
+                "level": 0,
+                "order_position": 16,
+                "criterias": [
+                    {
+                        "uuid": "ab3a2bc8-7ea7-4b3d-a81f-64e7bef170eb",
+                        "title": "total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "dea74618-50ab-47f7-b179-ed6940a6d100",
+                            "effed88f-e112-460f-92f1-091d4b1dd104"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "dea74618-50ab-47f7-b179-ed6940a6d100",
+                        "title": "residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "effed88f-e112-460f-92f1-091d4b1dd104",
+                        "title": "non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "84cdda7e-4860-4f81-ae9c-dd7627dc60bf",
+        "title": "number_of_tours_sold",
+        "order_position": 3,
+        "subgroups": [
+            {
+                "uuid": "9eebe918-d724-4243-988b-61bd9cc7563b",
+                "title": "number_of_tours_sold_total",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "4a513433-7dfa-4b2c-b6f4-c5e52bdcce63",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "cd4021d5-b66c-4bea-b821-98629d939040",
+                            "be892566-6796-441d-a3bb-e80df5b0a5e3"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "6627f7f9-9818-4de0-ad7a-6e2a345b93d0",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "04bac714-ebd5-4930-9ac6-53180dc47379",
+                            "585404a8-ea7f-4127-8bbe-26a2a937b605"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3cdd5415-966b-4a02-ab57-3e9c25594e62",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "f1a86cae-c90a-40f8-b9fb-71dba6ad55a1",
+                            "560a90e4-a2d9-489e-ac2f-0fec4db14680"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "e4db5c53-c30a-4594-a34d-485fd0aafbb1",
+                "title": "sold_to_other_organisations",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "cd4021d5-b66c-4bea-b821-98629d939040",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "04bac714-ebd5-4930-9ac6-53180dc47379",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "f1a86cae-c90a-40f8-b9fb-71dba6ad55a1",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "851910a6-dfec-4cfe-8374-4a36df37589e",
+                "title": "sold_to_population",
+                "level": 1,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "be892566-6796-441d-a3bb-e80df5b0a5e3",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "e9ffcb03-fa04-4bcc-aa57-f87d5104bf1c",
+                            "8b792bf2-7ba7-4daf-94e5-a262aa14941c",
+                            "b46ac510-9792-4fbe-8317-d65b1ab0f947"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "585404a8-ea7f-4127-8bbe-26a2a937b605",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "38d2b32e-df6a-4a82-91ab-6097b93419e1",
+                            "592b96f9-79e0-41c0-82c5-086873b97496",
+                            "df62023c-8d84-4a8b-bd6a-f001fc2e318a"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "560a90e4-a2d9-489e-ac2f-0fec4db14680",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "17cc00b0-f2d2-4739-b9ad-f487ce34725f",
+                            "bde1e865-2fc6-4c19-a562-7e5d88033b91",
+                            "4ed339fe-52ff-4174-b9f0-869a76adc1ba"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "23d01387-0147-4c4e-aa56-d969c87e625a",
+                "title": "citizens_inner_tourism",
+                "level": 2,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "e9ffcb03-fa04-4bcc-aa57-f87d5104bf1c",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "38d2b32e-df6a-4a82-91ab-6097b93419e1",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "17cc00b0-f2d2-4739-b9ad-f487ce34725f",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "d810e9ea-c82d-4d32-867b-130e1e0c69a7",
+                "title": "citizens_outer_tourism",
+                "level": 2,
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "8b792bf2-7ba7-4daf-94e5-a262aa14941c",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "592b96f9-79e0-41c0-82c5-086873b97496",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "bde1e865-2fc6-4c19-a562-7e5d88033b91",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "58ca14a0-8458-4c6e-92bd-f3e25f3f9c1c",
+                "title": "foreigners_inner_tourism",
+                "level": 2,
+                "order_position": 5,
+                "criterias": [
+                    {
+                        "uuid": "b46ac510-9792-4fbe-8317-d65b1ab0f947",
+                        "title": "amount_of_tours",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "df62023c-8d84-4a8b-bd6a-f001fc2e318a",
+                        "title": "cost_of_tours",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "4ed339fe-52ff-4174-b9f0-869a76adc1ba",
+                        "title": "amount_of_days",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "64fcd230-30a2-4aa9-b74e-aac28ae0b754",
+        "title": "number_of_tourists_served",
+        "order_position": 4,
+        "subgroups": [
+            {
+                "uuid": "2f39b932-79c1-426f-bb74-26b0a395f8d0",
+                "title": "number_of_tourists_served_total",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "32ce9b63-1532-4f27-98f4-36c554dd0025",
+                        "title": "tourists_served_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "73b29cd5-76c7-4cec-a6a7-3b23ebff411a",
+                        "title": "tourists_served_non_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "d07e2157-477e-4d62-a89b-41fa9a229bfd",
+                "title": "country_name",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "b319a2f7-5ebc-4f64-a592-882b3123bf59",
+                        "title": "tourists_served_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "504ae826-ef24-4d82-9f89-948bdd40851b",
+                        "title": "tourists_served_non_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "9a3f265a-c14e-4a95-8950-57f0715082f1",
+                "title": "number_of_tourists_served_abroad",
+                "level": 0,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "695cd1b7-9f49-424c-9e99-50d827c0ccf6",
+                        "title": "tourists_served_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "fc1e13c0-9d53-4bb7-becf-6069b8c79342",
+                        "title": "tourists_served_non_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "df80acbf-c20a-4e4a-9b29-b43c17bc0abf",
+                "title": "country_name",
+                "level": 1,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "64375943-49e0-4cd1-a730-9d90a56080ff",
+                        "title": "tourists_served_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0c2608b5-9164-465d-adfa-a55b25f21310",
+                        "title": "tourists_served_non_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "277da016-137a-4890-a7f9-c755d5709ad9",
+                "title": "number_of_tourists_served_info",
+                "level": 1,
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "f2bd55e7-d596-4b18-b4a4-7c8f37dcf70a",
+                        "title": "tourists_served_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8927c5cb-1caf-4564-905e-abdf4ffdaecf",
+                        "title": "tourists_served_non_citizens",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "ef96b97f-e570-46b3-b3c3-26f469e845fa",
+        "title": "tourists_by_purpose_of_visit",
+        "order_position": 5,
+        "subgroups": [
+            {
+                "uuid": "552d4575-d6a9-468f-b61d-d3d2c88aa803",
+                "title": "tourists_by_purpose_of_visit_total",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "856280d3-f658-4654-85ab-8c9f865a5b15",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "1da1d51c-13af-48a9-8b6c-3f6f7a5d09d2",
+                            "84a37bc7-de16-40a2-a907-d9bee6631cf4",
+                            "bf776ac6-6220-48f8-9596-c376ef6fe7e5"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "1da1d51c-13af-48a9-8b6c-3f6f7a5d09d2",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "9cc2cb5a-0aae-462c-806d-a5ab956329e0",
+                            "93a096a0-a76c-4a1c-bf14-4694ffe3b096",
+                            "57e077bc-ca0b-4aaf-9f3f-ca12e4dd3fd3",
+                            "237f7713-0387-48d1-9729-250c6ef8d014",
+                            "2d3c88b7-af74-4f83-b440-34b0c2a8dcdf",
+                            "812f75a0-3823-4236-b8ef-e07cfaa0c438",
+                            "45c50233-8295-463f-9b19-f19e6294cfa6",
+                            "4e6a0914-cd73-40a3-b096-3f7b9941193c",
+                            "211154a9-b56b-43b7-a21f-cca149814085",
+                            "198dab9a-b934-4058-a409-20ee908932d0",
+                            "6b2b19d6-77fd-4cf2-b6e6-32bd22827a0a",
+                            "d86a0988-7916-478c-8a29-72a934e61865",
+                            "85909326-996a-410b-8aa5-bdda0fb83708",
+                            "d22d3d2b-ef7f-455e-b503-7823c351242b",
+                            "836f7fa5-6bf3-4d4c-8ebf-d0815204cfe3",
+                            "7500c89a-a869-4d91-9030-0501fcc0c694"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "84a37bc7-de16-40a2-a907-d9bee6631cf4",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [
+                            "3c5fb629-573d-48fc-b599-1f39778b77f8",
+                            "346bbc57-3d2f-4305-a1dd-6661c8368947",
+                            "7cc0de8b-e057-4ea4-88ca-c7183521c61c",
+                            "269e0177-366c-4688-b88b-ba8a09913b52",
+                            "e89022d5-0117-4a42-b1e9-ef19f6e77bc6",
+                            "e8d98b2a-3f3f-4f61-8142-59ef4d899e4e",
+                            "9f0cf6ac-9957-4157-b84d-758a4b0c715c",
+                            "583adccf-3ed9-4274-a8bf-401c9ee36ce4",
+                            "92c8004a-88af-42ad-9030-245a09f4ced0",
+                            "e6b27579-62fd-441c-bb78-ae0df33db47f",
+                            "95bcb18c-8b5d-4562-9cc3-29a1b344ef72",
+                            "385da325-1d98-4c7c-bf57-f64a2910f69a",
+                            "faf6866a-6d1c-4ad9-9569-fdeab8615a8a",
+                            "92d9c2b7-28ab-4995-8810-3b843875d9cc",
+                            "e0d6ca89-acf7-412f-a816-4ca4c04e9a46",
+                            "91ddc79e-076b-47cf-a7bf-c1cc3ef78b08"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "bf776ac6-6220-48f8-9596-c376ef6fe7e5",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [
+                            "ccf5596b-3b10-4bdc-accb-ed9ca393651d",
+                            "611bc315-abd9-486d-8d5c-94e26975b692",
+                            "525bd983-7c7d-4f06-ae8c-9a7d16529b98",
+                            "8de9a98a-9e30-4649-883f-a81553c41c3e",
+                            "5b8f88cd-9677-4799-aa7b-266fea564c89",
+                            "41805b40-bcf2-42a7-ace7-c2b027db7542",
+                            "8c2f13b9-ba60-466c-bf8d-68e59d8e0db5",
+                            "0628b693-ea8b-4515-b037-f39a508b70ab",
+                            "3d0289d9-7f77-46d6-96de-34be322cf67d",
+                            "3341b9b8-88b6-4441-851d-345d689a41c5",
+                            "6d40dd78-21a0-45f5-a073-eca390e84aba",
+                            "294cc980-b3d7-4559-a595-b39e95060ae5",
+                            "60e1adc6-f856-47bc-93bc-0af0db82d442",
+                            "2f98bc27-f141-40ae-877c-8ebcad9d1f69",
+                            "60d4ae33-209b-403f-a087-5800a42e3def",
+                            "7e230b7c-dc29-4d87-8ca0-260f4be66ea2"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "aa66483c-9b8d-4a2b-9f39-c8eb17b40ddb",
+                "title": "tourists_by_purpose_business",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "ac96df61-83fd-41b8-ad5b-104f8dd0b54f",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "9cc2cb5a-0aae-462c-806d-a5ab956329e0",
+                            "3c5fb629-573d-48fc-b599-1f39778b77f8",
+                            "ccf5596b-3b10-4bdc-accb-ed9ca393651d"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9cc2cb5a-0aae-462c-806d-a5ab956329e0",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3c5fb629-573d-48fc-b599-1f39778b77f8",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "ccf5596b-3b10-4bdc-accb-ed9ca393651d",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "5a0bd10e-1630-4d7b-8048-31ce2d1a93ca",
+                "title": "tourists_by_purpose_cultural",
+                "level": 1,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "5531876c-950e-4d3a-ad84-b061f1ef764e",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "93a096a0-a76c-4a1c-bf14-4694ffe3b096",
+                            "346bbc57-3d2f-4305-a1dd-6661c8368947",
+                            "611bc315-abd9-486d-8d5c-94e26975b692"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "93a096a0-a76c-4a1c-bf14-4694ffe3b096",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "346bbc57-3d2f-4305-a1dd-6661c8368947",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "611bc315-abd9-486d-8d5c-94e26975b692",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "8865637f-7db6-4877-9a21-e868c57794fb",
+                "title": "tourists_by_purpose_city",
+                "level": 1,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "892774eb-e74b-49de-b7ef-dff9050b8a4c",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "57e077bc-ca0b-4aaf-9f3f-ca12e4dd3fd3",
+                            "7cc0de8b-e057-4ea4-88ca-c7183521c61c",
+                            "525bd983-7c7d-4f06-ae8c-9a7d16529b98"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "57e077bc-ca0b-4aaf-9f3f-ca12e4dd3fd3",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7cc0de8b-e057-4ea4-88ca-c7183521c61c",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "525bd983-7c7d-4f06-ae8c-9a7d16529b98",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "eff7b15b-baab-4d0a-a958-1b4518deda4c",
+                "title": "tourists_by_purpose_eco",
+                "level": 1,
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "6486b6ef-e79a-4ba5-aa5a-551903bbea8a",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "237f7713-0387-48d1-9729-250c6ef8d014",
+                            "269e0177-366c-4688-b88b-ba8a09913b52",
+                            "8de9a98a-9e30-4649-883f-a81553c41c3e"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "237f7713-0387-48d1-9729-250c6ef8d014",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "269e0177-366c-4688-b88b-ba8a09913b52",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8de9a98a-9e30-4649-883f-a81553c41c3e",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "cd5a6c73-3389-4a6c-b259-c10d316b3364",
+                "title": "tourists_by_purpose_medical",
+                "level": 1,
+                "order_position": 5,
+                "criterias": [
+                    {
+                        "uuid": "fc56b96b-4cd7-4827-bebf-7b7c562534a2",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "2d3c88b7-af74-4f83-b440-34b0c2a8dcdf",
+                            "e89022d5-0117-4a42-b1e9-ef19f6e77bc6",
+                            "5b8f88cd-9677-4799-aa7b-266fea564c89"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "2d3c88b7-af74-4f83-b440-34b0c2a8dcdf",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e89022d5-0117-4a42-b1e9-ef19f6e77bc6",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "5b8f88cd-9677-4799-aa7b-266fea564c89",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "f3d798de-948f-4346-903d-51ccafdaa0d8",
+                "title": "tourists_by_purpose_events",
+                "level": 1,
+                "order_position": 6,
+                "criterias": [
+                    {
+                        "uuid": "66805e3e-10fd-4eb7-ac6a-39f280db4aa4",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "812f75a0-3823-4236-b8ef-e07cfaa0c438",
+                            "e8d98b2a-3f3f-4f61-8142-59ef4d899e4e",
+                            "41805b40-bcf2-42a7-ace7-c2b027db7542"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "812f75a0-3823-4236-b8ef-e07cfaa0c438",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e8d98b2a-3f3f-4f61-8142-59ef4d899e4e",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "41805b40-bcf2-42a7-ace7-c2b027db7542",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "d53ab01b-82e6-4504-b589-c880b5cebd87",
+                "title": "tourists_by_purpose_sport",
+                "level": 1,
+                "order_position": 7,
+                "criterias": [
+                    {
+                        "uuid": "ce9a089e-42f4-4ebd-90a1-03073aec3390",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "45c50233-8295-463f-9b19-f19e6294cfa6",
+                            "9f0cf6ac-9957-4157-b84d-758a4b0c715c",
+                            "8c2f13b9-ba60-466c-bf8d-68e59d8e0db5"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "45c50233-8295-463f-9b19-f19e6294cfa6",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "9f0cf6ac-9957-4157-b84d-758a4b0c715c",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "8c2f13b9-ba60-466c-bf8d-68e59d8e0db5",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "aec136a3-e701-4b65-ad7d-e20ba98c12da",
+                "title": "tourists_by_purpose_religion",
+                "level": 1,
+                "order_position": 8,
+                "criterias": [
+                    {
+                        "uuid": "502a340f-2f6d-4b19-82e4-f7e44cc171a1",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "4e6a0914-cd73-40a3-b096-3f7b9941193c",
+                            "583adccf-3ed9-4274-a8bf-401c9ee36ce4",
+                            "0628b693-ea8b-4515-b037-f39a508b70ab"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "4e6a0914-cd73-40a3-b096-3f7b9941193c",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "583adccf-3ed9-4274-a8bf-401c9ee36ce4",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "0628b693-ea8b-4515-b037-f39a508b70ab",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "4b6bdccf-a912-4f04-b994-8d9821750f80",
+                "title": "tourists_by_purpose_education",
+                "level": 1,
+                "order_position": 9,
+                "criterias": [
+                    {
+                        "uuid": "d8d1a749-d898-4a41-a2c4-246399d9c04e",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "211154a9-b56b-43b7-a21f-cca149814085",
+                            "92c8004a-88af-42ad-9030-245a09f4ced0",
+                            "3d0289d9-7f77-46d6-96de-34be322cf67d"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "211154a9-b56b-43b7-a21f-cca149814085",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "92c8004a-88af-42ad-9030-245a09f4ced0",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3d0289d9-7f77-46d6-96de-34be322cf67d",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "d231a3f9-9886-4a33-b1eb-92df1c2e8fc8",
+                "title": "tourists_by_purpose_adventure",
+                "level": 1,
+                "order_position": 10,
+                "criterias": [
+                    {
+                        "uuid": "1f18f816-350d-40f4-857b-8d7824ba35da",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "198dab9a-b934-4058-a409-20ee908932d0",
+                            "e6b27579-62fd-441c-bb78-ae0df33db47f",
+                            "3341b9b8-88b6-4441-851d-345d689a41c5"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "198dab9a-b934-4058-a409-20ee908932d0",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e6b27579-62fd-441c-bb78-ae0df33db47f",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3341b9b8-88b6-4441-851d-345d689a41c5",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "bff96df2-1c63-4305-a856-e9c60be948ae",
+                "title": "tourists_by_purpose_mountain",
+                "level": 1,
+                "order_position": 11,
+                "criterias": [
+                    {
+                        "uuid": "deaf689a-26ca-4a0a-9408-ac37780e3cc5",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "6b2b19d6-77fd-4cf2-b6e6-32bd22827a0a",
+                            "95bcb18c-8b5d-4562-9cc3-29a1b344ef72",
+                            "6d40dd78-21a0-45f5-a073-eca390e84aba"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "6b2b19d6-77fd-4cf2-b6e6-32bd22827a0a",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "95bcb18c-8b5d-4562-9cc3-29a1b344ef72",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "6d40dd78-21a0-45f5-a073-eca390e84aba",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "4492af1d-6556-40d5-b248-20fa0eca0af9",
+                "title": "tourists_by_purpose_food",
+                "level": 1,
+                "order_position": 12,
+                "criterias": [
+                    {
+                        "uuid": "2873f31b-f80b-4cc1-93b2-a47b06714cd5",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "d86a0988-7916-478c-8a29-72a934e61865",
+                            "385da325-1d98-4c7c-bf57-f64a2910f69a",
+                            "294cc980-b3d7-4559-a595-b39e95060ae5"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "d86a0988-7916-478c-8a29-72a934e61865",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "385da325-1d98-4c7c-bf57-f64a2910f69a",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "294cc980-b3d7-4559-a595-b39e95060ae5",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "f005faa8-d519-4450-a850-79e97b6af4d5",
+                "title": "tourists_by_purpose_cruise",
+                "level": 1,
+                "order_position": 13,
+                "criterias": [
+                    {
+                        "uuid": "60163ce6-8b26-44fb-9aef-aa7ac99bb1b6",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "85909326-996a-410b-8aa5-bdda0fb83708",
+                            "faf6866a-6d1c-4ad9-9569-fdeab8615a8a",
+                            "60e1adc6-f856-47bc-93bc-0af0db82d442"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "85909326-996a-410b-8aa5-bdda0fb83708",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "faf6866a-6d1c-4ad9-9569-fdeab8615a8a",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "60e1adc6-f856-47bc-93bc-0af0db82d442",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "cdec2f4a-8130-4ade-a4c7-89767ce2b971",
+                "title": "tourists_by_purpose_shopping",
+                "level": 1,
+                "order_position": 14,
+                "criterias": [
+                    {
+                        "uuid": "567ca435-11f3-4af0-bddd-d5801fbd63b5",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "d22d3d2b-ef7f-455e-b503-7823c351242b",
+                            "92d9c2b7-28ab-4995-8810-3b843875d9cc",
+                            "2f98bc27-f141-40ae-877c-8ebcad9d1f69"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "d22d3d2b-ef7f-455e-b503-7823c351242b",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "92d9c2b7-28ab-4995-8810-3b843875d9cc",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "2f98bc27-f141-40ae-877c-8ebcad9d1f69",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "afc611e1-c0c7-49d8-a04d-31f7af396666",
+                "title": "tourists_by_purpose_other",
+                "level": 1,
+                "order_position": 15,
+                "criterias": [
+                    {
+                        "uuid": "c6464fa1-d91c-466e-93ac-0fef5c53a126",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "836f7fa5-6bf3-4d4c-8ebf-d0815204cfe3",
+                            "e0d6ca89-acf7-412f-a816-4ca4c04e9a46",
+                            "60d4ae33-209b-403f-a087-5800a42e3def"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "836f7fa5-6bf3-4d4c-8ebf-d0815204cfe3",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e0d6ca89-acf7-412f-a816-4ca4c04e9a46",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "60d4ae33-209b-403f-a087-5800a42e3def",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "d499f5a9-f1e3-4c2a-ad27-2950cb66f172",
+                "title": "tourists_by_purpose_children",
+                "level": 0,
+                "order_position": 16,
+                "criterias": [
+                    {
+                        "uuid": "1327aead-23a9-4a71-b23d-9ea3237b32db",
+                        "title": "purpose_total",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "7500c89a-a869-4d91-9030-0501fcc0c694",
+                            "91ddc79e-076b-47cf-a7bf-c1cc3ef78b08",
+                            "7e230b7c-dc29-4d87-8ca0-260f4be66ea2"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7500c89a-a869-4d91-9030-0501fcc0c694",
+                        "title": "purpose_incomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "91ddc79e-076b-47cf-a7bf-c1cc3ef78b08",
+                        "title": "purpose_outcomers",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7e230b7c-dc29-4d87-8ca0-260f4be66ea2",
+                        "title": "purpose_inner",
+                        "mask": "",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "d0080c4a-ee16-4a7d-9057-38bf5a205c09",
+        "title": "economical_data_section_a",
+        "order_position": 6,
+        "subgroups": [
+            {
+                "uuid": "553b82d6-3923-4145-9d58-533706bf335f",
+                "title": "income_from_tourist_service",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "860b46d6-0497-4098-a8c5-93fa917bad0f",
+                        "title": "income_from_tourist_service_total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "c92c24ce-0300-4677-ad15-b5f7f53aa16c",
+                            "afb3986d-233e-4bf8-8696-4692a3c30b00",
+                            "6ebc66ea-0800-4162-85d2-0df1e417e95f",
+                            "0821e07b-cca2-40c8-996a-fd29869b06e3"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "960658c8-e082-4c43-bf4e-59b8ce536a22",
+                "title": "income_vouchers",
+                "level": 1,
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "c92c24ce-0300-4677-ad15-b5f7f53aa16c",
+                        "title": "income_vouchers_self",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "afb3986d-233e-4bf8-8696-4692a3c30b00",
+                        "title": "income_vouchers_others",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "7edadcb9-909d-48ce-841f-20294d96377c",
+                            "3b68d185-4398-4622-b3d6-057803c998ef"
+                        ],
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "7edadcb9-909d-48ce-841f-20294d96377c",
+                        "title": "income_tours_others_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "3b68d185-4398-4622-b3d6-057803c998ef",
+                        "title": "income_tours_others_non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "04ff99c9-6f39-426d-b2a5-785ce71377e5",
+                "title": "income_other_services",
+                "level": 1,
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "0821e07b-cca2-40c8-996a-fd29869b06e3",
+                        "title": "income_other_services_total",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [
+                            "2c4bd730-eb5b-4b31-83e6-adc435fb6d71",
+                            "54a546b8-2b2f-4690-b042-1e234cc4da03",
+                            "dbe39bb6-818e-4d06-99c8-68b36fc5c0bc",
+                            "518c9fb3-b3a5-41ff-8bd2-449f26dd80de"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "44762e77-5bcd-4603-a862-456f41d0f316",
+                        "title": "income_other_services_accomodation",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "2c4bd730-eb5b-4b31-83e6-adc435fb6d71",
+                        "title": "income_other_services_food",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "54a546b8-2b2f-4690-b042-1e234cc4da03",
+                        "title": "income_other_services_transport",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [
+                            "dbe39bb6-818e-4d06-99c8-68b36fc5c0bc",
+                            "e07d7267-0d1c-4a96-a881-b3ba8bcff80b",
+                            "4b4a3a8f-aa62-42c6-8a72-2dfc2cce1d7b",
+                            "bcfd3c0c-ef88-48c6-96f9-cfafdb45898f"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "dbe39bb6-818e-4d06-99c8-68b36fc5c0bc",
+                        "title": "transport_railroad",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 4,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e07d7267-0d1c-4a96-a881-b3ba8bcff80b",
+                        "title": "transport_auto",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 5,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "4b4a3a8f-aa62-42c6-8a72-2dfc2cce1d7b",
+                        "title": "transport_air",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 6,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "bcfd3c0c-ef88-48c6-96f9-cfafdb45898f",
+                        "title": "transport_sea_river",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 7,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "35d8940e-fda3-4384-ad3e-dd443761a188",
+                        "title": "income_other_rental_no_driver",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 8,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "518c9fb3-b3a5-41ff-8bd2-449f26dd80de",
+                        "title": "income_other_other",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 9,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "e74c1d52-2f81-4ca3-afd7-f543b98b7732",
+                        "title": "income_fees",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 10,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "uuid": "be6a155d-2b49-43c3-9a50-05c7755f5010",
+                "title": "income_other_global",
+                "level": 1,
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "6ebc66ea-0800-4162-85d2-0df1e417e95f",
+                        "title": "income_other_row",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "15c1dd05-33f0-4a39-96be-a1bebc5a0620",
+        "title": "economical_data_section_b",
+        "order_position": 7,
+        "subgroups": [
+            {
+                "uuid": "94cdd85d-51ec-4433-b524-0e70bb15e2d9",
+                "title": "income_section_b",
+                "level": 0,
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "87871d7b-5f5f-404c-8363-059344c27e0f",
+                        "title": "income_physical",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 0,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "5d62ec97-4796-40c2-a97e-52aaa86384bf",
+                        "title": "income_tour_operators",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 1,
+                        "sum_of": [
+                            "ffdec177-1521-4aa1-9095-780bd2c915a7",
+                            "499bfc15-d1d5-4e5a-997c-0059f918d178"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "ffdec177-1521-4aa1-9095-780bd2c915a7",
+                        "title": "income_tour_operators_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 2,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "499bfc15-d1d5-4e5a-997c-0059f918d178",
+                        "title": "income_tour_operators_non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 3,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "684c65eb-5583-482b-91ed-73c1858a1913",
+                        "title": "income_tour_agencies",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 4,
+                        "sum_of": [
+                            "a765b4b7-16e9-43b9-8cae-b5ddaa6c4bea",
+                            "57290ef7-9bb5-41cf-a1eb-4535e0cf7d40"
+                        ],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "a765b4b7-16e9-43b9-8cae-b5ddaa6c4bea",
+                        "title": "income_tour_agencies_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 5,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "57290ef7-9bb5-41cf-a1eb-4535e0cf7d40",
+                        "title": "income_tour_agencies_non_residents",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 6,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    },
+                    {
+                        "uuid": "29353d37-9e57-4446-97ed-71016fabb956",
+                        "title": "income_other_businesses",
+                        "mask": "hryvna",
+                        "type": "number",
+                        "order_position": 7,
+                        "sum_of": [],
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null
+                    }
+                ]
+            }
+        ]
+    }
+]

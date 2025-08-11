@@ -1,0 +1,680 @@
+[
+    {
+        "id": 16,
+        "uuid": "90848b62-98fa-4543-9ccc-9b9912e605ae",
+        "created_at": "2021-07-27 12:41:31.801538",
+        "updated_at": "2021-11-10 21:40:57.609829",
+        "meta": {
+            "osm_id": "r72634",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Odesa",
+            "ru": "Одесская",
+            "uk": "Одеська"
+        },
+        "public_name": {
+            "en": "Odesa region",
+            "ru": "Одесская обл.",
+            "uk": "Одеська обл."
+        },
+        "index": "ОД",
+        "post_code": [],
+        "katottg": "UA51000000000030770",
+        "koatuu": "5120000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 15,
+        "uuid": "59177ed3-197a-406f-a8d8-7d30c759befd",
+        "created_at": "2021-07-27 12:41:31.805617",
+        "updated_at": "2021-11-10 21:40:57.606605",
+        "meta": {
+            "osm_id": "r72635",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Mykolaiv",
+            "ru": "Николаевская",
+            "uk": "Миколаївська"
+        },
+        "public_name": {
+            "en": "Mykolaiv region",
+            "ru": "Николаевская обл.",
+            "uk": "Миколаївська обл."
+        },
+        "index": "МК",
+        "post_code": [],
+        "katottg": "UA48000000000039575",
+        "koatuu": "4820000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 9,
+        "uuid": "a9315ed8-73dc-44f6-93f5-aad5c154940f",
+        "created_at": "2021-07-27 12:41:31.819577",
+        "updated_at": "2021-11-10 21:40:57.586432",
+        "meta": {
+            "osm_id": "r71980",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Zaporizhia",
+            "ru": "Запорожская",
+            "uk": "Запорізька"
+        },
+        "public_name": {
+            "en": "Zaporizhia region",
+            "ru": "Запорожская обл.",
+            "uk": "Запорізька обл."
+        },
+        "index": "ЗП",
+        "post_code": [],
+        "katottg": "UA23000000000064947",
+        "koatuu": "2320000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 4,
+        "uuid": "0de013e5-1da8-4938-a20f-d6f0ffa46f27",
+        "created_at": "2021-07-27 12:41:31.824544",
+        "updated_at": "2021-11-10 21:40:57.569457",
+        "meta": {
+            "osm_id": "r71064",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Volyn",
+            "ru": "Волынская",
+            "uk": "Волинська"
+        },
+        "public_name": {
+            "en": "Volyn region",
+            "ru": "Волынская обл.",
+            "uk": "Волинська обл."
+        },
+        "index": "ВЛ",
+        "post_code": [],
+        "katottg": "UA07000000000024379",
+        "koatuu": "0720000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 17,
+        "uuid": "8a25f27b-277b-499b-bd66-8c8811a4547c",
+        "created_at": "2021-07-27 12:43:35.595383",
+        "updated_at": "2021-11-10 21:40:57.612957",
+        "meta": {
+            "osm_id": "r91294",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Poltava",
+            "ru": "Полтавская",
+            "uk": "Полтавська"
+        },
+        "public_name": {
+            "en": "Poltava region",
+            "ru": "Полтавская обл.",
+            "uk": "Полтавська обл."
+        },
+        "index": "ПЛ",
+        "post_code": [],
+        "katottg": "UA53000000000028050",
+        "koatuu": "5320000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 19,
+        "uuid": "dffd708f-afa0-4c2e-976e-d5120ab620ce",
+        "created_at": "2021-07-27 12:43:38.116238",
+        "updated_at": "2021-11-10 21:40:57.619641",
+        "meta": {
+            "osm_id": "r71250",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Sumy",
+            "ru": "Сумская",
+            "uk": "Сумська"
+        },
+        "public_name": {
+            "en": "Sumy region",
+            "ru": "Сумская обл.",
+            "uk": "Сумська обл."
+        },
+        "index": "СМ",
+        "post_code": [],
+        "katottg": "UA59000000000057109",
+        "koatuu": "5920000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 8,
+        "uuid": "e078c000-ccb2-4a7d-9b38-cf328382289f",
+        "created_at": "2021-07-27 12:43:35.778875",
+        "updated_at": "2021-11-10 21:40:57.583198",
+        "meta": {
+            "osm_id": "r72489",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Zakarpattia",
+            "ru": "Закарпатская",
+            "uk": "Закарпатська"
+        },
+        "public_name": {
+            "en": "Zakarpattia region",
+            "ru": "Закарпатская обл.",
+            "uk": "Закарпатська обл."
+        },
+        "index": "ЗК",
+        "post_code": [],
+        "katottg": "UA21000000000011690",
+        "koatuu": "2120000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 11,
+        "uuid": "4954716a-3041-4190-8950-acbde2bff0ba",
+        "created_at": "2021-07-27 12:43:35.774482",
+        "updated_at": "2021-11-10 21:40:57.592868",
+        "meta": {
+            "osm_id": "r71248",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Kyiv",
+            "ru": "Киевская",
+            "uk": "Київська"
+        },
+        "public_name": {
+            "en": "Kyiv region",
+            "ru": "Киевская обл.",
+            "uk": "Київська обл."
+        },
+        "index": "КВ",
+        "post_code": [],
+        "katottg": "UA32000000000030281",
+        "koatuu": "3220000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 5,
+        "uuid": "26964163-1e5d-4d3a-8c41-8ada33b3c83a",
+        "created_at": "2021-07-27 12:43:35.754666",
+        "updated_at": "2021-11-10 21:40:57.573043",
+        "meta": {
+            "osm_id": "r101746",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Dnipropetrovsk",
+            "ru": "Днепропетровская",
+            "uk": "Дніпропетровська"
+        },
+        "public_name": {
+            "en": "Dnipropetrovsk region",
+            "ru": "Днепропетровская обл.",
+            "uk": "Дніпропетровська обл."
+        },
+        "index": "ДП",
+        "post_code": [],
+        "katottg": "UA12000000000090473",
+        "koatuu": "1220000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 26,
+        "uuid": "bd9b9cb2-59cf-4764-980c-34f402162339",
+        "created_at": "2021-07-27 12:43:38.091414",
+        "updated_at": "2021-11-10 21:40:57.646922",
+        "meta": {
+            "osm_id": "r71249",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Chernihiv",
+            "ru": "Черниговская",
+            "uk": "Чернігівська"
+        },
+        "public_name": {
+            "en": "Chernihiv region",
+            "ru": "Черниговская обл.",
+            "uk": "Чернігівська обл."
+        },
+        "index": "ЧВ",
+        "post_code": [],
+        "katottg": "UA74000000000025378",
+        "koatuu": "7420000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 18,
+        "uuid": "9b309e7b-de34-4c0f-a6d9-c2ab9ef57d2b",
+        "created_at": "2021-07-27 12:43:38.072650",
+        "updated_at": "2021-11-10 21:40:57.616034",
+        "meta": {
+            "osm_id": "r71236",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Rivne",
+            "ru": "Ровенская",
+            "uk": "Рівненська"
+        },
+        "public_name": {
+            "en": "Rivne region",
+            "ru": "Ровенская обл.",
+            "uk": "Рівненська обл."
+        },
+        "index": "РВ",
+        "post_code": [],
+        "katottg": "UA56000000000066151",
+        "koatuu": "5620000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 14,
+        "uuid": "72b0149d-727f-4952-a5f4-0a4c58407fe3",
+        "created_at": "2021-07-27 12:43:38.096572",
+        "updated_at": "2021-11-10 21:40:57.602516",
+        "meta": {
+            "osm_id": "r72380",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Lviv",
+            "ru": "Львовская",
+            "uk": "Львівська"
+        },
+        "public_name": {
+            "en": "Lviv region",
+            "ru": "Львовская обл.",
+            "uk": "Львівська обл."
+        },
+        "index": "ЛВ",
+        "post_code": [],
+        "katottg": "UA46000000000026241",
+        "koatuu": "4620000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 25,
+        "uuid": "35779439-8ae1-4688-ac60-ba2dce77b094",
+        "created_at": "2021-07-27 12:43:38.158708",
+        "updated_at": "2021-11-10 21:40:57.643333",
+        "meta": {
+            "osm_id": "r72526",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Chernivtsi",
+            "ru": "Черновицкая",
+            "uk": "Чернівецька"
+        },
+        "public_name": {
+            "en": "Chernivtsi region",
+            "ru": "Черновицкая обл.",
+            "uk": "Чернівецька обл."
+        },
+        "index": "ЧН",
+        "post_code": [],
+        "katottg": "UA73000000000044923",
+        "koatuu": "7320000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 3,
+        "uuid": "1b7f68a9-d22a-4d0b-a292-11a1e9a7961f",
+        "created_at": "2021-07-27 12:43:38.144056",
+        "updated_at": "2021-11-10 21:40:57.565976",
+        "meta": {
+            "osm_id": "r90726",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Vinnytsia",
+            "ru": "Винницкая",
+            "uk": "Вінницька"
+        },
+        "public_name": {
+            "en": "Vinnytsia region",
+            "ru": "Винницкая обл.",
+            "uk": "Вінницька обл."
+        },
+        "index": "ВН",
+        "post_code": [],
+        "katottg": "UA05000000000010236",
+        "koatuu": "0520000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 13,
+        "uuid": "7c1853ad-93f6-45f9-9ebf-7b4a5d35b40d",
+        "created_at": "2021-07-27 12:43:38.167750",
+        "updated_at": "2021-11-10 21:40:57.599193",
+        "meta": {
+            "osm_id": "r71971",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Luhansk",
+            "ru": "Луганская",
+            "uk": "Луганська"
+        },
+        "public_name": {
+            "en": "Luhansk region",
+            "ru": "Луганская обл.",
+            "uk": "Луганська обл."
+        },
+        "index": "ЛГ",
+        "post_code": [],
+        "katottg": "UA44000000000018893",
+        "koatuu": "4420000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 21,
+        "uuid": "28833c56-779a-4183-b4d9-f6ab1ca10f1d",
+        "created_at": "2021-07-27 12:43:45.483915",
+        "updated_at": "2021-11-10 21:40:57.627934",
+        "meta": {
+            "osm_id": "r71254",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Kharkiv",
+            "ru": "Харьковская",
+            "uk": "Харківська"
+        },
+        "index": "ХА",
+        "public_name": {
+            "en": "Kharkiv region",
+            "ru": "Харьковская обл.",
+            "uk": "Харківська обл."
+        },
+        "post_code": [],
+        "katottg": "UA63000000000041885",
+        "koatuu": "6320000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 20,
+        "uuid": "8ecf2eca-8208-424b-8b96-88c6a1abc466",
+        "created_at": "2021-07-27 12:43:52.294926",
+        "updated_at": "2021-11-10 21:40:57.622944",
+        "meta": {
+            "osm_id": "r72525",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Ternopil",
+            "ru": "Тернопольская",
+            "uk": "Тернопільська"
+        },
+        "public_name": {
+            "en": "Ternopil region",
+            "ru": "Тернопольская обл.",
+            "uk": "Тернопільська обл."
+        },
+        "index": "ТР",
+        "post_code": [],
+        "katottg": "UA61000000000060328",
+        "koatuu": "6120000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 24,
+        "uuid": "96375b0c-cf62-4b4b-93c7-f4bb3eee96d0",
+        "created_at": "2021-07-27 12:41:31.797244",
+        "updated_at": "2021-11-10 21:40:57.639126",
+        "meta": {
+            "osm_id": "r91278",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Cherkasy",
+            "ru": "Черкасская",
+            "uk": "Черкаська"
+        },
+        "public_name": {
+            "en": "Cherkasy region",
+            "ru": "Черкасская обл.",
+            "uk": "Черкаська обл."
+        },
+        "index": "ЧК",
+        "post_code": [],
+        "katottg": "UA71000000000010357",
+        "koatuu": "7120000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 12,
+        "uuid": "ce343741-e4e0-428c-881a-e269118cb14e",
+        "created_at": "2021-07-27 12:41:31.809684",
+        "updated_at": "2021-11-10 21:40:57.595851",
+        "meta": {
+            "osm_id": "r101859",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Kirovohrad",
+            "ru": "Кировоградская",
+            "uk": "Кіровоградська"
+        },
+        "public_name": {
+            "en": "Kirovohrad region",
+            "ru": "Кировоградская обл.",
+            "uk": "Кіровоградська обл."
+        },
+        "index": "КР",
+        "post_code": [],
+        "katottg": "UA35000000000016081",
+        "koatuu": "3520000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 2,
+        "uuid": "b9aecc96-c168-4eae-9b1a-3372d4b3c80d",
+        "created_at": "2021-07-27 12:43:35.759120",
+        "updated_at": "2021-11-10 21:40:57.562335",
+        "meta": {
+            "osm_id": "n681769605",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Autonomous Republic of Crimea",
+            "ru": "Автономная Республика Крым",
+            "uk": "Автономна Республіка Крим"
+        },
+        "public_name": {
+            "en": "Autonomous Republic of Crimea region",
+            "ru": "Автономная Республика Крым обл.",
+            "uk": "Автономна Республіка Крим обл."
+        },
+        "index": "АРК",
+        "post_code": [],
+        "katottg": "UA01000000000013043",
+        "koatuu": "0120000000",
+        "lng": 33.9329411,
+        "lat": 45.6856952
+    },
+    {
+        "id": 7,
+        "uuid": "58f93cf7-0c1a-4305-a520-30a41b24635a",
+        "created_at": "2021-07-27 12:43:38.135523",
+        "updated_at": "2021-11-10 21:40:57.580031",
+        "meta": {
+            "osm_id": "r71245",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Zhytomyr",
+            "ru": "Житомирская",
+            "uk": "Житомирська"
+        },
+        "public_name": {
+            "en": "Zhytomyr region",
+            "ru": "Житомирская обл.",
+            "uk": "Житомирська обл."
+        },
+        "post_code": [],
+        "index": "ЖТ",
+        "katottg": "UA18000000000041385",
+        "koatuu": "1820000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 6,
+        "uuid": "4ee0ab89-66e5-435b-8850-e41c2ada8740",
+        "created_at": "2021-07-27 12:43:45.064708",
+        "updated_at": "2021-11-10 21:40:57.576456",
+        "meta": {
+            "osm_id": "r71973",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Donetsk",
+            "ru": "Донецкая",
+            "uk": "Донецька"
+        },
+        "public_name": {
+            "en": "Donetsk region",
+            "ru": "Донецкая обл.",
+            "uk": "Донецька обл."
+        },
+        "index": "ДН",
+        "post_code": [
+            "83000",
+            "87999"
+        ],
+        "katottg": "UA14000000000091971",
+        "koatuu": "1420000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 22,
+        "uuid": "d53051ed-3de8-45fc-b236-1566fa586452",
+        "created_at": "2021-07-27 12:43:48.335850",
+        "updated_at": "2021-11-10 21:40:57.631327",
+        "meta": {
+            "osm_id": "r71022",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Kherson",
+            "ru": "Херсонская",
+            "uk": "Херсонська"
+        },
+        "public_name": {
+            "en": "Kherson region",
+            "ru": "Херсонская обл.",
+            "uk": "Херсонська обл."
+        },
+        "index": "ХР",
+        "post_code": [],
+        "katottg": "UA65000000000030969",
+        "koatuu": "6520000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 10,
+        "uuid": "c86d4943-355c-474a-ab05-98372abd468e",
+        "created_at": "2021-07-27 12:43:52.832450",
+        "updated_at": "2021-11-10 21:40:57.589690",
+        "meta": {
+            "osm_id": "r72488",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Ivano-Frankivsk",
+            "ru": "Ивано-Франковская",
+            "uk": "Івано-Франківська"
+        },
+        "public_name": {
+            "en": "Ivano-Frankivsk region",
+            "ru": "Ивано-Франковская обл.",
+            "uk": "Івано-Франківська обл."
+        },
+        "post_code": [],
+        "index": "ІФ",
+        "katottg": "UA26000000000069363",
+        "koatuu": "2620000000",
+        "lng": null,
+        "lat": null
+    },
+    {
+        "id": 23,
+        "uuid": "ad3ea239-6049-45aa-a909-decace46db92",
+        "created_at": "2021-07-27 12:44:32.637583",
+        "updated_at": "2021-11-10 21:40:57.634959",
+        "meta": {
+            "osm_id": "r90742",
+            "google_maps_place_id": null
+        },
+        "type": "STATE",
+        "name": {
+            "en": "Khmelnytskyi",
+            "ru": "Хмельницкая",
+            "uk": "Хмельницька"
+        },
+        "public_name": {
+            "en": "Khmelnytskyi region",
+            "ru": "Хмельницкая обл.",
+            "uk": "Хмельницька обл."
+        },
+        "index": "ХМ",
+        "post_code": [],
+        "katottg": "UA68000000000099709",
+        "koatuu": "6820000000",
+        "lng": null,
+        "lat": null
+    }
+]

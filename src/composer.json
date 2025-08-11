@@ -1,0 +1,84 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The Laravel Framework.",
+    "keywords": ["framework", "laravel"],
+    "license": "MIT",
+    "require": {
+        "php": "^7.4",
+        "ext-bcmath": "*",
+        "ext-json": "*",
+        "ext-redis": "*",
+        "barryvdh/laravel-dompdf": "^1.0",
+        "caffeinated/modules": "^6.2",
+        "cloudipsp/php-sdk-v2": "^1.0",
+        "elasticsearch/elasticsearch": "^7.16",
+        "fideloper/proxy": "^4.4",
+        "fruitcake/laravel-cors": "^2.0",
+        "guzzlehttp/guzzle": "^7.0.1",
+        "laravel/framework": "^8.40",
+        "laravel/tinker": "^2.5",
+        "maatwebsite/excel": "^3.1",
+        "predis/predis": "^1.1",
+        "silverslice/docx-template": "^0.3.2",
+        "simplesoftwareio/simple-qrcode": "^4.2",
+        "spatie/laravel-json-api-paginate": "^1.10",
+        "spatie/laravel-medialibrary": "^9.8",
+        "spatie/laravel-query-builder": "^4.0",
+        "spatie/laravel-translatable": "^4.6",
+        "tecnickcom/tcpdf": "^6.4",
+        "tymon/jwt-auth": "^1.0",
+        "bazucompany/jarboe": "^1.7",
+        "yaro/presenter": "^0.3.0",
+        "ext-zip": "*",
+        "ext-simplexml": "*",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "facade/ignition": "^2.5",
+        "fakerphp/faker": "^1.9.1",
+        "laravel/sail": "^1.0.1",
+        "mockery/mockery": "^1.4.2",
+        "nunomaduro/collision": "^5.0",
+        "phpunit/phpunit": "^9.3.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

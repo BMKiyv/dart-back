@@ -1,0 +1,2140 @@
+[
+    {
+        "uuid": "1d1ddc85-6c85-4bc4-86f3-dd6222f194c1",
+        "title": null,
+        "order_position": 0,
+        "subgroups": [
+            {
+                "uuid": "3bac8087-0dc8-450a-b8bb-cd2dcf3b5116",
+                "title": {
+                    "en": "Personal data",
+                    "uk": "Особисті дані"
+                },
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "c6a38e47-ccb9-4b40-a9c7-743c93706ff4",
+                        "title": {
+                            "en": "The name of the accommodation",
+                            "uk": "Найменування засобу розміщення"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "235ce2d2-9b39-4e9a-b346-e7064140cbf4",
+                        "title": {
+                            "en": "The property is owned (leased)",
+                            "uk": "Засіб розміщення належить на праві власності (перебуває в оренді)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "dc4c4bcd-3ab6-4b1b-a865-5c9a660b8ae2",
+                        "title": {
+                            "en": "Name of the subject of management of the means of accommodation (for state-owned objects)",
+                            "uk": "Найменування суб’єкта управління засобом розміщення (для об’єктів державної власності)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "cf90e330-f45e-40b0-8904-855a17797452",
+                        "title": {
+                            "en": "Location",
+                            "uk": "Місцезнаходження"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "53d91749-d519-477e-84c9-9866502f9f93",
+                        "title": {
+                            "en": "Telephone",
+                            "uk": "Телефон"
+                        },
+                        "mask": "phone",
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "6518ff41-554b-4478-9b2f-8407187c589c",
+                        "title": {
+                            "en": "Fax",
+                            "uk": "Факс"
+                        },
+                        "mask": "fax",
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "c3248534-347a-4262-8b6a-ff8827558302",
+                        "title": {
+                            "en": "Last name, first name, patronymic of the manager (service provider) of the accommodation facility",
+                            "uk": "Прізвище, ім’я, по батькові керівника (виконавця послуг) засобу розміщення"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 6,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "string"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "716e8706-2fc7-40a1-98d5-90b5737ff812",
+                        "title": {
+                            "en": "Category of hotel or similar accommodation at the time of application",
+                            "uk": "Категорія готелю або аналогічного йому засобу розміщення на момент подання заявки"
+                        },
+                        "mask": null,
+                        "type": "rating",
+                        "order_position": 7,
+                        "classnames": "full-row",
+                        "validation": [
+                            "required",
+                            "int",
+                            "min:1",
+                            "max:5"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "79612ceb-45f5-42fe-ad70-ebe97f7a252c",
+                "title": {
+                    "en": "General information about the accommodation provider",
+                    "uk": "Загальні відомості про засіб розміщення, що надає послуги з розміщення"
+                },
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "ef661161-5be9-43d9-a01c-1c87446d926b",
+                        "title": {
+                            "en": "Year of commissioning",
+                            "uk": "Рік уведення в експлуатацію"
+                        },
+                        "mask": null,
+                        "type": "number",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "04e492be-f312-41c8-a893-01a69473116d",
+                        "title": {
+                            "en": "Year of reconstruction",
+                            "uk": "Рік реконструкції"
+                        },
+                        "mask": null,
+                        "type": "number",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "3a439a7f-1aee-497c-8c2d-4a72e128dbbd",
+                        "title": {
+                            "en": "Number of buildings",
+                            "uk": "Кількість корпусів (будівель)"
+                        },
+                        "mask": null,
+                        "type": "number",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "2e003e93-2900-4b1f-b93c-6373d25fadd4",
+                        "title": {
+                            "en": "Number of floors",
+                            "uk": "Кількість поверхів"
+                        },
+                        "mask": null,
+                        "type": "number",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "34c8d44e-b2d9-4167-8abd-9dea7a8f093f",
+                        "title": {
+                            "en": "Number of accommodation facilities (cottages, bungalows, tents, caravans-houses) on the territory",
+                            "uk": "Кількість засобів розміщення (котеджі, бунгало, наметів, караванів-будиночків) на території"
+                        },
+                        "mask": null,
+                        "type": "number",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "cb64b217-04d2-4850-9052-b7477de3a1f5",
+                        "title": {
+                            "en": "Seasonality of operation",
+                            "uk": "Сезонність експлуатації"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "dc503447-b15d-4c73-a640-4a92e1c7bbc6",
+                        "title": {
+                            "en": "Total number of service personnel",
+                            "uk": "Загальна кількість обслуговувального персоналу"
+                        },
+                        "mask": "peoples",
+                        "type": "number",
+                        "order_position": 6,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "int"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "5cf38565-5d7a-4d5a-8b18-1330c02ff1e0",
+                        "title": {
+                            "en": "Availability of a restaurant or conditions for self-catering",
+                            "uk": "Наявність закладу ресторанного господарства або умов для самостійного готування їжі"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 7,
+                        "classnames": "full-row",
+                        "validation": ["string"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "c65dbcab-0b48-4b2f-b936-8df98e5192d5",
+                "title": {
+                    "en": "Distance from",
+                    "uk": "Відстань від"
+                },
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "915b67af-a699-4195-bb0e-59f7fe3c844f",
+                        "title": {
+                            "en": "Downtown",
+                            "uk": "Центру міста"
+                        },
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "c6df64f7-ee69-494c-8222-b803e50f00c2",
+                        "title": {
+                            "en": "Railway station",
+                            "uk": "Залізничного вокзалу"
+                        },
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "732b02ee-3c42-4b10-a245-9c312365c54d",
+                        "title": {
+                            "en": "Airport",
+                            "uk": "Аеропорту"
+                        },
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "c9b9a140-f4db-4784-bead-b4023eec4bbf",
+                        "title": {
+                            "en": "Coastline",
+                            "uk": "Узбережжя"
+                        },
+                        "mask": "kilometers",
+                        "type": "number",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "297eef87-38e0-4be9-ba07-6356838cb603",
+        "title": {
+            "en": "Rooms (cabins) of the highest category",
+            "uk": "Номери (каюти) вищої категорії"
+        },
+        "order_position": 1,
+        "subgroups": [
+            {
+                "uuid": "8d6073ba-55a4-4aab-a23b-7808e741f2c6",
+                "title": {
+                    "en": "Presidential apartment",
+                    "uk": "Президентський апартамент"
+                },
+                "order_position": 0,
+                "level": false,
+                "criterias": [
+                    {
+                        "uuid": "302b3958-ab35-4d5c-ada9-7bf84a3d6366",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "c58fbea8-4fc6-4d31-a865-6d38f74d62b2",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "05b50ca4-b25e-4e7a-8d31-a0d7c547473c",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "d8f04670-7f55-4171-ac76-607a9f2c3506",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "db8448e1-b34a-4a96-af63-e42b0d99f02b",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "00990a97-d163-40c0-9929-816875f520ef",
+                        "title": {
+                            "en": "Number of double rooms (with two double beds)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальними ліжками)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "level": false,
+                "uuid": "0c01252d-e4b6-4f9d-a317-4584d67cde8f",
+                "title": {
+                    "en": "Apartment",
+                    "uk": "Апартамент"
+                },
+                "criterias": [
+                    {
+                        "uuid": "5c97ea48-b6dc-482e-bfef-806d75a9b265",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "0e59371f-44d6-4802-97c2-4c447bfd058e",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "944a9ef5-90bb-4c10-8350-528248568dac",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "c8cde563-93bf-4870-a083-ee9df9046f3a",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "067400c8-11c4-42c2-8d48-51c4d9d2abc4",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "aad767b7-6c11-4b8d-b0a3-38b598939ece",
+                        "title": {
+                            "en": "Number of double rooms (with two double beds)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальними ліжками)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "level": false,
+                "uuid": "8b05fa93-48d2-4dba-996a-30529e8874ee",
+                "title": {
+                    "en": "Luxe",
+                    "uk": "Люкс"
+                },
+                "criterias": [
+                    {
+                        "uuid": "102f5aca-ee93-4e00-8933-ce7d60bf31dd",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "1fd14a80-debe-4fbe-b3db-e7c86d7fdd1b",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "a44230cf-42c9-4044-b9f1-df1f2aefe6c7",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "20b2ba4e-a498-41cb-b4fb-97ae5889444e",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "0648b3ea-7d0d-4736-8b44-a5a6fdcebc50",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": [ "int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "6108a57b-8be5-4e68-a066-2372de5c6321",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 3,
+                "level": false,
+                "uuid": "da919894-b899-40b6-a9d0-910aaf309ec0",
+                "title": {
+                    "en": "Semi lux (studio)",
+                    "uk": "Напівлюкс (студіо)"
+                },
+                "criterias": [
+                    {
+                        "uuid": "c4e10414-61bb-4d68-9aae-64b492e15eef",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "8d0564ab-1be8-4fae-8454-64acb1524ddd",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "87d07676-5bbe-4cbf-b80e-da2af5f81c87",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "a8720860-5814-4074-80c9-2d38247ae542",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "9817922f-64fc-47fe-9f1e-7827a5583890",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "9aacbafe-a582-4df1-ad08-5345a12504c3",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 4,
+                "level": false,
+                "uuid": "b665fd00-246f-4b73-93cf-9b91dd81b160",
+                "title": {
+                    "en": "Duplex",
+                    "uk": "Дуплекс"
+                },
+                "criterias": [
+                    {
+                        "uuid": "1b898302-226e-4f94-92f1-f846d0c89edf",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "5439b13c-5086-4447-908e-25fbddac65b5",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "7cea40fb-a9de-485d-a01e-a30e1c98edd5",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "4d5acee9-fead-45df-9a75-839392731134",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "f6e16347-7d86-4f9d-902d-a906f60a2310",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "44dd8a44-f06a-4bc8-a9ac-a05b4bbe44f9",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 5,
+                "uuid": "f103a2b8-5e38-4b66-a0c0-ea59ea9c9f9c",
+                "title": {
+                    "en": "Total",
+                    "uk": "Разом"
+                },
+                "criterias": [
+                    {
+                        "uuid": "ea461983-69c8-47e6-8fec-c5d17a5dfd8e",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "302b3958-ab35-4d5c-ada9-7bf84a3d6366",
+                            "5c97ea48-b6dc-482e-bfef-806d75a9b265",
+                            "102f5aca-ee93-4e00-8933-ce7d60bf31dd",
+                            "c4e10414-61bb-4d68-9aae-64b492e15eef",
+                            "1b898302-226e-4f94-92f1-f846d0c89edf"
+                        ]
+                    },
+                    {
+                        "uuid": "e010db2e-7e47-48b5-8287-f77a9eb5974a",
+                        "title": {
+                            "en": "Number of living rooms",
+                            "uk": "Кількість житлових кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "c58fbea8-4fc6-4d31-a865-6d38f74d62b2",
+                            "0e59371f-44d6-4802-97c2-4c447bfd058e",
+                            "1fd14a80-debe-4fbe-b3db-e7c86d7fdd1b",
+                            "8d0564ab-1be8-4fae-8454-64acb1524ddd",
+                            "5439b13c-5086-4447-908e-25fbddac65b5"
+                        ]
+                    },
+                    {
+                        "uuid": "9130b420-bd36-4234-acdb-98707a2159a3",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "05b50ca4-b25e-4e7a-8d31-a0d7c547473c",
+                            "944a9ef5-90bb-4c10-8350-528248568dac",
+                            "a44230cf-42c9-4044-b9f1-df1f2aefe6c7",
+                            "87d07676-5bbe-4cbf-b80e-da2af5f81c87",
+                            "7cea40fb-a9de-485d-a01e-a30e1c98edd5"
+                        ]
+                    },
+                    {
+                        "uuid": "bed4941e-277a-4704-9735-b0994bcb5cbb",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "d8f04670-7f55-4171-ac76-607a9f2c3506",
+                            "c8cde563-93bf-4870-a083-ee9df9046f3a",
+                            "20b2ba4e-a498-41cb-b4fb-97ae5889444e",
+                            "a8720860-5814-4074-80c9-2d38247ae542",
+                            "4d5acee9-fead-45df-9a75-839392731134"
+                        ]
+                    },
+                    {
+                        "uuid": "0410623d-521b-4c6a-ae54-962930e214a3",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "db8448e1-b34a-4a96-af63-e42b0d99f02b",
+                            "067400c8-11c4-42c2-8d48-51c4d9d2abc4",
+                            "0648b3ea-7d0d-4736-8b44-a5a6fdcebc50",
+                            "9817922f-64fc-47fe-9f1e-7827a5583890",
+                            "f6e16347-7d86-4f9d-902d-a906f60a2310"
+                        ]
+                    },
+                    {
+                        "uuid": "618625f5-3234-4021-8a8b-50a2e848dc70",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "00990a97-d163-40c0-9929-816875f520ef",
+                            "aad767b7-6c11-4b8d-b0a3-38b598939ece",
+                            "6108a57b-8be5-4e68-a066-2372de5c6321",
+                            "9aacbafe-a582-4df1-ad08-5345a12504c3",
+                            "44dd8a44-f06a-4bc8-a9ac-a05b4bbe44f9"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "177d7d7c-b390-49fa-8d60-2586f64b3a9f",
+        "title": {
+            "en": "Rooms (cabins) of the highest category",
+            "uk": "Однокімнатні номери (каюти)"
+        },
+        "order_position": 2,
+        "subgroups": [
+            {
+                "order_position": 0,
+                "level": false,
+                "uuid": "3d06fc0d-c4c3-41cf-bc30-cfb3693593fb",
+                "title": {
+                    "en": "First category (standard)",
+                    "uk": "Першої категорії (стандарт)"
+                },
+                "criterias": [
+                    {
+                        "uuid": "b33e7023-7a08-4748-a577-402e8153c86d",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "25a7aabf-bcf6-43a9-ae14-d6fe865b90db",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "df05e03d-3570-46a3-87a2-2a5447045acd",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "d4f0db33-4e2c-4312-a918-c61cdba7ff4a",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "e8ea177b-99e2-4934-ac52-d05138f11686",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "4ba13801-f78d-4d3a-bbca-a2f7827ba6b4",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "level": false,
+                "uuid": "a701908c-0673-4c6b-8ca0-d0f46f895039",
+                "title": {
+                    "en": "The second category",
+                    "uk": "Другої категорії"
+                },
+                "criterias": [
+                    {
+                        "uuid": "01a16d34-1985-4af0-9748-c83e2e03e725",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "f8a39b5f-f931-4b8f-b076-76e7fd291252",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "03ab8845-3511-4f48-ade8-89a7eafbbe9e",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "ab409ad5-8ce5-4af4-85fb-8347591f934a",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "2ce5c300-f8f0-4554-8bf1-9f1efde36640",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "9ae25a67-f7e1-4b89-a1d2-cc230d385b18",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "level": false,
+                "uuid": "ba0ce74d-f296-4f7b-984e-593ad982788a",
+                "title": {
+                    "en": "The third category",
+                    "uk": "Третьої категорії"
+                },
+                "criterias": [
+                    {
+                        "uuid": "9546e267-310a-4574-a9bd-efb77a4fa695",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "ef3f8e0d-64d0-4cc9-b250-cf2a24d09c09",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "336a3850-e8a1-47e0-9be8-d2ae734a87ba",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "f6a4c1d8-912b-444a-9ea3-bf66670eeb2f",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "6b9c1355-a3c1-40b8-b3d0-c5dd656876c9",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "f722290f-7a27-4f01-afef-02c2277650fc",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 3,
+                "level": false,
+                "uuid": "80337c83-c0b1-42f0-9f26-01a8d4d3fc41",
+                "title": {
+                    "en": "The fourth category",
+                    "uk": "Четвертої категорії"
+                },
+                "criterias": [
+                    {
+                        "uuid": "b71122e6-22ba-4ffd-a4e6-4e81daae0849",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "a0fed941-b909-47ec-83bc-8cff2930b021",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "bbe85b96-2f91-4b1e-9d78-a4543d3ae65b",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "bc622837-5604-496a-a3a0-9b5baf7bce4f",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "6e46ef6e-091b-4fd1-9391-80be24f01560",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "006cb383-1717-4afd-a80f-2917d4c4f6a4",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 4,
+                "level": false,
+                "uuid": "6fe34c32-7f56-4a57-91e3-5c17ec3716b6",
+                "title": {
+                    "en": "The fifth category",
+                    "uk": "П'ятої категорії"
+                },
+                "criterias": [
+                    {
+                        "uuid": "dc8a7aa5-f54f-4a82-bb2f-02dadd33213e",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "cb82bbaa-61b9-4157-aff1-4a996168d0c5",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "1fefa444-3e91-4108-b1ed-888fdcdd9350",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "1f3abc1f-7d17-4667-9d7f-5db51e02babc",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "9b54a9c8-0efe-4c16-90ef-eee03bc7dd80",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "19ce661f-156d-4c61-b309-8d3165592c1e",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 6,
+                "level": false,
+                "uuid": "8a81bbe0-1413-4077-bbbb-6c468c38edcf",
+                "title": {
+                    "en": "Total",
+                    "uk": "Разом"
+                },
+                "criterias": [
+                    {
+                        "uuid": "35d055fb-17c4-4dc2-8362-6541f00ad603",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "b33e7023-7a08-4748-a577-402e8153c86d",
+                            "01a16d34-1985-4af0-9748-c83e2e03e725",
+                            "9546e267-310a-4574-a9bd-efb77a4fa695",
+                            "b71122e6-22ba-4ffd-a4e6-4e81daae0849",
+                            "dc8a7aa5-f54f-4a82-bb2f-02dadd33213e"
+                        ]
+                    },
+                    {
+                        "uuid": "6aabbc8f-d9d7-4576-8908-2ddcf818f29c",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "25a7aabf-bcf6-43a9-ae14-d6fe865b90db",
+                            "f8a39b5f-f931-4b8f-b076-76e7fd291252",
+                            "ef3f8e0d-64d0-4cc9-b250-cf2a24d09c09",
+                            "a0fed941-b909-47ec-83bc-8cff2930b021",
+                            "cb82bbaa-61b9-4157-aff1-4a996168d0c5"
+                        ]
+                    },
+                    {
+                        "uuid": "13f4f805-6a8a-455e-b8d4-4117a9705522",
+                        "title": {
+                            "en": "Number of single rooms",
+                            "uk": "Кількість одномісних номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 2,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "df05e03d-3570-46a3-87a2-2a5447045acd",
+                            "03ab8845-3511-4f48-ade8-89a7eafbbe9e",
+                            "336a3850-e8a1-47e0-9be8-d2ae734a87ba",
+                            "bbe85b96-2f91-4b1e-9d78-a4543d3ae65b",
+                            "1fefa444-3e91-4108-b1ed-888fdcdd9350"
+                        ]
+                    },
+                    {
+                        "uuid": "23cce9a6-7151-4fd7-a9a0-b970c6d6cd3e",
+                        "title": {
+                            "en": "Number of double rooms (with one double bed)",
+                            "uk": "Кількість двомісних номерів (з одним двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 3,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "d4f0db33-4e2c-4312-a918-c61cdba7ff4a",
+                            "ab409ad5-8ce5-4af4-85fb-8347591f934a",
+                            "f6a4c1d8-912b-444a-9ea3-bf66670eeb2f",
+                            "bc622837-5604-496a-a3a0-9b5baf7bce4f",
+                            "1f3abc1f-7d17-4667-9d7f-5db51e02babc"
+                        ]
+                    },
+                    {
+                        "uuid": "1d20cdd6-833c-4b5d-806b-fd4cbb36c4dd",
+                        "title": {
+                            "en": "Number of double rooms (with two double bed)",
+                            "uk": "Кількість двомісних номерів (з двома двоспальним ліжком)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 4,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "e8ea177b-99e2-4934-ac52-d05138f11686",
+                            "2ce5c300-f8f0-4554-8bf1-9f1efde36640",
+                            "6b9c1355-a3c1-40b8-b3d0-c5dd656876c9",
+                            "6e46ef6e-091b-4fd1-9391-80be24f01560",
+                            "9b54a9c8-0efe-4c16-90ef-eee03bc7dd80"
+                        ]
+                    },
+                    {
+                        "uuid": "b932ee4a-8d1f-4455-ae58-1f5887bfd90c",
+                        "title": {
+                            "en": "Number of multi-room rooms (three or more people)",
+                            "uk": "Кількість багатокімнатних номерів (три і більше осіб)"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 5,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "4ba13801-f78d-4d3a-bbca-a2f7827ba6b4",
+                            "9ae25a67-f7e1-4b89-a1d2-cc230d385b18",
+                            "f722290f-7a27-4f01-afef-02c2277650fc",
+                            "006cb383-1717-4afd-a80f-2917d4c4f6a4",
+                            "19ce661f-156d-4c61-b309-8d3165592c1e"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "1a9d10ce-f484-4df8-bcd5-9104ba040520",
+        "title": {
+            "en": "Multi-room rooms and rooms that can be combined (adjacent)",
+            "uk": "Багатокімнатні номери і номери, які можна об'єднати (суміжні)"
+        },
+        "order_position": 3,
+        "subgroups": [
+            {
+                "order_position": 0,
+                "level": false,
+                "uuid": "8e1f3e4e-cabb-4ebe-b149-9db300511922",
+                "title": {
+                    "en": "Number of rooms",
+                    "uk": "Кількість номерів"
+                },
+                "criterias": [
+                    {
+                        "uuid": "75265b2e-5a7d-42b3-acf6-9e77ee567a2a",
+                        "title": {
+                            "en": "From two rooms",
+                            "uk": "З двох кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "cd255b2f-59cc-4245-a7aa-b56d149152ab",
+                        "title": {
+                            "en": "Three or more rooms",
+                            "uk": "Трьох і більше кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 1,
+                "level": false,
+                "uuid": "593d20a6-4801-41e6-abb5-ab596fa5bc54",
+                "title": {
+                    "en": "Number of places",
+                    "uk": "Кількість місць"
+                },
+                "criterias": [
+                    {
+                        "uuid": "6f554646-d368-46f6-9844-10c4df104e4b",
+                        "title": {
+                            "en": "From two rooms",
+                            "uk": "З двох кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    },
+                    {
+                        "uuid": "b10460e3-a55b-438a-984b-c4c1093b4ac0",
+                        "title": {
+                            "en": "Three or more rooms",
+                            "uk": "Трьох і більше кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "order_position": 2,
+                "level": false,
+                "uuid": "5e6b322b-ddba-4032-b24c-8fefc81581e6",
+                "title": {
+                    "en": "Total",
+                    "uk": "Разом"
+                },
+                "criterias": [
+                    {
+                        "uuid": "8732bbc7-a5a2-4075-8daf-06a2d39919e3",
+                        "title": {
+                            "en": "From two rooms",
+                            "uk": "З двох кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "75265b2e-5a7d-42b3-acf6-9e77ee567a2a",
+                            "6f554646-d368-46f6-9844-10c4df104e4b"
+                        ]
+                    },
+                    {
+                        "uuid": "812a4368-91a0-4751-9bcf-1901ec6c15a4",
+                        "title": {
+                            "en": "Three or more rooms",
+                            "uk": "Трьох і більше кімнат"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "cd255b2f-59cc-4245-a7aa-b56d149152ab",
+                            "b10460e3-a55b-438a-984b-c4c1093b4ac0"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "52f60acb-bdde-444b-9f41-39f4c296a396",
+        "title": {
+            "en": "Total in the accommodation:",
+            "uk": "Разом у засобі розміщення:"
+        },
+        "order_position": 4,
+        "subgroups": [
+            {
+                "order_position": 0,
+                "level": false,
+                "uuid": "a4e72195-1de7-46a7-96f3-ccdef4f892a3",
+                "title": null,
+                "criterias": [
+                    {
+                        "uuid": "cde24534-24e4-453a-a6a8-b88a2cde3e32",
+                        "title": {
+                            "en": "Number of rooms",
+                            "uk": "Кількість номерів"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "ea461983-69c8-47e6-8fec-c5d17a5dfd8e",
+                            "35d055fb-17c4-4dc2-8362-6541f00ad603"
+                        ]
+                    },
+                    {
+                        "uuid": "b2e0b50a-12fd-4bc3-bc13-4b8e686bee4d",
+                        "title": {
+                            "en": "Number of places",
+                            "uk": "Кількість місць"
+                        },
+                        "mask": null,
+                        "type": "text",
+                        "order_position": 1,
+                        "classnames": "one-third-row",
+                        "validation": ["int"],
+                        "options": [],
+                        "value": null,
+                        "sum_of": [
+                            "9130b420-bd36-4234-acdb-98707a2159a3",
+                            "6aabbc8f-d9d7-4576-8908-2ddcf818f29c"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "b85cd2de-8da2-4974-ae0c-87e3f8ee9960",
+        "title": {
+            "en": "List of documents required for certification of temporary accommodation services (accommodation). For individual accommodation facilities, taking into account its features, the list of the following documents may be reduced by the decision of the certification body for accommodation services. Indicate - “yes”, “no”:",
+            "uk": "Перелік документів, необхідних для сертифікації послуг тимчасового розміщення (проживання). Для індивідуальних засобів розміщення з урахуванням його особливостей перелік нижчезазначених документів може бути скорочений за рішенням органу з сертифікації послуг з розміщенням. Зазначте - “так” (є), “ні” (немає):"
+        },
+        "order_position": 5,
+        "subgroups": [
+            {
+                "uuid": "90f2d572-3936-46f8-813b-9b6c289f5f4a",
+                "title": {
+                    "en": "Act of acceptance into operation of the object completed by construction (reconstruction), executed in accordance with the current legislation *",
+                    "uk": "Акт приймання в експлуатацію завершеного будівництвом (реконструкцією) об'єкта, оформлений відповідно до діючого законодавства*"
+                },
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "e204fc31-9d00-4be9-87e2-8354f725897b",
+                        "title": null,
+                        "mask": null,
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "boolean"
+                        ],
+                        "options": [],
+                        "value": false,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "939896e7-cbf2-45c1-8af0-ef532b5002fb",
+                "title": {
+                    "en": "Passport of technical condition of the building (structure), issued in accordance with applicable law *",
+                    "uk": "Паспорт технічного стану будівлі (споруди), оформлений згідно діючого законодавства*"
+                },
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "bcf7749b-60c4-4715-b954-c44e8093b5c7",
+                        "title": null,
+                        "mask": null,
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "boolean"
+                        ],
+                        "options": [],
+                        "value": false,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "2d4c4ba2-114b-4f5e-969f-bbd0650add6d",
+                "title": {
+                    "en": "Act of acceptance of elevators (if any), contract for their maintenance with confirmation of its implementation, logbook of technical condition of elevators *",
+                    "uk": "Акт приймання ліфтів (за їх наявності), договір на їх технічне обслуговування з підтвердженням його виконання, журнал перевірки технічного стану ліфтів*"
+                },
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "a7c7980b-87f9-4d39-bcd5-3e7a6f8cb301",
+                        "title": null,
+                        "mask": null,
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "boolean"
+                        ],
+                        "options": [],
+                        "value": false,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "042cbd4f-d118-4a5c-9529-cc31f48d702e",
+                "title": {
+                    "en": "План дій персоналу за надзвичайних ситуацій (для колективних засобів розміщення)",
+                    "uk": "План дій персоналу за надзвичайних ситуацій (для колективних засобів розміщення)"
+                },
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "d3ee6229-7aea-4abf-858d-6a28600990ec",
+                        "title": null,
+                        "mask": null,
+                        "type": "switcher",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "boolean"
+                        ],
+                        "options": [],
+                        "value": false,
+                        "sum_of": []
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "uuid": "524a4c17-35a9-4d2a-9a03-54793244da97",
+        "title": null,
+        "order_position": 6,
+        "subgroups": [
+            {
+                "uuid": "0b0ce5fb-7972-4027-bcf6-84b769b010aa",
+                "title": {
+                    "en": "Protocols of random check of number fund",
+                    "uk": "Протоколи вибіркової перевірки номерного фонду"
+                },
+                "order_position": 0,
+                "criterias": [
+                    {
+                        "uuid": "39b2f410-d1b2-449a-80d2-b014904771ef",
+                        "title": null,
+                        "mask": null,
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "2bca2a6a-337f-41e4-8e84-8a26015d512d",
+                "title": {
+                    "en": "Conformity assessment report",
+                    "uk": "Звіт про оцінку відповідності"
+                },
+                "order_position": 1,
+                "criterias": [
+                    {
+                        "uuid": "8716f4e0-5d74-4fb5-9a20-78cd3001a478",
+                        "title": null,
+                        "mask": null,
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "3b0d7b67-7053-4661-9040-631e08ad9157",
+                "title": {
+                    "en": "Certified copies of certificates of conformity",
+                    "uk": "Завірені копії сертифікатів відповідності"
+                },
+                "order_position": 2,
+                "criterias": [
+                    {
+                        "uuid": "3a4f4366-a56b-4169-886b-e39af9cc1475",
+                        "title": null,
+                        "mask": null,
+                        "type": "files",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "df27b97b-5a00-467f-94dd-eb43b84843be",
+                "title": {
+                    "en": "Additional information (photos)",
+                    "uk": "Додаткова інформація (фотоматеріали)"
+                },
+                "order_position": 3,
+                "criterias": [
+                    {
+                        "uuid": "ed48fd75-d4a8-4d13-be7f-2a7141a2923a",
+                        "title": null,
+                        "mask": null,
+                        "type": "images",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "103add76-8b24-4aa9-a9c2-cfcfba71c8ed",
+                "title": {
+                    "en": "Rules of the hotel",
+                    "uk": "Правила роботи готелю"
+                },
+                "order_position": 4,
+                "criterias": [
+                    {
+                        "uuid": "63fd99fe-0e95-4c87-ac37-9fca911e1fdf",
+                        "title": null,
+                        "mask": null,
+                        "type": "file",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            },
+            {
+                "uuid": "6f8dde68-198d-47cf-bcb9-f77d1c6b3a62",
+                "title": {
+                    "en": "Certified copies of documents (diplomas, certificates, certificates, job descriptions of employees)",
+                    "uk": "Завірені копії документів (дипломи, сертифікати, довідки, посадові інструкції працівників)"
+                },
+                "order_position": 5,
+                "criterias": [
+                    {
+                        "uuid": "f65a7da9-cbb0-4118-b2ba-324bd3172c2d",
+                        "title": null,
+                        "mask": null,
+                        "type": "files",
+                        "order_position": 0,
+                        "classnames": "one-third-row",
+                        "validation": [
+                            "required",
+                            "file",
+                            "mimes:jpeg,png,jpg,gif,doc,docx,pdf",
+                            "max:25000Kb"
+                        ],
+                        "options": [],
+                        "value": null,
+                        "sum_of": []
+                    }
+                ]
+            }
+        ]
+    }
+]

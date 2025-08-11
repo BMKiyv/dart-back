@@ -1,0 +1,3674 @@
+[
+    {
+        "id": 34,
+        "uuid": "d1851b33-e3a6-410d-b66b-cc46b5b1e6b7",
+        "created_at": "2021-07-27 12:41:31.833495",
+        "updated_at": "2021-11-10 21:40:57.674090",
+        "meta": {
+            "osm_id": "r1754564",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Simferopol ",
+            "ru": "Симферопольский",
+            "uk": "Сімферопольський"
+        },
+        "public_name": {
+            "en": "Simferopol  district",
+            "ru": "Симферопольский р-н",
+            "uk": "Сімферопольський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01160000000090126",
+        "koatuu": "0124780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 28,
+        "uuid": "1f61004b-f61e-4261-901b-054baed0663c",
+        "created_at": "2021-07-27 12:41:31.782251",
+        "updated_at": "2021-11-10 21:40:57.653898",
+        "meta": {
+            "osm_id": "r1754552",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Belogorsk",
+            "ru": "Белогорский",
+            "uk": "Білогірський"
+        },
+        "public_name": {
+            "en": "Belogorsk district",
+            "ru": "Белогорский р-н",
+            "uk": "Білогірський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01040000000069938",
+        "koatuu": "0123180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 81,
+        "uuid": "fb898501-ff34-4db6-bbe7-5399c1258924",
+        "created_at": "2021-07-27 12:41:31.947257",
+        "updated_at": "2021-11-10 21:40:57.834913",
+        "meta": {
+            "osm_id": "r11806248",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kosiv",
+            "ru": "Косовский",
+            "uk": "Косівський"
+        },
+        "public_name": {
+            "en": "Kosiv district",
+            "ru": "Косовский р-н",
+            "uk": "Косівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26100000000092255",
+        "koatuu": "2623655000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 54,
+        "uuid": "424f7cca-6cb0-4b4f-83ff-3afd42c08c64",
+        "created_at": "2021-07-27 12:41:31.923782",
+        "updated_at": "2021-11-10 21:40:57.742184",
+        "meta": {
+            "osm_id": "r11970387",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bakhmut",
+            "ru": "Бахмутский",
+            "uk": "Бахмутський"
+        },
+        "public_name": {
+            "en": "Bakhmut district",
+            "ru": "Бахмутский р-н",
+            "uk": "Бахмутський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14020000000013572",
+        "koatuu": null,
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 74,
+        "uuid": "b97c0a31-0948-4033-9868-0d673bd4c33b",
+        "created_at": "2021-07-27 12:41:31.974940",
+        "updated_at": "2021-11-10 21:40:57.814205",
+        "meta": {
+            "osm_id": "r11857100",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zaporizhia",
+            "ru": "Запорожский",
+            "uk": "Запорізький"
+        },
+        "public_name": {
+            "en": "Zaporizhia district",
+            "ru": "Запорожский р-н",
+            "uk": "Запорізький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA23060000000070350",
+        "koatuu": "2323955000",
+        "lng": null,
+        "lat": null,
+        "state_id": 9
+    },
+    {
+        "id": 67,
+        "uuid": "644ba027-d802-4e17-9934-008d9d9943df",
+        "created_at": "2021-07-27 12:41:31.936659",
+        "updated_at": "2021-11-10 21:40:57.787349",
+        "meta": {
+            "osm_id": "r11852023",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Mukacheve",
+            "ru": "Мукачевский",
+            "uk": "Мукачівський"
+        },
+        "public_name": {
+            "en": "Mukacheve district",
+            "ru": "Мукачевский р-н",
+            "uk": "Мукачівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21040000000077329",
+        "koatuu": "2124010000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 71,
+        "uuid": "9765aaac-dd8d-42c6-b35f-e2f0201004a9",
+        "created_at": "2021-07-27 12:41:31.916202",
+        "updated_at": "2021-11-10 21:40:57.802827",
+        "meta": {
+            "osm_id": "r11852433",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Khust",
+            "ru": "Хустский",
+            "uk": "Хустський"
+        },
+        "public_name": {
+            "en": "Khust district",
+            "ru": "Хустский р-н",
+            "uk": "Хустський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21120000000022889",
+        "koatuu": "2125380000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 84,
+        "uuid": "26e45bb7-e9dd-4431-b8f6-f92ddaf00727",
+        "created_at": "2021-07-27 12:41:31.958442",
+        "updated_at": "2021-11-10 21:40:57.845564",
+        "meta": {
+            "osm_id": "r11900985",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Boryspil",
+            "ru": "Бориспольский",
+            "uk": "Бориспільський"
+        },
+        "public_name": {
+            "en": "Boryspil district",
+            "ru": "Бориспольский р-н",
+            "uk": "Бориспільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32040000000054694",
+        "koatuu": "3225580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 85,
+        "uuid": "7fe5f837-5a75-4b57-b0cc-e655a532bb1f",
+        "created_at": "2021-07-27 12:41:31.952649",
+        "updated_at": "2021-11-10 21:40:57.848721",
+        "meta": {
+            "osm_id": "r11900969",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Brovary",
+            "ru": "Броварской",
+            "uk": "Броварський"
+        },
+        "public_name": {
+            "en": "Brovary district",
+            "ru": "Броварской р-н",
+            "uk": "Броварський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32060000000012455",
+        "koatuu": "3221980000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 77,
+        "uuid": "8f6bcb24-07d7-47a3-bf87-3553327c1863",
+        "created_at": "2021-07-27 12:41:31.899382",
+        "updated_at": "2021-11-10 21:40:57.822671",
+        "meta": {
+            "osm_id": "r1741638",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Verkhovyna",
+            "ru": "Верховинский",
+            "uk": "Верховинський"
+        },
+        "public_name": {
+            "en": "Verkhovyna district",
+            "ru": "Верховинский р-н",
+            "uk": "Верховинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26020000000044654",
+        "koatuu": "2620880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 52,
+        "uuid": "2d1d10a7-e803-484b-a2c1-b109bb7f7dba",
+        "created_at": "2021-07-27 12:41:31.904462",
+        "updated_at": "2021-11-10 21:40:57.736146",
+        "meta": {
+            "osm_id": "r1738040",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Pavlohrad",
+            "ru": "Павлоградский",
+            "uk": "Павлоградський"
+        },
+        "public_name": {
+            "en": "Pavlohrad district",
+            "ru": "Павлоградский р-н",
+            "uk": "Павлоградський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12120000000089862",
+        "koatuu": "1225980000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 102,
+        "uuid": "4e1a0565-8687-4c7a-858a-14bd449ba6c9",
+        "created_at": "2021-07-27 12:41:32.090775",
+        "updated_at": "2021-11-10 21:40:57.910336",
+        "meta": {
+            "osm_id": "r11926073",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Drohobych",
+            "ru": "Дрогобычский",
+            "uk": "Дрогобицький"
+        },
+        "public_name": {
+            "en": "Drohobych district",
+            "ru": "Дрогобычский р-н",
+            "uk": "Дрогобицький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46020000000075920",
+        "koatuu": "4621280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 145,
+        "uuid": "9d035cc4-e7c7-4358-abc0-c9d52b0e959e",
+        "created_at": "2021-07-27 12:41:32.184824",
+        "updated_at": "2021-11-10 21:40:58.062935",
+        "meta": {
+            "osm_id": "r11874151",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kakhovka",
+            "ru": "Каховский",
+            "uk": "Каховський"
+        },
+        "public_name": {
+            "en": "Kakhovka district",
+            "ru": "Каховский р-н",
+            "uk": "Каховський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA65060000000061947",
+        "koatuu": "6525480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 22
+    },
+    {
+        "id": 159,
+        "uuid": "543473cb-1ff3-440a-adbc-399cd01f29c2",
+        "created_at": "2021-07-27 12:41:32.206080",
+        "updated_at": "2021-11-10 21:40:58.113332",
+        "meta": {
+            "osm_id": "r11822411",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Nizhyn",
+            "ru": "Нежинский",
+            "uk": "Ніжинський"
+        },
+        "public_name": {
+            "en": "Nizhyn district",
+            "ru": "Нежинский р-н",
+            "uk": "Ніжинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA74040000000028062",
+        "koatuu": "7423880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 26
+    },
+    {
+        "id": 130,
+        "uuid": "056dff8c-b164-49c1-9744-dd3158bed04a",
+        "created_at": "2021-07-27 12:41:32.039962",
+        "updated_at": "2021-11-10 21:40:58.010767",
+        "meta": {
+            "osm_id": "r11798623",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Romny",
+            "ru": "Роменский",
+            "uk": "Роменський"
+        },
+        "public_name": {
+            "en": "Romny district",
+            "ru": "Роменский р-н",
+            "uk": "Роменський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA59060000000086008",
+        "koatuu": "5924180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 19
+    },
+    {
+        "id": 129,
+        "uuid": "900f6ca9-0b63-42e5-b335-bd1e79efa639",
+        "created_at": "2021-07-27 12:41:32.044938",
+        "updated_at": "2021-11-10 21:40:58.007852",
+        "meta": {
+            "osm_id": "r11795830",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Okhtyrka",
+            "ru": "Ахтырский",
+            "uk": "Охтирський"
+        },
+        "public_name": {
+            "en": "Okhtyrka district",
+            "ru": "Ахтырский р-н",
+            "uk": "Охтирський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA59040000000045652",
+        "koatuu": "5925080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 19
+    },
+    {
+        "id": 111,
+        "uuid": "d823fb88-5b27-451f-b472-04bea4d0fb32",
+        "created_at": "2021-07-27 12:41:32.136054",
+        "updated_at": "2021-11-10 21:40:57.943219",
+        "meta": {
+            "osm_id": "r1738977",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Mykolaiv",
+            "ru": "Николаевский",
+            "uk": "Миколаївський"
+        },
+        "public_name": {
+            "en": "Mykolaiv district",
+            "ru": "Николаевский р-н",
+            "uk": "Миколаївський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA48060000000094390",
+        "koatuu": "4825180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 15
+    },
+    {
+        "id": 108,
+        "uuid": "13185b80-2d29-408e-b5a0-394b8ad58e91",
+        "created_at": "2021-07-27 12:41:32.070435",
+        "updated_at": "2021-11-10 21:40:57.931945",
+        "meta": {
+            "osm_id": "r11925828",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Yavoriv",
+            "ru": "Яворовский",
+            "uk": "Яворівський"
+        },
+        "public_name": {
+            "en": "Yavoriv district",
+            "ru": "Яворовский р-н",
+            "uk": "Яворівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46140000000036328",
+        "koatuu": "4625855000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 106,
+        "uuid": "89f7b681-d08c-4554-b2c6-f9cad66e1dbd",
+        "created_at": "2021-07-27 12:41:32.075096",
+        "updated_at": "2021-11-10 21:40:57.924999",
+        "meta": {
+            "osm_id": "r11926090",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Stryi",
+            "ru": "Стрыйский",
+            "uk": "Стрийський"
+        },
+        "public_name": {
+            "en": "Stryi district",
+            "ru": "Стрыйский р-н",
+            "uk": "Стрийський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46100000000023056",
+        "koatuu": "4625380000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 128,
+        "uuid": "d53a0d3a-6763-40ef-96b6-92555cac48c9",
+        "created_at": "2021-07-27 12:41:32.059103",
+        "updated_at": "2021-11-10 21:40:58.004962",
+        "meta": {
+            "osm_id": "r11798645",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Konotop",
+            "ru": "Конотопский",
+            "uk": "Конотопський"
+        },
+        "public_name": {
+            "en": "Konotop district",
+            "ru": "Конотопский р-н",
+            "uk": "Конотопський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA59020000000081905",
+        "koatuu": "5923880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 19
+    },
+    {
+        "id": 123,
+        "uuid": "2998eb62-77fc-4531-8abc-3fa1c3898c11",
+        "created_at": "2021-07-27 12:41:32.096759",
+        "updated_at": "2021-11-10 21:40:57.987735",
+        "meta": {
+            "osm_id": "r11823489",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Poltava",
+            "ru": "Полтавский",
+            "uk": "Полтавський"
+        },
+        "public_name": {
+            "en": "Poltava district",
+            "ru": "Полтавский р-н",
+            "uk": "Полтавський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA53080000000068029",
+        "koatuu": "5325480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 17
+    },
+    {
+        "id": 121,
+        "uuid": "97da7317-040b-426d-a798-78f81e154255",
+        "created_at": "2021-07-27 12:41:32.111811",
+        "updated_at": "2021-11-10 21:40:57.980685",
+        "meta": {
+            "osm_id": "r11835233",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Lubny",
+            "ru": "Лубенский",
+            "uk": "Лубенський"
+        },
+        "public_name": {
+            "en": "Lubny district",
+            "ru": "Лубенский р-н",
+            "uk": "Лубенський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA53040000000081308",
+        "koatuu": "5325180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 17
+    },
+    {
+        "id": 116,
+        "uuid": "f6a8dd09-32ea-4876-a8fe-2dd8d581fef4",
+        "created_at": "2021-07-27 12:41:32.116633",
+        "updated_at": "2021-11-10 21:40:57.961405",
+        "meta": {
+            "osm_id": "r11821462",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Izmail",
+            "ru": "Измаильский",
+            "uk": "Ізмаїльський"
+        },
+        "public_name": {
+            "en": "Izmail district",
+            "ru": "Измаильский р-н",
+            "uk": "Ізмаїльський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51080000000061776",
+        "koatuu": "5124180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 115,
+        "uuid": "0175559e-9cae-44e6-8cd7-547333805e78",
+        "created_at": "2021-07-27 12:41:32.121383",
+        "updated_at": "2021-11-10 21:40:57.957077",
+        "meta": {
+            "osm_id": "r11884966",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bolhrad",
+            "ru": "Болградский",
+            "uk": "Болградський"
+        },
+        "public_name": {
+            "en": "Bolhrad district",
+            "ru": "Болградский р-н",
+            "uk": "Болградський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51060000000057808",
+        "koatuu": "5124755000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 142,
+        "uuid": "b3896b93-334c-4263-946c-aa0849cae797",
+        "created_at": "2021-07-27 12:41:32.180200",
+        "updated_at": "2021-11-10 21:40:58.052070",
+        "meta": {
+            "osm_id": "r11803999",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Chuhuiv",
+            "ru": "Чугуевский",
+            "uk": "Чугуївський"
+        },
+        "public_name": {
+            "en": "Chuhuiv district",
+            "ru": "Чугуевский р-н",
+            "uk": "Чугуївський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63140000000096278",
+        "koatuu": "6325455000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 91,
+        "uuid": "cb80d4e1-ddf7-4407-8e27-2b7611f05992",
+        "created_at": "2021-07-27 12:41:32.149631",
+        "updated_at": "2021-11-10 21:40:57.869931",
+        "meta": {
+            "osm_id": "r11851422",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kropivnits'kij",
+            "ru": "Кропивницкий",
+            "uk": "Кропивницький"
+        },
+        "public_name": {
+            "en": "Kropivnits'kij district",
+            "ru": "Кропивницкий р-н",
+            "uk": "Кропивницький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA35040000000034705",
+        "koatuu": "3525880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 12
+    },
+    {
+        "id": 139,
+        "uuid": "4ef2fefa-786e-4456-aa2b-a7cc5d069f1f",
+        "created_at": "2021-07-27 12:41:32.201566",
+        "updated_at": "2021-11-10 21:40:58.041929",
+        "meta": {
+            "osm_id": "r11804001",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kupiansk",
+            "ru": "Купянский",
+            "uk": "Куп’янський"
+        },
+        "public_name": {
+            "en": "Kupiansk district",
+            "ru": "Купянский р-н",
+            "uk": "Куп’янський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63080000000032022",
+        "koatuu": "6325780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 152,
+        "uuid": "93af15d7-03b7-4d58-9a38-46f786887eff",
+        "created_at": "2021-07-27 12:41:32.350495",
+        "updated_at": "2021-11-10 21:40:58.086405",
+        "meta": {
+            "osm_id": "r1739132",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zolotonosha",
+            "ru": "Золотоношский",
+            "uk": "Золотоніський"
+        },
+        "public_name": {
+            "en": "Zolotonosha district",
+            "ru": "Золотоношский р-н",
+            "uk": "Золотоніський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA71040000000022553",
+        "koatuu": "7125180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 24
+    },
+    {
+        "id": 149,
+        "uuid": "57dc8ca4-43ce-4550-864d-98c5ffcf2059",
+        "created_at": "2021-07-27 12:41:32.243262",
+        "updated_at": "2021-11-10 21:40:58.075944",
+        "meta": {
+            "osm_id": "r11921572",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Khmelnytskyi",
+            "ru": "Хмельницкий",
+            "uk": "Хмельницький"
+        },
+        "public_name": {
+            "en": "Khmelnytskyi district",
+            "ru": "Хмельницкий р-н",
+            "uk": "Хмельницький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA68040000000086061",
+        "koatuu": "6825880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 23
+    },
+    {
+        "id": 135,
+        "uuid": "58fea911-892a-4ea4-94fe-b04dcf8ed41d",
+        "created_at": "2021-07-27 12:41:32.235607",
+        "updated_at": "2021-11-10 21:40:58.028426",
+        "meta": {
+            "osm_id": "r11919403",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Chortkiv",
+            "ru": "Чортковский",
+            "uk": "Чортківський"
+        },
+        "public_name": {
+            "en": "Chortkiv district",
+            "ru": "Чортковский р-н",
+            "uk": "Чортківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA61060000000068766",
+        "koatuu": "6125580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 20
+    },
+    {
+        "id": 31,
+        "uuid": "0b71b452-7b0c-442f-94b1-814068f06b86",
+        "created_at": "2021-07-27 12:43:36.054252",
+        "updated_at": "2021-11-10 21:40:57.664821",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kerchenskij",
+            "ru": "Керченский",
+            "uk": "Керченський"
+        },
+        "public_name": {
+            "en": "Kerchenskij district",
+            "ru": "Керченский р-н",
+            "uk": "Керченський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01100000000047924",
+        "koatuu": "0122780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 95,
+        "uuid": "90089ea2-c8bd-4d77-a0e1-b6861362888b",
+        "created_at": "2021-07-27 12:43:36.095377",
+        "updated_at": "2021-11-10 21:40:57.885337",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Dovzhanskij",
+            "ru": "Довжанский",
+            "uk": "Довжанський"
+        },
+        "public_name": {
+            "en": "Dovzhanskij district",
+            "ru": "Довжанский р-н",
+            "uk": "Довжанський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44040000000032820",
+        "koatuu": "4424280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 94,
+        "uuid": "33bdbe1c-8000-4726-b53b-5d289b44b783",
+        "created_at": "2021-07-27 12:43:36.100196",
+        "updated_at": "2021-11-10 21:40:57.881702",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Alchevskij",
+            "ru": "Алчевский",
+            "uk": "Алчевський"
+        },
+        "public_name": {
+            "en": "Alchevskij district",
+            "ru": "Алчевский р-н",
+            "uk": "Алчевський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44020000000082097",
+        "koatuu": "4424555000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 161,
+        "uuid": "a7c2f175-037a-4923-9e51-55bb4b0f1c40",
+        "created_at": "2021-07-27 12:41:32.229618",
+        "updated_at": "2021-11-10 21:40:58.120992",
+        "meta": {
+            "osm_id": "r11822577",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Pryluky",
+            "ru": "Прилукский",
+            "uk": "Прилуцький"
+        },
+        "public_name": {
+            "en": "Pryluky district",
+            "ru": "Прилукский р-н",
+            "uk": "Прилуцький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA74080000000030554",
+        "koatuu": "7425380000",
+        "lng": null,
+        "lat": null,
+        "state_id": 26
+    },
+    {
+        "id": 127,
+        "uuid": "dfa1a3b8-04ae-45d5-8a8f-81ba9f4e8c71",
+        "created_at": "2021-07-27 12:43:35.558884",
+        "updated_at": "2021-11-10 21:40:58.002000",
+        "meta": {
+            "osm_id": "r11833150",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Sarny",
+            "ru": "Сарненский",
+            "uk": "Сарненський"
+        },
+        "public_name": {
+            "en": "Sarny district",
+            "ru": "Сарненский р-н",
+            "uk": "Сарненський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA56080000000096146",
+        "koatuu": "5625480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 18
+    },
+    {
+        "id": 132,
+        "uuid": "4f99ac96-91d7-427c-98f2-263fb810c84a",
+        "created_at": "2021-07-27 12:43:35.610042",
+        "updated_at": "2021-11-10 21:40:58.016802",
+        "meta": {
+            "osm_id": "r11798712",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Shostka",
+            "ru": "Шосткинский",
+            "uk": "Шосткинський"
+        },
+        "public_name": {
+            "en": "Shostka district",
+            "ru": "Шосткинский р-н",
+            "uk": "Шосткинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA59100000000036457",
+        "koatuu": "5925680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 19
+    },
+    {
+        "id": 151,
+        "uuid": "b397d223-2fce-4241-8c18-16889716e4e5",
+        "created_at": "2021-07-27 12:43:35.614914",
+        "updated_at": "2021-11-10 21:40:58.083038",
+        "meta": {
+            "osm_id": "r11954459",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zvenyhorodka",
+            "ru": "Звенигородский",
+            "uk": "Звенигородський"
+        },
+        "public_name": {
+            "en": "Zvenyhorodka district",
+            "ru": "Звенигородский р-н",
+            "uk": "Звенигородський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA71020000000057292",
+        "koatuu": "7125780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 24
+    },
+    {
+        "id": 131,
+        "uuid": "f32d147d-9d49-4f6f-8eab-e29b84eb87f6",
+        "created_at": "2021-07-27 12:43:35.574551",
+        "updated_at": "2021-11-10 21:40:58.013867",
+        "meta": {
+            "osm_id": "r11795528",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Sumy",
+            "ru": "Сумский",
+            "uk": "Сумський"
+        },
+        "public_name": {
+            "en": "Sumy district",
+            "ru": "Сумский р-н",
+            "uk": "Сумський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA59080000000057897",
+        "koatuu": "5924780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 19
+    },
+    {
+        "id": 140,
+        "uuid": "1d0d0cc2-1db8-4004-a219-4f0f139dc694",
+        "created_at": "2021-07-27 12:43:35.528671",
+        "updated_at": "2021-11-10 21:40:58.045813",
+        "meta": {
+            "osm_id": "r11804000",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Lozova",
+            "ru": "Лозовский",
+            "uk": "Лозівський"
+        },
+        "public_name": {
+            "en": "Lozova district",
+            "ru": "Лозовский р-н",
+            "uk": "Лозівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63100000000059237",
+        "koatuu": "6324580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 160,
+        "uuid": "6aa4a554-570d-4859-8768-da723180f848",
+        "created_at": "2021-07-27 12:43:35.627229",
+        "updated_at": "2021-11-10 21:40:58.117084",
+        "meta": {
+            "osm_id": "r11822257",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Novhorod-Siverskyi",
+            "ru": "Новгород-Северский",
+            "uk": "Новгород-Сіверський"
+        },
+        "public_name": {
+            "en": "Novhorod-Siverskyi district",
+            "ru": "Новгород-Северский р-н",
+            "uk": "Новгород-Сіверський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA74060000000063946",
+        "koatuu": "7424780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 26
+    },
+    {
+        "id": 133,
+        "uuid": "c7721dad-6967-497c-a3c6-a8a965c482d4",
+        "created_at": "2021-07-27 12:43:35.590625",
+        "updated_at": "2021-11-10 21:40:58.020425",
+        "meta": {
+            "osm_id": "r11918336",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kremenets",
+            "ru": "Кременецкий",
+            "uk": "Кременецький"
+        },
+        "public_name": {
+            "en": "Kremenets district",
+            "ru": "Кременецкий р-н",
+            "uk": "Кременецький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA61020000000016944",
+        "koatuu": "6125880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 20
+    },
+    {
+        "id": 137,
+        "uuid": "c57a295b-adb4-47b9-94d7-1e9b5f61dcfd",
+        "created_at": "2021-07-27 12:43:35.524395",
+        "updated_at": "2021-11-10 21:40:58.034981",
+        "meta": {
+            "osm_id": "r11804002",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Izium",
+            "ru": "Изюмский",
+            "uk": "Ізюмський"
+        },
+        "public_name": {
+            "en": "Izium district",
+            "ru": "Изюмский р-н",
+            "uk": "Ізюмський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63040000000023521",
+        "koatuu": "6322880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 124,
+        "uuid": "ddf630de-019c-4fff-bc55-957ed72ff7cc",
+        "created_at": "2021-07-27 12:43:35.543218",
+        "updated_at": "2021-11-10 21:40:57.990915",
+        "meta": {
+            "osm_id": "r11832213",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Varash",
+            "ru": "Варашский",
+            "uk": "Вараський"
+        },
+        "public_name": {
+            "en": "Varash district",
+            "ru": "Варашский р-н",
+            "uk": "Вараський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA56020000000011586",
+        "koatuu": "5622280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 18
+    },
+    {
+        "id": 155,
+        "uuid": "b6ac233f-d40d-4e3e-aef8-7117d512b7b8",
+        "created_at": "2021-07-27 12:43:35.570080",
+        "updated_at": "2021-11-10 21:40:58.098031",
+        "meta": {
+            "osm_id": "r11905203",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Vyzhnytsia",
+            "ru": "Вижницкий",
+            "uk": "Вижницький"
+        },
+        "public_name": {
+            "en": "Vyzhnytsia district",
+            "ru": "Вижницкий р-н",
+            "uk": "Вижницький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA73020000000038148",
+        "koatuu": "7323580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 25
+    },
+    {
+        "id": 110,
+        "uuid": "39fb77dd-6bf6-4591-aeab-17d6526b921c",
+        "created_at": "2021-07-27 12:43:35.599990",
+        "updated_at": "2021-11-10 21:40:57.938951",
+        "meta": {
+            "osm_id": "r1738971",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Voznesensk",
+            "ru": "Вознесенский",
+            "uk": "Вознесенський"
+        },
+        "public_name": {
+            "en": "Voznesensk district",
+            "ru": "Вознесенский р-н",
+            "uk": "Вознесенський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA48040000000011780",
+        "koatuu": "4823080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 15
+    },
+    {
+        "id": 162,
+        "uuid": "101eef4a-608e-4573-aee5-d11ee18c4459",
+        "created_at": "2021-07-27 12:43:35.619468",
+        "updated_at": "2021-11-10 21:40:58.125353",
+        "meta": {
+            "osm_id": "r11807410",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Chernihiv",
+            "ru": "Черниговский",
+            "uk": "Чернігівський"
+        },
+        "public_name": {
+            "en": "Chernihiv district",
+            "ru": "Черниговский р-н",
+            "uk": "Чернігівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA74100000000047140",
+        "koatuu": "7425580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 26
+    },
+    {
+        "id": 103,
+        "uuid": "de3a196c-c0ae-4794-9220-dbcbed0da9f5",
+        "created_at": "2021-07-27 12:43:35.682077",
+        "updated_at": "2021-11-10 21:40:57.914191",
+        "meta": {
+            "osm_id": "r11923087",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zolochiv",
+            "ru": "Золочевский",
+            "uk": "Золочівський"
+        },
+        "public_name": {
+            "en": "Zolochiv district",
+            "ru": "Золочевский р-н",
+            "uk": "Золочівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46040000000069196",
+        "koatuu": "4621855000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 144,
+        "uuid": "23357b53-6f3d-4fc6-9e1e-8131fe4098c7",
+        "created_at": "2021-07-27 12:43:35.537231",
+        "updated_at": "2021-11-10 21:40:58.058511",
+        "meta": {
+            "osm_id": "r11795653",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Henichesk",
+            "ru": "Генический",
+            "uk": "Генічеський"
+        },
+        "public_name": {
+            "en": "Henichesk district",
+            "ru": "Генический р-н",
+            "uk": "Генічеський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA65040000000088940",
+        "koatuu": "6524480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 22
+    },
+    {
+        "id": 50,
+        "uuid": "c09bb5ba-2aa3-4bdb-9e7d-7ba55f029bbc",
+        "created_at": "2021-07-27 12:43:35.769208",
+        "updated_at": "2021-11-10 21:40:57.729376",
+        "meta": {
+            "osm_id": "r1738037",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Nikopol",
+            "ru": "Никопольский",
+            "uk": "Нікопольський"
+        },
+        "public_name": {
+            "en": "Nikopol district",
+            "ru": "Никопольский р-н",
+            "uk": "Нікопольський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12080000000023578",
+        "koatuu": "1225480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 69,
+        "uuid": "7fb99da1-4867-41b6-9b59-cb10b0838a94",
+        "created_at": "2021-07-27 12:43:35.793872",
+        "updated_at": "2021-11-10 21:40:57.795795",
+        "meta": {
+            "osm_id": "r11841037",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Tiachiv",
+            "ru": "Тячевский",
+            "uk": "Тячівський"
+        },
+        "public_name": {
+            "en": "Tiachiv district",
+            "ru": "Тячевский р-н",
+            "uk": "Тячівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21080000000048851",
+        "koatuu": "2124480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 76,
+        "uuid": "0d276eb5-b368-4d65-8750-c1a624d5b460",
+        "created_at": "2021-07-27 12:43:35.815451",
+        "updated_at": "2021-11-10 21:40:57.819835",
+        "meta": {
+            "osm_id": "r11857109",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Polohy",
+            "ru": "Пологовский",
+            "uk": "Пологівський"
+        },
+        "public_name": {
+            "en": "Polohy district",
+            "ru": "Пологовский р-н",
+            "uk": "Пологівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA23100000000034132",
+        "koatuu": "2325210000",
+        "lng": null,
+        "lat": null,
+        "state_id": 9
+    },
+    {
+        "id": 88,
+        "uuid": "19f965a7-add2-47e3-9284-b909c208b6c1",
+        "created_at": "2021-07-27 12:43:35.802942",
+        "updated_at": "2021-11-10 21:40:57.860255",
+        "meta": {
+            "osm_id": "r11909246",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Obukhiv",
+            "ru": "Обуховский",
+            "uk": "Обухівський"
+        },
+        "public_name": {
+            "en": "Obukhiv district",
+            "ru": "Обуховский р-н",
+            "uk": "Обухівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32120000000081110",
+        "koatuu": "3223180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 87,
+        "uuid": "28c0f5ce-a4f7-4b71-9d77-cdd2333789e3",
+        "created_at": "2021-07-27 12:43:35.798538",
+        "updated_at": "2021-11-10 21:40:57.855697",
+        "meta": {
+            "osm_id": "r11892210",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Vyshhorod",
+            "ru": "Вышгородский",
+            "uk": "Вишгородський"
+        },
+        "public_name": {
+            "en": "Vyshhorod district",
+            "ru": "Вышгородский р-н",
+            "uk": "Вишгородський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32100000000065867",
+        "koatuu": "3223580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 65,
+        "uuid": "4fe4a7ce-99d1-4b21-a0a3-b7e37b775320",
+        "created_at": "2021-07-27 12:43:35.921165",
+        "updated_at": "2021-11-10 21:40:57.780326",
+        "meta": {
+            "osm_id": "r11952373",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Novohrad-Volynskyi",
+            "ru": "Новоград-Волынский",
+            "uk": "Новоград-Волинський"
+        },
+        "public_name": {
+            "en": "Novohrad-Volynskyi district",
+            "ru": "Новоград-Волынский р-н",
+            "uk": "Новоград-Волинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA18080000000016657",
+        "koatuu": "1824080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 7
+    },
+    {
+        "id": 48,
+        "uuid": "aafae8af-39ca-407b-8272-a3d93ebc0b54",
+        "created_at": "2021-07-27 12:43:36.033734",
+        "updated_at": "2021-11-10 21:40:57.722058",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kamjanskij",
+            "ru": "Камянский",
+            "uk": "Кам’янський"
+        },
+        "public_name": {
+            "en": "Kamjanskij district",
+            "ru": "Камянский р-н",
+            "uk": "Кам’янський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12040000000032213",
+        "koatuu": "1224580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 32,
+        "uuid": "2c3c392c-5d35-4149-a99e-1f18e832a62f",
+        "created_at": "2021-07-27 12:43:35.997555",
+        "updated_at": "2021-11-10 21:40:57.668398",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kurmanskij",
+            "ru": "Курманский",
+            "uk": "Курманський"
+        },
+        "public_name": {
+            "en": "Kurmanskij district",
+            "ru": "Курманский р-н",
+            "uk": "Курманський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01120000000061837",
+        "koatuu": "0123580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 56,
+        "uuid": "783082a7-4cde-44f6-8492-ec7161f307ff",
+        "created_at": "2021-07-27 12:43:36.028937",
+        "updated_at": "2021-11-10 21:40:57.748871",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Gorlovskij",
+            "ru": "Горловский",
+            "uk": "Горлівський"
+        },
+        "public_name": {
+            "en": "Gorlovskij district",
+            "ru": "Горловский р-н",
+            "uk": "Горлівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14060000000024357",
+        "koatuu": null,
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 97,
+        "uuid": "8cff86d8-4a05-4f29-8c4c-ea46ec81cf8f",
+        "created_at": "2021-07-27 12:43:35.962857",
+        "updated_at": "2021-11-10 21:40:57.893501",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Roven'kovskij",
+            "ru": "Ровеньковский",
+            "uk": "Ровеньківський"
+        },
+        "public_name": {
+            "en": "Roven'kovskij district",
+            "ru": "Ровеньковский р-н",
+            "uk": "Ровеньківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44080000000045512",
+        "koatuu": "4420380000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 35,
+        "uuid": "4fb2d991-0750-4b07-8031-dbeccce1075d",
+        "created_at": "2021-07-27 12:43:36.049221",
+        "updated_at": "2021-11-10 21:40:57.677106",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Feodosijskij",
+            "ru": "Феодосийский",
+            "uk": "Феодосійський"
+        },
+        "public_name": {
+            "en": "Feodosijskij district",
+            "ru": "Феодосийский р-н",
+            "uk": "Феодосійський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01180000000068971",
+        "koatuu": "0125280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 63,
+        "uuid": "cefedc9c-e8c8-4116-9b31-12387a343b12",
+        "created_at": "2021-07-27 12:43:35.916476",
+        "updated_at": "2021-11-10 21:40:57.772661",
+        "meta": {
+            "osm_id": "r11812881",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zhytomyr",
+            "ru": "Житомирский",
+            "uk": "Житомирський"
+        },
+        "public_name": {
+            "en": "Zhytomyr district",
+            "ru": "Житомирский р-н",
+            "uk": "Житомирський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA18040000000058965",
+        "koatuu": "1825810000",
+        "lng": null,
+        "lat": null,
+        "state_id": 7
+    },
+    {
+        "id": 33,
+        "uuid": "093ff9eb-41d7-4215-acd0-393e9b9faf04",
+        "created_at": "2021-07-27 12:43:35.978237",
+        "updated_at": "2021-11-10 21:40:57.671231",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Perekopskij",
+            "ru": "Перекопский",
+            "uk": "Перекопський"
+        },
+        "public_name": {
+            "en": "Perekopskij district",
+            "ru": "Перекопский р-н",
+            "uk": "Перекопський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01140000000010124",
+        "koatuu": "0123980000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 57,
+        "uuid": "87a0a299-de83-4659-9774-167e72a5b271",
+        "created_at": "2021-07-27 12:43:35.982886",
+        "updated_at": "2021-11-10 21:40:57.751964",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Doneckij",
+            "ru": "Донецкий",
+            "uk": "Донецький"
+        },
+        "public_name": {
+            "en": "Doneckij district",
+            "ru": "Донецкий р-н",
+            "uk": "Донецький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14080000000098686",
+        "koatuu": "1420680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 30,
+        "uuid": "616ae1c4-2122-41e8-89d2-8c4484cede6c",
+        "created_at": "2021-07-27 12:43:36.044169",
+        "updated_at": "2021-11-10 21:40:57.661367",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Evpatorijskij",
+            "ru": "Евпаторийский",
+            "uk": "Євпаторійський"
+        },
+        "public_name": {
+            "en": "Evpatorijskij district",
+            "ru": "Евпаторийский р-н",
+            "uk": "Євпаторійський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01080000000090798",
+        "koatuu": "0125680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 117,
+        "uuid": "f42c8899-cce5-46b7-943c-b8ac18aec20d",
+        "created_at": "2021-07-27 12:43:36.161422",
+        "updated_at": "2021-11-10 21:40:57.965035",
+        "meta": {
+            "osm_id": "r11883402",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Odes'kij",
+            "ru": "Одеский",
+            "uk": "Одеський"
+        },
+        "public_name": {
+            "en": "Odes'kij district",
+            "ru": "Одеский р-н",
+            "uk": "Одеський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51100000000095786",
+        "koatuu": "5123755000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 92,
+        "uuid": "35207caf-a41f-4671-ae67-d803472ed267",
+        "created_at": "2021-07-27 12:43:36.165810",
+        "updated_at": "2021-11-10 21:40:57.874174",
+        "meta": {
+            "osm_id": "r11851449",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Novoukrainka",
+            "ru": "Новоукраинский",
+            "uk": "Новоукраїнський"
+        },
+        "public_name": {
+            "en": "Novoukrainka district",
+            "ru": "Новоукраинский р-н",
+            "uk": "Новоукраїнський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA35060000000086172",
+        "koatuu": "3524010000",
+        "lng": null,
+        "lat": null,
+        "state_id": 12
+    },
+    {
+        "id": 86,
+        "uuid": "8e1359da-9ea8-434d-b088-8d3f04e4e57f",
+        "created_at": "2021-07-27 12:43:38.178574",
+        "updated_at": "2021-11-10 21:40:57.852398",
+        "meta": {
+            "osm_id": "r11913603",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Buchans'kij",
+            "ru": "Бучанский",
+            "uk": "Бучанський"
+        },
+        "public_name": {
+            "en": "Buchans'kij district",
+            "ru": "Бучанский р-н",
+            "uk": "Бучанський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32080000000084076",
+        "koatuu": "3222755000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 147,
+        "uuid": "f2987d14-07de-4f63-8415-525776836a7e",
+        "created_at": "2021-07-27 12:43:42.949894",
+        "updated_at": "2021-11-10 21:40:58.069736",
+        "meta": {
+            "osm_id": "r11874245",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Hersons'kij",
+            "ru": "Херсонский",
+            "uk": "Херсонський"
+        },
+        "public_name": {
+            "en": "Hersons'kij district",
+            "ru": "Херсонский р-н",
+            "uk": "Херсонський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA65100000000029736",
+        "koatuu": "6525080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 22
+    },
+    {
+        "id": 55,
+        "uuid": "24c9b2a2-5745-4e38-8872-d980b33e2e52",
+        "created_at": "2021-07-27 12:43:45.189798",
+        "updated_at": "2021-11-10 21:40:57.745615",
+        "meta": {
+            "osm_id": "r11984354",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Volnovakha",
+            "ru": "Волновахский",
+            "uk": "Волноваський"
+        },
+        "public_name": {
+            "en": "Volnovakha district",
+            "ru": "Волновахский р-н",
+            "uk": "Волноваський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14040000000098211",
+        "koatuu": "1421510000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 59,
+        "uuid": "dc54606e-0f28-40fe-ad78-8ff62100e496",
+        "created_at": "2021-07-27 12:43:45.479034",
+        "updated_at": "2021-11-10 21:40:57.759108",
+        "meta": {
+            "osm_id": "r11978037",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kramatorsk",
+            "ru": "Краматорский",
+            "uk": "Краматорський"
+        },
+        "public_name": {
+            "en": "Kramatorsk district",
+            "ru": "Краматорский р-н",
+            "uk": "Краматорський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14120000000070232",
+        "koatuu": "1424280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 141,
+        "uuid": "8acc13aa-756f-42b1-b8ae-85cc44719061",
+        "created_at": "2021-07-27 12:43:45.614112",
+        "updated_at": "2021-11-10 21:40:58.049006",
+        "meta": {
+            "osm_id": "r11803997",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kharkiv",
+            "ru": "Харьковский",
+            "uk": "Харківський"
+        },
+        "public_name": {
+            "en": "Kharkiv district",
+            "ru": "Харьковский р-н",
+            "uk": "Харківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63120000000091135",
+        "koatuu": "6325180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 138,
+        "uuid": "4abeb4ac-a775-4976-ae9a-db26f6930881",
+        "created_at": "2021-07-27 12:43:46.249376",
+        "updated_at": "2021-11-10 21:40:58.038084",
+        "meta": {
+            "osm_id": "r11803998",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Krasnohrad",
+            "ru": "Красноградский",
+            "uk": "Красноградський"
+        },
+        "public_name": {
+            "en": "Krasnohrad district",
+            "ru": "Красноградский р-н",
+            "uk": "Красноградський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63060000000053698",
+        "koatuu": "6324880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 37,
+        "uuid": "3e6569d2-d3f2-46da-8981-06b1466ecf8c",
+        "created_at": "2021-07-27 12:43:50.697516",
+        "updated_at": "2021-11-10 21:40:57.683099",
+        "meta": {
+            "osm_id": "r11914591",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Vinnytsia",
+            "ru": "Винницкий",
+            "uk": "Вінницький"
+        },
+        "public_name": {
+            "en": "Vinnytsia district",
+            "ru": "Винницкий р-н",
+            "uk": "Вінницький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05020000000026686",
+        "koatuu": "0524555000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 29,
+        "uuid": "b78b19e0-18ce-49cf-aec7-276b66ec7994",
+        "created_at": "2021-07-27 12:43:52.845886",
+        "updated_at": "2021-11-10 21:40:57.657250",
+        "meta": {
+            "osm_id": "r1754553",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Dzhankoy",
+            "ru": "Джанкойский",
+            "uk": "Джанкойський"
+        },
+        "public_name": {
+            "en": "Dzhankoy district",
+            "ru": "Джанкойский р-н",
+            "uk": "Джанкойський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01060000000028159",
+        "koatuu": "0121180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 53,
+        "uuid": "b74a2576-455a-4127-8ed5-420d1d719256",
+        "created_at": "2021-07-27 12:43:53.256565",
+        "updated_at": "2021-11-10 21:40:57.739232",
+        "meta": {
+            "osm_id": "r1738047",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Synelnykove",
+            "ru": "Синельниковский",
+            "uk": "Синельниківський"
+        },
+        "public_name": {
+            "en": "Synelnykove district",
+            "ru": "Синельниковский р-н",
+            "uk": "Синельниківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12140000000011720",
+        "koatuu": "1224855000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 68,
+        "uuid": "062d5927-db07-4011-a9c9-04924069e607",
+        "created_at": "2021-07-27 12:43:53.787525",
+        "updated_at": "2021-11-10 21:40:57.791722",
+        "meta": {
+            "osm_id": "r11841038",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Rakhiv",
+            "ru": "Раховский",
+            "uk": "Рахівський"
+        },
+        "public_name": {
+            "en": "Rakhiv district",
+            "ru": "Раховский р-н",
+            "uk": "Рахівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21060000000059475",
+        "koatuu": "2123655000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 83,
+        "uuid": "3e688145-e437-4ad6-b9d1-582a0ffe0f2f",
+        "created_at": "2021-07-27 12:43:54.202070",
+        "updated_at": "2021-11-10 21:40:57.841966",
+        "meta": {
+            "osm_id": "r11913383",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bila Tserkva",
+            "ru": "Белоцерковский",
+            "uk": "Білоцерківський"
+        },
+        "public_name": {
+            "en": "Bila Tserkva district",
+            "ru": "Белоцерковский р-н",
+            "uk": "Білоцерківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32020000000057002",
+        "koatuu": "3224680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 112,
+        "uuid": "472d3ae2-44e5-4c9b-9e0a-6542ded0a3cb",
+        "created_at": "2021-07-27 12:44:17.440284",
+        "updated_at": "2021-11-10 21:40:57.946718",
+        "meta": {
+            "osm_id": "r1738981",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Pervomaisk",
+            "ru": "Первомайский",
+            "uk": "Первомайський"
+        },
+        "public_name": {
+            "en": "Pervomaisk district",
+            "ru": "Первомайский р-н",
+            "uk": "Первомайський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA48080000000082320",
+        "koatuu": "4825480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 15
+    },
+    {
+        "id": 146,
+        "uuid": "7d96be43-caf4-42bd-8f82-8c5de934ab2e",
+        "created_at": "2021-07-27 12:44:31.236190",
+        "updated_at": "2021-11-10 21:40:58.066559",
+        "meta": {
+            "osm_id": "r11874246",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Skadovsk",
+            "ru": "Скадовский",
+            "uk": "Скадовський"
+        },
+        "public_name": {
+            "en": "Skadovsk district",
+            "ru": "Скадовский р-н",
+            "uk": "Скадовський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA65080000000090947",
+        "koatuu": "6524780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 22
+    },
+    {
+        "id": 148,
+        "uuid": "3933e54d-92d5-45b0-afb7-d05aa4267d25",
+        "created_at": "2021-07-27 12:44:31.212202",
+        "updated_at": "2021-11-10 21:40:58.072820",
+        "meta": {
+            "osm_id": "r11921664",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Rajon Kamjanez-Podilskyj",
+            "ru": "Каменець-Подольский",
+            "uk": "Кам’янець-Подільський"
+        },
+        "public_name": {
+            "en": "Rajon Kamjanez-Podilskyj district",
+            "ru": "Каменець-Подольский р-н",
+            "uk": "Кам’янець-Подільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA68020000000016021",
+        "koatuu": "6825280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 23
+    },
+    {
+        "id": 41,
+        "uuid": "4b9a45ec-ee46-4894-9f51-c4ff532eecc9",
+        "created_at": "2021-07-27 12:44:31.340833",
+        "updated_at": "2021-11-10 21:40:57.697654",
+        "meta": {
+            "osm_id": "r11951843",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Tulchyn",
+            "ru": "Тульчинский",
+            "uk": "Тульчинський"
+        },
+        "public_name": {
+            "en": "Tulchyn district",
+            "ru": "Тульчинский р-н",
+            "uk": "Тульчинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05100000000022396",
+        "koatuu": "0524355000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 126,
+        "uuid": "e83e8212-a77b-43ee-adc3-18a82689d75e",
+        "created_at": "2021-07-27 12:44:31.336779",
+        "updated_at": "2021-11-10 21:40:57.998461",
+        "meta": {
+            "osm_id": "r11833149",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Rivne",
+            "ru": "Ровненский",
+            "uk": "Рівненський"
+        },
+        "public_name": {
+            "en": "Rivne district",
+            "ru": "Ровненский р-н",
+            "uk": "Рівненський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA56060000000041446",
+        "koatuu": "5624680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 18
+    },
+    {
+        "id": 104,
+        "uuid": "fe2a71cf-a2b0-401f-911c-0b05d94f8353",
+        "created_at": "2021-07-27 12:44:32.438527",
+        "updated_at": "2021-11-10 21:40:57.917582",
+        "meta": {
+            "osm_id": "r11925687",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Lviv",
+            "ru": "Львовский",
+            "uk": "Львівський"
+        },
+        "public_name": {
+            "en": "Lviv district",
+            "ru": "Львовский р-н",
+            "uk": "Львівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46060000000042587",
+        "koatuu": "4623680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 100,
+        "uuid": "6417ef17-9ff0-4f27-a7f6-2e23cd52b06c",
+        "created_at": "2021-07-27 12:44:32.390183",
+        "updated_at": "2021-11-10 21:40:57.904104",
+        "meta": {
+            "osm_id": "r11955188",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Starobilsk",
+            "ru": "Старобельский",
+            "uk": "Старобільський"
+        },
+        "public_name": {
+            "en": "Starobilsk district",
+            "ru": "Старобельский р-н",
+            "uk": "Старобільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44140000000031142",
+        "koatuu": "4425180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 107,
+        "uuid": "2825ce6b-2d8e-40f5-b770-fdfebe1a8525",
+        "created_at": "2021-07-27 12:44:32.642384",
+        "updated_at": "2021-11-10 21:40:57.928444",
+        "meta": {
+            "osm_id": "r11923012",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Chervonohrad",
+            "ru": "Червоноградский",
+            "uk": "Червоноградський"
+        },
+        "public_name": {
+            "en": "Chervonohrad district",
+            "ru": "Червоноградский р-н",
+            "uk": "Червоноградський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46120000000057093",
+        "koatuu": "4624880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 62,
+        "uuid": "9c146a38-735f-48db-b115-78b45789aeb1",
+        "created_at": "2021-07-27 12:44:34.904235",
+        "updated_at": "2021-11-10 21:40:57.768766",
+        "meta": {
+            "osm_id": "r11952329",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Berdychiv",
+            "ru": "Бердичевский",
+            "uk": "Бердичівський"
+        },
+        "public_name": {
+            "en": "Berdychiv district",
+            "ru": "Бердичевский р-н",
+            "uk": "Бердичівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA18020000000072859",
+        "koatuu": "1825280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 7
+    },
+    {
+        "id": 120,
+        "uuid": "2df92768-3d1f-4547-92d1-30760d5aa1f4",
+        "created_at": "2021-07-27 12:44:40.221737",
+        "updated_at": "2021-11-10 21:40:57.977002",
+        "meta": {
+            "osm_id": "r11823799",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kremenchuk",
+            "ru": "Кременчугский",
+            "uk": "Кременчуцький"
+        },
+        "public_name": {
+            "en": "Kremenchuk district",
+            "ru": "Кременчугский р-н",
+            "uk": "Кременчуцький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA53020000000034761",
+        "koatuu": "5324580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 17
+    },
+    {
+        "id": 150,
+        "uuid": "af0f3b8f-20f0-4fc8-9cd6-ac342acf4c36",
+        "created_at": "2021-07-27 12:41:32.341432",
+        "updated_at": "2021-11-10 21:40:58.079130",
+        "meta": {
+            "osm_id": "r11920243",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Shepetivka",
+            "ru": "Шепетовский",
+            "uk": "Шепетівський"
+        },
+        "public_name": {
+            "en": "Shepetivka district",
+            "ru": "Шепетовский р-н",
+            "uk": "Шепетівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA68060000000040570",
+        "koatuu": "6825580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 23
+    },
+    {
+        "id": 99,
+        "uuid": "bcd015c4-14c7-45fb-9d73-85ed18500d67",
+        "created_at": "2021-07-27 12:41:32.049705",
+        "updated_at": "2021-11-10 21:40:57.900857",
+        "meta": {
+            "osm_id": "r11968100",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Sievierodonetsk",
+            "ru": "Северодонецкий",
+            "uk": "Сєвєродонецький"
+        },
+        "public_name": {
+            "en": "Sievierodonetsk district",
+            "ru": "Северодонецкий р-н",
+            "uk": "Сєвєродонецький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44120000000092852",
+        "koatuu": "4423810000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 118,
+        "uuid": "d6b0183a-15f2-41fc-8ecb-fce651f9567c",
+        "created_at": "2021-07-27 12:44:16.938697",
+        "updated_at": "2021-11-10 21:40:57.968645",
+        "meta": {
+            "osm_id": "r11886169",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Podilsk",
+            "ru": "Подольский",
+            "uk": "Подільський"
+        },
+        "public_name": {
+            "en": "Podilsk district",
+            "ru": "Подольский р-н",
+            "uk": "Подільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51120000000021678",
+        "koatuu": "5124380000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 61,
+        "uuid": "1f247ceb-64f1-4c3f-8a21-c2508313c700",
+        "created_at": "2021-07-27 12:43:45.330204",
+        "updated_at": "2021-11-10 21:40:57.765415",
+        "meta": {
+            "osm_id": "r11984324",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Pokrovskii",
+            "ru": "Покровский",
+            "uk": "Покровський"
+        },
+        "public_name": {
+            "en": "Pokrovskii district",
+            "ru": "Покровский р-н",
+            "uk": "Покровський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14160000000061982",
+        "koatuu": "1425555000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 43,
+        "uuid": "2c674aa9-ca3a-4cf8-9724-571275247314",
+        "created_at": "2021-07-27 12:44:27.396077",
+        "updated_at": "2021-11-10 21:40:57.703826",
+        "meta": {
+            "osm_id": "r11921894",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Volodymyr-Volynskyi",
+            "ru": "Владимир-Волынский",
+            "uk": "Володимир-Волинський"
+        },
+        "public_name": {
+            "en": "Volodymyr-Volynskyi district",
+            "ru": "Владимир-Волынский р-н",
+            "uk": "Володимир-Волинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA07020000000048211",
+        "koatuu": "0722480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 4
+    },
+    {
+        "id": 64,
+        "uuid": "443d9f01-1828-4150-9ecc-55b44eb3e5cd",
+        "created_at": "2021-07-27 12:43:35.931579",
+        "updated_at": "2021-11-10 21:40:57.776957",
+        "meta": {
+            "osm_id": "r11809205",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Korosten",
+            "ru": "Коростенский",
+            "uk": "Коростенський"
+        },
+        "public_name": {
+            "en": "Korosten district",
+            "ru": "Коростенский р-н",
+            "uk": "Коростенський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA18060000000021754",
+        "koatuu": "1824480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 7
+    },
+    {
+        "id": 40,
+        "uuid": "acd46ae1-f3a7-4f71-a56f-66ae230ed884",
+        "created_at": "2021-07-27 12:43:52.872632",
+        "updated_at": "2021-11-10 21:40:57.694404",
+        "meta": {
+            "osm_id": "r11951882",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Mohyliv-Podilskyi",
+            "ru": "Могилёв-Подольский",
+            "uk": "Могилів-Подільський"
+        },
+        "public_name": {
+            "en": "Mohyliv-Podilskyi district",
+            "ru": "Могилёв-Подольский р-н",
+            "uk": "Могилів-Подільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05080000000040234",
+        "koatuu": "0525680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 39,
+        "uuid": "f0902ab9-e3c0-496f-ad8b-8a2115e64d27",
+        "created_at": "2021-07-27 12:44:31.390414",
+        "updated_at": "2021-11-10 21:40:57.690541",
+        "meta": {
+            "osm_id": "r11951881",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Zhmerynka",
+            "ru": "Жмеринский",
+            "uk": "Жмеринський"
+        },
+        "public_name": {
+            "en": "Zhmerynka district",
+            "ru": "Жмеринский р-н",
+            "uk": "Жмеринський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05060000000061926",
+        "koatuu": "0525310000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 27,
+        "uuid": "ef6f0ba0-8bc3-4d5d-8363-f556a3845ef4",
+        "created_at": "2021-07-27 12:41:31.791341",
+        "updated_at": "2021-11-10 21:40:57.650328",
+        "meta": {
+            "osm_id": "r1574582",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bakhchysarai",
+            "ru": "Бахчисарайский",
+            "uk": "Бахчисарайський"
+        },
+        "public_name": {
+            "en": "Bakhchysarai district",
+            "ru": "Бахчисарайский р-н",
+            "uk": "Бахчисарайський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01020000000022387",
+        "koatuu": "0120480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 46,
+        "uuid": "afa6ab42-cd71-49db-a338-dc737a2856c2",
+        "created_at": "2021-07-27 12:41:31.984481",
+        "updated_at": "2021-11-10 21:40:57.715353",
+        "meta": {
+            "osm_id": "r11921831",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Lutsk",
+            "ru": "Луцкий",
+            "uk": "Луцький"
+        },
+        "public_name": {
+            "en": "Lutsk district",
+            "ru": "Луцкий р-н",
+            "uk": "Луцький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA07080000000034745",
+        "koatuu": "0724580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 4
+    },
+    {
+        "id": 89,
+        "uuid": "b1525cad-7220-43a4-9554-b8c7dd3524d0",
+        "created_at": "2021-07-27 12:41:32.065614",
+        "updated_at": "2021-11-10 21:40:57.863641",
+        "meta": {
+            "osm_id": "r11913464",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Fastiv",
+            "ru": "Фастовский",
+            "uk": "Фастівський"
+        },
+        "public_name": {
+            "en": "Fastiv district",
+            "ru": "Фастовский р-н",
+            "uk": "Фастівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA32140000000020217",
+        "koatuu": "3224955000",
+        "lng": null,
+        "lat": null,
+        "state_id": 11
+    },
+    {
+        "id": 60,
+        "uuid": "d09a3636-47ea-4ec6-a5dd-79d3277774e5",
+        "created_at": "2021-07-27 12:41:31.994312",
+        "updated_at": "2021-11-10 21:40:57.762340",
+        "meta": {
+            "osm_id": "r11958110",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Marіupol's'kij",
+            "ru": "Мариупольский",
+            "uk": "Маріупольський"
+        },
+        "public_name": {
+            "en": "Marіupol's'kij district",
+            "ru": "Мариупольский р-н",
+            "uk": "Маріупольський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14140000000070889",
+        "koatuu": "1423980000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 72,
+        "uuid": "d4428338-1236-46f2-9f4e-38db97055e41",
+        "created_at": "2021-07-27 12:41:31.979734",
+        "updated_at": "2021-11-10 21:40:57.806097",
+        "meta": {
+            "osm_id": "r11857351",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Berdyansk",
+            "ru": "Бердянский",
+            "uk": "Бердянський"
+        },
+        "public_name": {
+            "en": "Berdyansk district",
+            "ru": "Бердянский р-н",
+            "uk": "Бердянський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA23020000000032289",
+        "koatuu": "2325580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 9
+    },
+    {
+        "id": 49,
+        "uuid": "99c9e220-c5a6-49d1-83c1-b6732bd9ca5b",
+        "created_at": "2021-07-27 12:41:31.909038",
+        "updated_at": "2021-11-10 21:40:57.724913",
+        "meta": {
+            "osm_id": "r1738028",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kryviy Rih",
+            "ru": "Криворожский",
+            "uk": "Криворізький"
+        },
+        "public_name": {
+            "en": "Kryviy Rih district",
+            "ru": "Криворожский р-н",
+            "uk": "Криворізький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12060000000022633",
+        "koatuu": "1225880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 79,
+        "uuid": "cb9a01c7-79ea-4997-a6f6-20381fae350b",
+        "created_at": "2021-07-27 12:41:31.884331",
+        "updated_at": "2021-11-10 21:40:57.828403",
+        "meta": {
+            "osm_id": "r11797162",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kalush",
+            "ru": "Калушский",
+            "uk": "Калуський"
+        },
+        "public_name": {
+            "en": "Kalush district",
+            "ru": "Калушский р-н",
+            "uk": "Калуський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26060000000042554",
+        "koatuu": "2624880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 70,
+        "uuid": "1f515e48-9ed8-42b9-881d-4bfacda40c6e",
+        "created_at": "2021-07-27 12:41:31.931675",
+        "updated_at": "2021-11-10 21:40:57.799313",
+        "meta": {
+            "osm_id": "r11841375",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Uzhhorod",
+            "ru": "Ужгородский",
+            "uk": "Ужгородський"
+        },
+        "public_name": {
+            "en": "Uzhhorod district",
+            "ru": "Ужгородский р-н",
+            "uk": "Ужгородський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21100000000055073",
+        "koatuu": "2124880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 113,
+        "uuid": "ada9f7b3-fb78-4eb7-a354-e4f7cf0aee17",
+        "created_at": "2021-07-27 12:41:32.131052",
+        "updated_at": "2021-11-10 21:40:57.949974",
+        "meta": {
+            "osm_id": "r11885531",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Berezivka",
+            "ru": "Березовский",
+            "uk": "Березівський"
+        },
+        "public_name": {
+            "en": "Berezivka district",
+            "ru": "Березовский р-н",
+            "uk": "Березівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51020000000097683",
+        "koatuu": "5125455000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 105,
+        "uuid": "d73d41fa-323c-425f-9532-9054e366a347",
+        "created_at": "2021-07-27 12:41:32.085497",
+        "updated_at": "2021-11-10 21:40:57.920680",
+        "meta": {
+            "osm_id": "r11925970",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Sambir",
+            "ru": "Самборский",
+            "uk": "Самбірський"
+        },
+        "public_name": {
+            "en": "Sambir district",
+            "ru": "Самборский р-н",
+            "uk": "Самбірський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA46080000000017237",
+        "koatuu": "4625555000",
+        "lng": null,
+        "lat": null,
+        "state_id": 14
+    },
+    {
+        "id": 109,
+        "uuid": "5d5e7a76-132e-47ec-a0cb-7cb383a7d160",
+        "created_at": "2021-07-27 12:41:32.140482",
+        "updated_at": "2021-11-10 21:40:57.935825",
+        "meta": {
+            "osm_id": "r1738966",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bashtanka",
+            "ru": "Баштанский",
+            "uk": "Баштанський"
+        },
+        "public_name": {
+            "en": "Bashtanka district",
+            "ru": "Баштанский р-н",
+            "uk": "Баштанський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA48020000000033544",
+        "koatuu": "4825710000",
+        "lng": null,
+        "lat": null,
+        "state_id": 15
+    },
+    {
+        "id": 122,
+        "uuid": "33785412-0fb2-454d-b071-d8739ba13423",
+        "created_at": "2021-07-27 12:41:32.105756",
+        "updated_at": "2021-11-10 21:40:57.984337",
+        "meta": {
+            "osm_id": "r11839126",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Myrhorod",
+            "ru": "Миргородский",
+            "uk": "Миргородський"
+        },
+        "public_name": {
+            "en": "Myrhorod district",
+            "ru": "Миргородский р-н",
+            "uk": "Миргородський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA53060000000045271",
+        "koatuu": "5325780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 17
+    },
+    {
+        "id": 143,
+        "uuid": "b88d86dd-1c4f-472c-b4bd-fbfd34597b30",
+        "created_at": "2021-07-27 12:41:32.195873",
+        "updated_at": "2021-11-10 21:40:58.055194",
+        "meta": {
+            "osm_id": "r11874322",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Beryslav",
+            "ru": "Бериславский",
+            "uk": "Бериславський"
+        },
+        "public_name": {
+            "en": "Beryslav district",
+            "ru": "Бериславский р-н",
+            "uk": "Бериславський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA65020000000032929",
+        "koatuu": "6524180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 22
+    },
+    {
+        "id": 157,
+        "uuid": "f6172e87-fb39-4e62-b62f-fbdfffafa791",
+        "created_at": "2021-07-27 12:41:32.225373",
+        "updated_at": "2021-11-10 21:40:58.104587",
+        "meta": {
+            "osm_id": "r11905202",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Chernivtsi",
+            "ru": "Черновицкий",
+            "uk": "Чернівецький"
+        },
+        "public_name": {
+            "en": "Chernivtsi district",
+            "ru": "Черновицкий р-н",
+            "uk": "Чернівецький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA73060000000061247",
+        "koatuu": "7324580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 25
+    },
+    {
+        "id": 154,
+        "uuid": "8d26f8b3-d85a-4907-84de-e10bfaf13f14",
+        "created_at": "2021-07-27 12:41:32.248117",
+        "updated_at": "2021-11-10 21:40:58.094540",
+        "meta": {
+            "osm_id": "r11920395",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Cherkas'kij",
+            "ru": "Черкаский",
+            "uk": "Черкаський"
+        },
+        "public_name": {
+            "en": "Cherkas'kij district",
+            "ru": "Черкаский р-н",
+            "uk": "Черкаський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA71080000000036344",
+        "koatuu": "7125480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 24
+    },
+    {
+        "id": 136,
+        "uuid": "24f47f16-519b-4fcd-acec-3a7007425318",
+        "created_at": "2021-07-27 12:41:32.211153",
+        "updated_at": "2021-11-10 21:40:58.031791",
+        "meta": {
+            "osm_id": "r11803996",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bohodukhiv",
+            "ru": "Богодуховский",
+            "uk": "Богодухівський"
+        },
+        "public_name": {
+            "en": "Bohodukhiv district",
+            "ru": "Богодуховский р-н",
+            "uk": "Богодухівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA63020000000066931",
+        "koatuu": "6323580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 21
+    },
+    {
+        "id": 153,
+        "uuid": "07ad7696-5c71-48a8-aadf-333856173cf0",
+        "created_at": "2021-07-27 12:41:32.252580",
+        "updated_at": "2021-11-10 21:40:58.090964",
+        "meta": {
+            "osm_id": "r11954138",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Uman",
+            "ru": "Уманский",
+            "uk": "Уманський"
+        },
+        "public_name": {
+            "en": "Uman district",
+            "ru": "Уманский р-н",
+            "uk": "Уманський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA71060000000030325",
+        "koatuu": "7124680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 24
+    },
+    {
+        "id": 58,
+        "uuid": "37937148-f68a-413e-bbc6-3a4104e17f77",
+        "created_at": "2021-07-27 12:43:36.062083",
+        "updated_at": "2021-11-10 21:40:57.754980",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kal'miuskij",
+            "ru": "Кальмиуский",
+            "uk": "Кальміуський"
+        },
+        "public_name": {
+            "en": "Kal'miuskij district",
+            "ru": "Кальмиуский р-н",
+            "uk": "Кальміуський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA14100000000010319",
+        "koatuu": "1424880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 6
+    },
+    {
+        "id": 101,
+        "uuid": "24caa77b-7951-4dbc-ad63-72d5fec03936",
+        "created_at": "2021-07-27 12:43:36.003748",
+        "updated_at": "2021-11-10 21:40:57.907412",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Shhastinskij",
+            "ru": "Щастинский",
+            "uk": "Щастинський"
+        },
+        "public_name": {
+            "en": "Shhastinskij district",
+            "ru": "Щастинский р-н",
+            "uk": "Щастинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44160000000057142",
+        "koatuu": "4424855000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 36,
+        "uuid": "d355db69-1725-4a10-a6c6-44b1522d76de",
+        "created_at": "2021-07-27 12:43:35.968014",
+        "updated_at": "2021-11-10 21:40:57.680148",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Jaltinskij",
+            "ru": "Ялтинский",
+            "uk": "Ялтинський"
+        },
+        "public_name": {
+            "en": "Jaltinskij district",
+            "ru": "Ялтинский р-н",
+            "uk": "Ялтинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA01200000000063976",
+        "koatuu": null,
+        "lng": null,
+        "lat": null,
+        "state_id": 2
+    },
+    {
+        "id": 73,
+        "uuid": "5f052c5d-b1af-4cf0-9e31-4e3b04a6452d",
+        "created_at": "2021-07-27 12:43:35.807002",
+        "updated_at": "2021-11-10 21:40:57.809870",
+        "meta": {
+            "osm_id": "r11872898",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Vasylivka",
+            "ru": "Васильевский",
+            "uk": "Василівський"
+        },
+        "public_name": {
+            "en": "Vasylivka district",
+            "ru": "Васильевский р-н",
+            "uk": "Василівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA23040000000067730",
+        "koatuu": "2323355000",
+        "lng": null,
+        "lat": null,
+        "state_id": 9
+    },
+    {
+        "id": 93,
+        "uuid": "735271b5-82af-459b-9e7f-66f90d137ee1",
+        "created_at": "2021-07-27 12:43:35.911901",
+        "updated_at": "2021-11-10 21:40:57.878407",
+        "meta": {
+            "osm_id": "r11839919",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Oleksandriia",
+            "ru": "Александрийский",
+            "uk": "Олександрійський"
+        },
+        "public_name": {
+            "en": "Oleksandriia district",
+            "ru": "Александрийский р-н",
+            "uk": "Олександрійський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA35080000000062763",
+        "koatuu": "3525280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 12
+    },
+    {
+        "id": 66,
+        "uuid": "f9310dfd-5091-4cee-939d-025b33db70e8",
+        "created_at": "2021-07-27 12:43:35.783358",
+        "updated_at": "2021-11-10 21:40:57.783791",
+        "meta": {
+            "osm_id": "r11848195",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Berehove",
+            "ru": "Береговский",
+            "uk": "Берегівський"
+        },
+        "public_name": {
+            "en": "Berehove district",
+            "ru": "Береговский р-н",
+            "uk": "Берегівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA21020000000051405",
+        "koatuu": "2121280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 8
+    },
+    {
+        "id": 45,
+        "uuid": "fbdadd2d-f130-4992-a7de-4c700e37c153",
+        "created_at": "2021-07-27 12:43:35.821035",
+        "updated_at": "2021-11-10 21:40:57.712099",
+        "meta": {
+            "osm_id": "r11921908",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kovel",
+            "ru": "Ковельский",
+            "uk": "Ковельський"
+        },
+        "public_name": {
+            "en": "Kovel district",
+            "ru": "Ковельский р-н",
+            "uk": "Ковельський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA07060000000092268",
+        "koatuu": "0725780000",
+        "lng": null,
+        "lat": null,
+        "state_id": 4
+    },
+    {
+        "id": 98,
+        "uuid": "c39162c4-d247-4b90-8271-4085b1149c88",
+        "created_at": "2021-07-27 12:43:35.667552",
+        "updated_at": "2021-11-10 21:40:57.897344",
+        "meta": {
+            "osm_id": "r11956581",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Svatove",
+            "ru": "Сватовский",
+            "uk": "Сватівський"
+        },
+        "public_name": {
+            "en": "Svatove district",
+            "ru": "Сватовский р-н",
+            "uk": "Сватівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44100000000052765",
+        "koatuu": "4425480000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 156,
+        "uuid": "8703b7cd-b5e1-4c74-a714-afc71cf9150e",
+        "created_at": "2021-07-27 12:43:35.868385",
+        "updated_at": "2021-11-10 21:40:58.101129",
+        "meta": {
+            "osm_id": "r11905201",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Dnistrovskyi",
+            "ru": "Днестровский",
+            "uk": "Дністровський"
+        },
+        "public_name": {
+            "en": "Dnistrovskyi district",
+            "ru": "Днестровский р-н",
+            "uk": "Дністровський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA73040000000031528",
+        "koatuu": "7325010000",
+        "lng": null,
+        "lat": null,
+        "state_id": 25
+    },
+    {
+        "id": 96,
+        "uuid": "c6cbc655-35cf-410e-9ef7-79c414a78f06",
+        "created_at": "2021-07-27 12:43:35.988856",
+        "updated_at": "2021-11-10 21:40:57.889101",
+        "meta": {
+            "osm_id": null,
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Luganskij",
+            "ru": "Луганский",
+            "uk": "Луганський"
+        },
+        "public_name": {
+            "en": "Luganskij district",
+            "ru": "Луганский р-н",
+            "uk": "Луганський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA44060000000048093",
+        "koatuu": "4422280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 13
+    },
+    {
+        "id": 125,
+        "uuid": "5fdaf236-8150-4a17-894b-27c7f74cf8bd",
+        "created_at": "2021-07-27 12:43:48.819562",
+        "updated_at": "2021-11-10 21:40:57.994844",
+        "meta": {
+            "osm_id": "r11831110",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Dubno",
+            "ru": "Дубенский",
+            "uk": "Дубенський"
+        },
+        "public_name": {
+            "en": "Dubno district",
+            "ru": "Дубенский р-н",
+            "uk": "Дубенський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA56040000000062179",
+        "koatuu": "5625880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 18
+    },
+    {
+        "id": 134,
+        "uuid": "bbe87208-17b4-4dbf-8857-7d2e7660bcf8",
+        "created_at": "2021-07-27 12:43:52.551022",
+        "updated_at": "2021-11-10 21:40:58.025207",
+        "meta": {
+            "osm_id": "r11919556",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Ternopil",
+            "ru": "Тернопольский",
+            "uk": "Тернопільський"
+        },
+        "public_name": {
+            "en": "Ternopil district",
+            "ru": "Тернопольский р-н",
+            "uk": "Тернопільський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA61040000000090285",
+        "koatuu": "6125280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 20
+    },
+    {
+        "id": 47,
+        "uuid": "649c71f9-f71e-40c6-aa86-459db6e0a115",
+        "created_at": "2021-07-27 12:43:53.524060",
+        "updated_at": "2021-11-10 21:40:57.718927",
+        "meta": {
+            "osm_id": "r1738025",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Dnіprovs'kij",
+            "ru": "Днепровский",
+            "uk": "Дніпровський"
+        },
+        "public_name": {
+            "en": "Dnіprovs'kij district",
+            "ru": "Днепровский р-н",
+            "uk": "Дніпровський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12020000000052809",
+        "koatuu": "1225680000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 119,
+        "uuid": "a755efe6-4f1b-4e7d-a594-4a0e1cffb599",
+        "created_at": "2021-07-27 12:43:55.405763",
+        "updated_at": "2021-11-10 21:40:57.972745",
+        "meta": {
+            "osm_id": "r11885532",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Rozdilna",
+            "ru": "Раздельнянский",
+            "uk": "Роздільнянський"
+        },
+        "public_name": {
+            "en": "Rozdilna district",
+            "ru": "Раздельнянский р-н",
+            "uk": "Роздільнянський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51140000000094970",
+        "koatuu": "5125280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 114,
+        "uuid": "9160296d-2b7e-4f22-a6fb-12aa3a5616f0",
+        "created_at": "2021-07-27 12:43:55.429883",
+        "updated_at": "2021-11-10 21:40:57.953012",
+        "meta": {
+            "osm_id": "r11883401",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Bilhorod-Dnistrovskyi",
+            "ru": "Белгород-Днестровский",
+            "uk": "Білгород-Дністровський"
+        },
+        "public_name": {
+            "en": "Bilhorod-Dnistrovskyi district",
+            "ru": "Белгород-Днестровский р-н",
+            "uk": "Білгород-Дністровський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA51040000000032911",
+        "koatuu": "5125080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 16
+    },
+    {
+        "id": 75,
+        "uuid": "3619e1e9-ea29-4e0b-ba6a-8b459101ee8d",
+        "created_at": "2021-07-27 12:44:21.817401",
+        "updated_at": "2021-11-10 21:40:57.817028",
+        "meta": {
+            "osm_id": "r11872881",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Melitopol",
+            "ru": "Мелитопольский",
+            "uk": "Мелітопольський"
+        },
+        "public_name": {
+            "en": "Melitopol district",
+            "ru": "Мелитопольский р-н",
+            "uk": "Мелітопольський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA23080000000090746",
+        "koatuu": "2324580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 9
+    },
+    {
+        "id": 80,
+        "uuid": "dc1aaba6-bd4f-40de-9aaa-df0096fa24d1",
+        "created_at": "2021-07-27 12:44:31.283279",
+        "updated_at": "2021-11-10 21:40:57.831968",
+        "meta": {
+            "osm_id": "r11806207",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kolomyia",
+            "ru": "Коломыйский",
+            "uk": "Коломийський"
+        },
+        "public_name": {
+            "en": "Kolomyia district",
+            "ru": "Коломыйский р-н",
+            "uk": "Коломийський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26080000000050130",
+        "koatuu": "2625280000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 82,
+        "uuid": "adf43144-12be-4c82-82d2-81b0a24bc2fc",
+        "created_at": "2021-07-27 12:44:31.278500",
+        "updated_at": "2021-11-10 21:40:57.837865",
+        "meta": {
+            "osm_id": "r11806259",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Nadvirna",
+            "ru": "Надворнянский",
+            "uk": "Надвірнянський"
+        },
+        "public_name": {
+            "en": "Nadvirna district",
+            "ru": "Надворнянский р-н",
+            "uk": "Надвірнянський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26120000000036058",
+        "koatuu": "2624055000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 38,
+        "uuid": "841613af-ea0a-42d1-81ca-30c0c7854a14",
+        "created_at": "2021-07-27 12:44:31.344642",
+        "updated_at": "2021-11-10 21:40:57.686095",
+        "meta": {
+            "osm_id": "r11928916",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Haisyn",
+            "ru": "Гайсинский",
+            "uk": "Гайсинський"
+        },
+        "public_name": {
+            "en": "Haisyn district",
+            "ru": "Гайсинский р-н",
+            "uk": "Гайсинський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05040000000050292",
+        "koatuu": "0525080000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 44,
+        "uuid": "43705fd7-f6b4-4e66-a20f-9d99c736c50d",
+        "created_at": "2021-07-27 12:44:32.715372",
+        "updated_at": "2021-11-10 21:40:57.708249",
+        "meta": {
+            "osm_id": "r11921855",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Kamin-Kashyrskyi",
+            "ru": "Камень-Каширский",
+            "uk": "Камінь-Каширський"
+        },
+        "public_name": {
+            "en": "Kamin-Kashyrskyi district",
+            "ru": "Камень-Каширский р-н",
+            "uk": "Камінь-Каширський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA07040000000026412",
+        "koatuu": "0723180000",
+        "lng": null,
+        "lat": null,
+        "state_id": 4
+    },
+    {
+        "id": 42,
+        "uuid": "492a9538-5440-41b3-8485-badb77166a6c",
+        "created_at": "2021-07-27 12:44:34.879878",
+        "updated_at": "2021-11-10 21:40:57.700861",
+        "meta": {
+            "osm_id": "r11914609",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Khmilnyk",
+            "ru": "Хмельницкий",
+            "uk": "Хмільницький"
+        },
+        "public_name": {
+            "en": "Khmilnyk district",
+            "ru": "Хмельницкий р-н",
+            "uk": "Хмільницький р-н"
+        },
+        "post_code": [],
+        "katottg": "UA05120000000017020",
+        "koatuu": "0524880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 3
+    },
+    {
+        "id": 78,
+        "uuid": "20f066d5-8974-44e5-a3f4-3be7d250dcac",
+        "created_at": "2021-07-27 12:41:31.892994",
+        "updated_at": "2021-11-10 21:40:57.825544",
+        "meta": {
+            "osm_id": "r11805641",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Ivano-Frankivsk",
+            "ru": "Ивано-Франковский",
+            "uk": "Івано-Франківський"
+        },
+        "public_name": {
+            "en": "Ivano-Frankivsk district",
+            "ru": "Ивано-Франковский р-н",
+            "uk": "Івано-Франківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA26040000000044761",
+        "koatuu": "2625880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 10
+    },
+    {
+        "id": 90,
+        "uuid": "b8108443-d913-4269-b3bc-b7b370434439",
+        "created_at": "2021-07-27 12:43:36.156700",
+        "updated_at": "2021-11-10 21:40:57.866958",
+        "meta": {
+            "osm_id": "r11851465",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Holovanivsk",
+            "ru": "Голованевский",
+            "uk": "Голованівський"
+        },
+        "public_name": {
+            "en": "Holovanivsk district",
+            "ru": "Голованевский р-н",
+            "uk": "Голованівський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA35020000000074289",
+        "koatuu": "3525580000",
+        "lng": null,
+        "lat": null,
+        "state_id": 12
+    },
+    {
+        "id": 51,
+        "uuid": "2774ccb9-c0b1-4d97-a274-78524f5216af",
+        "created_at": "2021-07-27 12:43:52.885813",
+        "updated_at": "2021-11-10 21:40:57.732994",
+        "meta": {
+            "osm_id": "r1738036",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Novomoskovsk",
+            "ru": "Новомосковский",
+            "uk": "Новомосковський"
+        },
+        "public_name": {
+            "en": "Novomoskovsk district",
+            "ru": "Новомосковский р-н",
+            "uk": "Новомосковський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA12100000000039307",
+        "koatuu": "1223255000",
+        "lng": null,
+        "lat": null,
+        "state_id": 5
+    },
+    {
+        "id": 158,
+        "uuid": "73b2a389-9b30-4159-a40e-ce91c9e19517",
+        "created_at": "2021-07-27 12:41:32.220791",
+        "updated_at": "2021-11-10 21:40:58.109445",
+        "meta": {
+            "osm_id": "r11809868",
+            "google_maps_place_id": null
+        },
+        "type": "DISTRICT",
+        "name": {
+            "en": "Koriukivka",
+            "ru": "Корюковский",
+            "uk": "Корюківський"
+        },
+        "public_name": {
+            "en": "Koriukivka district",
+            "ru": "Корюковский р-н",
+            "uk": "Корюківський р-н"
+        },
+        "post_code": [],
+        "katottg": "UA74020000000089267",
+        "koatuu": "7425880000",
+        "lng": null,
+        "lat": null,
+        "state_id": 26
+    }
+]
